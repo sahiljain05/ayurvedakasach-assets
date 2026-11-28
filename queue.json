@@ -2819,5 +2819,45 @@
   "qc": "pass",
   "file": "clips/-ujtjxItB70_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/-ujtjxItB70_c1.mp4"
+ },
+ {
+  "id": "2SohgBNXKbo_c1",
+  "source": "2SohgBNXKbo.mp4",
+  "start": 110.37,
+  "end": 165.64,
+  "cut": [],
+  "topic": "no animal wears shoes; humans lost touch with the earth and their senses weakened; animals sense earthquakes days before (ants leave the ground) - living without shoes and slippers",
+  "hook": "कोई जानवर जूते पहनता है?",
+  "title": "जानवरों को भूकंप पहले कैसे पता चलता है? नंगे पांव का राज़ | आचार्य मनीष जी",
+  "caption": "दुनिया का कोई जानवर जूते, चप्पल या जुराबें पहनता है? 🐄🐜\nआचार्य मनीष जी कहते हैं: धरती से हमारा टच छूट गया, इसलिए हमारे सेंसेस भी कमज़ोर हो गए। जानवर आज भी धरती से जुड़े हैं।\nरोज़ कुछ देर घास या मिट्टी पर नंगे पांव चलकर धरती से जुड़िए।\n\n#AyurvedaKaSach #AcharyaManishJi #BarefootWalking #Grounding #NatureConnection #AyurvedaLifestyle #आयुर्वेद",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=2SohgBNXKbo",
+  "pool_id": "2SohgBNXKbo",
+  "tightened": {
+   "orig_source": "2SohgBNXKbo.mp4",
+   "orig_start": 110.37,
+   "orig_end": 165.64,
+   "cuts": [
+    [
+     112.48,
+     113.48
+    ],
+    [
+     123.72,
+     124.76
+    ],
+    [
+     130.16,
+     131.96
+    ]
+   ],
+   "removed_s": 3.84
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/2SohgBNXKbo_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/2SohgBNXKbo_c1.mp4"
  }
 ]
