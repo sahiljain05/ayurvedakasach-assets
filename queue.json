@@ -2981,7 +2981,58 @@
     "ig_media_id": "18658940524015180",
     "posted_ig_at": "2026-11-29T12:31:15.490712+00:00",
     "fb_video_id": "1149498937721302",
-    "posted_fb_at": "2026-11-29T12:40:14.980225+00:00"
+    "posted_fb_at": "2026-11-29T12:40:14.980225+00:00",
+    "yt_seo": {
+      "primary": "चावल कितनी देर भिगोना चाहिए",
+      "primary_hinglish": "chawal ko kitni der bhigona chahiye",
+      "secondary": [
+        "chawal ko kitni der bhigona chahiye",
+        "bheege badam ka pani pina chahiye ya nahi",
+        "dal bhigone ke fayde",
+        "anaj bhigokar khane ke fayde",
+        "badam bhigokar kyon khate hain"
+      ],
+      "title": "चावल कितनी देर भिगोना चाहिए? अनाज, दाल, बादाम का नियम",
+      "lead": "चावल कितनी देर भिगोना चाहिए? आचार्य मनीष जी बताते हैं कि चावल, गेहूं, साबुत दालें और ड्राई फ्रूट कम से कम 6-8 घंटे भीगे होने चाहिए, और इन्हें भिगोना क्यों ज़रूरी है।",
+      "points": [
+        "• चावल 10 मिनट या आधा घंटा नहीं, 6-8 घंटे भिगोने चाहिए",
+        "• सुबह खाना है तो रात को भिगो दो, दोपहर को खाना है तो सुबह भिगो दो",
+        "• कोई भी साबुत दाल 6 घंटे न भिगोई जाए तो उसका टॉक्सिन नुकसान करता है",
+        "• बादाम, काजू, अखरोट भी 6 घंटे भिगोकर खाएं, जैसे रोज़ के 5 बादाम रात को भिगो दें",
+        "• भीगने से प्राकृतिक टॉक्सिन बाहर आ जाता है, इसलिए भिगोने वाला पानी फेंक दें"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#भीगेबादाम",
+        "#चावल"
+      ],
+      "playlist": "diet",
+      "en_title": "How long should you soak rice? The rule for grains, dals and almonds",
+      "en_description": "Acharya Manish Ji explains why rice, wheat, whole dals and nuts should be soaked for 6-8 hours, and why the soaking water should be thrown away.",
+      "comment": "आप चावल और दाल पकाने से पहले कितनी देर भिगोते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=90rTHaPS2fc"
+    },
+    "yt_title": "चावल कितनी देर भिगोना चाहिए? अनाज, दाल, बादाम का नियम",
+    "yt_tags": [
+      "चावल कितनी देर भिगोना चाहिए",
+      "chawal ko kitni der bhigona chahiye",
+      "bheege badam ka pani pina chahiye ya nahi",
+      "dal bhigone ke fayde",
+      "anaj bhigokar khane ke fayde",
+      "badam bhigokar kyon khate hain",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_video_id": "DJ8KYBNkL00",
+    "posted_yt_at": "2026-11-29T12:50:34.025441+00:00"
   },
   {
     "id": "-ujtjxItB70_c1",
