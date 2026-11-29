@@ -15,6 +15,7 @@
     "errors": {
       "thumbnail": "403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": "
     },
-    "thumbnail_note": "channel not verified for custom thumbnails: skipped"
+    "thumbnail_note": "channel not verified for custom thumbnails: skipped",
+    "desc_updated_at": "2026-11-29T16:42:34.927048+00:00"
   }
 ]

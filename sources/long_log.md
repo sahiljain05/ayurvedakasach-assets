@@ -24,3 +24,5 @@ One entry per long video: topic, format, segments (source id + original timestam
 - shorts linked: 0
 - Shorts reuse: 8%
 
+- L2026-11-27 description re-done in the CTA_THUMB.md format (HxCy2IOcLpQ, title kept)
+
