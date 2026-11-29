@@ -3,10 +3,14 @@
 
   post_yt_long.py            upload today's ready long video (work/long/<LID>, report status "ready", post_date = today IST)
   post_yt_long.py --pending  retry outstanding steps (thumbnail, captions, playlist, comment) of uploaded long videos
+  post_yt_long.py --update-desc <LID>  rebuild description.txt in the CTA_THUMB.md 2 format and videos.update it
+                             (title, tags, category, languages kept; 50 units)
 
 Quota (YT_QUOTA_FIX.md, same ledger as post_yt.py): upload = 1 in the uploads bucket; thumbnails.set 50, captions 400,
 playlist 50, comment 50 units. captions/playlist/comment need the youtube.force-ssl scope; without it they stay pending.
-Thumbnail: if the channel is not verified for custom thumbnails, it is logged and skipped.
+Thumbnail: thumb.jpg = the variant (thumb_a / thumb_b) long_build.py chose (CTA_THUMB.md 1); which one is logged in
+sources/long_log.md. If the channel is not verified for custom thumbnails, the exact error is logged once and skipped
+(never retried in a loop).
 After upload: the next (up to) 3 Shorts on the same topic (meta.json "link_shorts") get "पूरा वीडियो: <url>" in their
 YouTube description (post_yt.py / yt_seo.snippet read clip["yt_long_url"])."""
 import hashlib, json, os, sys, urllib.request
@@ -21,7 +25,7 @@ import long_build as L
 
 LONG = Path("/opt/aks/work/long")
 LQ = Path("/opt/aks/assets/long_queue.json")      # uploaded long videos + pending steps (committed)
-COST = {"thumbnail": 50, "captions": 400, "playlist": 50, "comment": 50}
+COST = {"thumbnail": 50, "captions": 400, "playlist": 50, "comment": 50, "update": 50}
 STEPS = ["thumbnail", "captions", "playlist", "comment"]
 IST = ZoneInfo("Asia/Kolkata")
 
@@ -84,6 +88,9 @@ def pending(e, items):
                 elif step == "comment":
                     S.comment(Y, tok, e["YT_CHANNEL_ID"], vid, m["comment"])
                 Y.charge(x["id"], f"ok {step} {vid}", "units", COST[step]); done.append(step)
+                if step == "thumbnail":
+                    ch = (json.loads((d / "report.json").read_text()).get("thumbnail") or {}).get("chosen")
+                    L.log_md(f"- {x['id']} thumbnail: uploaded thumb_{ch}.jpg ({vid})")
             except Y.QuotaExceeded as ex:
                 Y.charge(x["id"], f"quotaExceeded {step}", "units", COST[step]); print("YT quota exceeded; retry later.", ex); break
             except Exception as ex:
@@ -92,9 +99,44 @@ def pending(e, items):
                 if step == "thumbnail" and "403" in str(ex):
                     done.append(step); x["thumbnail_note"] = "channel not verified for custom thumbnails: skipped"
                     print("YT LONG thumbnail skipped (channel not verified for custom thumbnails):", x["id"])
+                    L.log_md(f"- {x['id']} thumbnail NOT set ({vid}): {str(ex)[:160]}")
                 else:
                     print("YT LONG step failed", x["id"], step, ex)
         save_lq(items, f"yt long steps {x['id']}")
+
+
+def update_desc(e, lid):
+    """CTA_THUMB.md 2: re-do an uploaded long video's description in the new format (title kept)."""
+    items = lq(); x = next((i for i in items if i["id"] == lid and i.get("yt_video_id")), None)
+    if not x:
+        sys.exit(f"{lid} is not an uploaded long video")
+    d, vid = Path(x["dir"]), x["yt_video_id"]
+    plan, rep, m = (json.loads((d / f).read_text()) for f in ("plan.json", "report.json", "meta.json"))
+    desc = L.description(plan, rep, m)
+    q = L.cta_question(plan, m)
+    bad = P.caption_problems(desc + m["title"]) + L.cta_check(q)
+    if bad or q not in desc[:150] or len(desc) > 4900:
+        sys.exit(f"description problems: {bad} / question within 150: {q in desc[:150]} / len {len(desc)}")
+    tok = Y.access_token(e)
+    if not S.has_force_ssl(tok):
+        sys.exit("token lacks youtube.force-ssl scope (run tools/yt_auth.py)")
+    if not Y._units_ok(COST["update"]):
+        sys.exit("unit budget for today used; try tomorrow")
+    snip = {"title": m["title"], "description": desc, "tags": m["tags"], "categoryId": "27",
+            "defaultLanguage": "hi", "defaultAudioLanguage": "hi"}
+    try:
+        S._req(Y, tok, "PUT", f"{S.API}/videos?part=snippet", {"id": vid, "snippet": snip})
+    except Exception as ex:
+        Y.charge(lid, f"failed update {vid}", "units", COST["update"]); sys.exit(f"videos.update failed: {ex}")
+    Y.charge(lid, f"ok update {vid}", "units", COST["update"])
+    old = d / "description.txt"
+    if old.exists():
+        old.rename(d / "description.txt.bak-2026-11-29_cta")
+    (d / "description.txt").write_text(desc, encoding="utf-8")
+    x["desc_updated_at"] = datetime.now(timezone.utc).isoformat()
+    L.log_md(f"- {lid} description re-done in the CTA_THUMB.md format ({vid}, title kept)")
+    save_lq(items, f"yt long {lid} description (CTA_THUMB)")
+    print("updated description", lid, vid); print(desc[:200])
 
 
 def link_shorts(ids, url):
@@ -140,7 +182,11 @@ def upload_today(e):
     n = link_shorts(m.get("link_shorts", [])[:3], url)
     segs = "\n".join(f"  - {s['video_id']} {L.hms(float(s['offset']) + float(s['start']))}-{L.hms(float(s['offset']) + float(s['end']))}"
                      + (f" (cuts {s['cuts']})" if s.get("cuts") else "") + f" · {s['chapter']}" for s in plan["segments"])
+    thc = rep.get("thumbnail") or {}
     L.log_md(f"## {rep['id']} posted {today} 19:00 IST\n- topic: {plan['topic']}\n- format: {plan['format']}\n"
+             f"- thumbnail chosen: thumb_{thc.get('chosen')}.jpg by {thc.get('chosen_by')} "
+             f"(scores {', '.join(k + '=' + str(v.get('score')) for k, v in (thc.get('variants') or {}).items())})\n"
+             f"- CTA question: {L.cta_question(plan, m)} (mid-video at {(rep.get('cta') or {}).get('at')} s + end card + comment)\n"
              f"- title: {m['title']}\n- duration: {L.hms(rep['duration'])} ({rep['duration']:.0f} s)\n- URL: {url}\n"
              f"- segments (source id + original timestamps):\n{segs}\n- shorts linked: {n}\n- Shorts reuse: {rep['shorts_reuse']['ratio']:.0%}")
     items = lq()
@@ -157,6 +203,8 @@ def main():
     P.git("pull", "--rebase", "-q")
     if "--pending" in sys.argv:
         pending(e, lq())
+    elif "--update-desc" in sys.argv:
+        update_desc(e, sys.argv[sys.argv.index("--update-desc") + 1])
     else:
         upload_today(e)
 

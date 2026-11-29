@@ -25,11 +25,12 @@ Both formats must add original value so they are not plain re-uploads (YouTube r
 - Face/speaker QC on every segment (no wrong speaker, no long crowd shots).
 - Never reuse a segment that already went out as a Short within the last 30 days as more than 30% of a long video.
 
-## 4. YouTube metadata (YT_SEO.md rules, long-form version)
-- Title 50-70 chars, primary search phrase first (validated with YouTube autocomplete), e.g. "सुबह उठकर क्या करें? आचार्य जी के 7 नियम | Ayurveda Dincharya".
-- Description: 2-line summary with the keyword, chapters, key points, credits with links to every source video used, 📚 संदर्भ only if research exists, ⚠️ disclaimer line, 3 hashtags.
-- Tags, category 27, defaultLanguage/AudioLanguage hi, Hindi SRT captions upload, best-fit playlist, pinned question comment.
-- Thumbnail: 1280x720 JPG, a clear frame of Acharya Ji + 3-5 big Hindi words (no claims, no disease words). Upload with thumbnails.set; if the channel isn't verified for custom thumbnails, log it and continue.
+## 4. YouTube metadata (YT_SEO.md rules, long-form version; tightened by CTA_THUMB.md 29 Nov 2026)
+- Title 50-70 chars: search phrase first (validated with YouTube autocomplete), then the hook/number, e.g. "खाना खाने का सही तरीका: आचार्य जी के 6 नियम".
+- Description: first 150 chars = search phrase + what the viewer gets + the comment question ("👇 कमेंट में बताइए: <cta>"); then chapters, key points, credits with links to every source video used, 📚 संदर्भ only if research exists, ⚠️ disclaimer line, 3 hashtags.
+- 10-15 tags (Hindi + Hinglish variants), category 27, defaultLanguage/AudioLanguage hi, Hindi SRT captions upload, best-fit playlist, channel comment with the same question (the API cannot pin it: pin it in Studio).
+- Comment CTA in the video (CTA_THUMB.md 3): 5 s lower-third at 30-40 % of the runtime + 9 s end card with the question and "सब्सक्राइब करें · पूरी प्लेलिस्ट देखें" (right/bottom free for end-screen elements).
+- Thumbnail (CTA_THUMB.md 1): two variants thumb_a / thumb_b (1280x720 JPG < 2 MB, close crop of Acharya Ji's face ~40 % of the height on one side, 3-5 big Hindi words on the other, yellow/white with thick black outline, one accent bar, small logo), checked at 160x90; the stronger one is uploaded with thumbnails.set and logged. If the channel isn't verified for custom thumbnails, log the exact error once and continue (no retry loop).
 - In the next 3 Shorts on the same topic, add "पूरा वीडियो: <long video URL>" to the YouTube description.
 
 ## 5. Quota and logging

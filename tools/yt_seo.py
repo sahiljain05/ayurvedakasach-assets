@@ -154,7 +154,10 @@ def description(c, seo):
     refs = P.research_lines(c)  # 📚 block only if the clip already has one (CAPTION_FIX.md rules)
     if refs:
         parts += ["", "📚 संदर्भ:", *refs]
-    parts += ["", P.DISCLAIMER, "", " ".join(seo["hashtags"][:3] + [SHORTS])]
+    parts += ["", P.DISCLAIMER, ""]
+    if P.cta_line(c):  # CTA_THUMB.md 3: same question as the on-screen CTA, line before the hashtags
+        parts.append(P.cta_line(c))
+    parts.append(" ".join(seo["hashtags"][:3] + [SHORTS]))
     return "\n".join(parts)
 
 
@@ -234,6 +237,8 @@ def generate(c):
             if not seo:
                 continue
             seo["source_url"] = source_url(c)
+            if P.cta_line(c):  # CTA_THUMB.md 3: the channel comment asks the clip's own CTA question
+                seo["comment"] = P.cta_line(c)
             seo["title"] = unicodedata.normalize("NFC", seo.get("title", "")).strip()
             pr = problems(c, seo)
             if not pr:
