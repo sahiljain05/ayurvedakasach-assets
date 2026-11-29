@@ -3063,7 +3063,56 @@
     "ig_media_id": "18122585105051021",
     "posted_ig_at": "2026-11-29T15:01:03.742666+00:00",
     "fb_video_id": "2324487061740389",
-    "posted_fb_at": "2026-11-29T15:10:12.907682+00:00"
+    "posted_fb_at": "2026-11-29T15:10:12.907682+00:00",
+    "yt_seo": {
+      "primary": "बाहर का खाना क्यों नहीं खाना चाहिए",
+      "primary_hinglish": "bahar ka khana kyu nahi khana chahiye",
+      "secondary": [
+        "bahar ka khana kyon nahin khana chahie",
+        "market ka khana nuksan",
+        "junk food ka sharir par asar",
+        "शरीर पर जंक फूड का असर"
+      ],
+      "title": "बाहर का खाना क्यों नहीं खाना चाहिए? पेट्रोल-डीजल का उदाहरण",
+      "lead": "बाहर का खाना क्यों नहीं खाना चाहिए, यह आचार्य मनीष जी एक आसान उदाहरण से समझाते हैं। पेट्रोल वाली गाड़ी में कोई पैसे देकर भी डीजल डलवाए, तो हम नहीं डालते, क्योंकि गाड़ी खराब हो जाएगी।",
+      "points": [
+        "• Honda City पेट्रोल से चलती है, उसमें डीजल डालोगे तो वो खराब हो जाएगी",
+        "• ₹5000 या ₹6000 मिलें, तब भी कोई अपनी गाड़ी में गलत ईंधन नहीं डालता",
+        "• ऐसे ही हमारा शरीर कुछ चीज़ें खाने के लिए बना ही नहीं है, जो आजकल मार्केट में हमें खिलाई जा रही हैं",
+        "• भागती-दौड़ती ज़िंदगी, स्ट्रेस और कई तरह की प्रॉब्लम्स का असर भी आखिर शरीर पर ही आता है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#बाहरकाखाना",
+        "#JunkFood"
+      ],
+      "playlist": "diet",
+      "en_title": "Why shouldn't you eat outside food? The petrol-diesel example",
+      "en_description": "Acharya Manish Ji compares the body to a petrol car that you would never fill with diesel, explaining that the body is not made for the food sold in the market today and that stress also affects the body.",
+      "comment": "आप हफ्ते में कितनी बार बाहर का खाना खाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=-ujtjxItB70"
+    },
+    "yt_title": "बाहर का खाना क्यों नहीं खाना चाहिए? पेट्रोल-डीजल का उदाहरण",
+    "yt_tags": [
+      "बाहर का खाना क्यों नहीं खाना चाहिए",
+      "bahar ka khana kyu nahi khana chahiye",
+      "bahar ka khana kyon nahin khana chahie",
+      "market ka khana nuksan",
+      "junk food ka sharir par asar",
+      "शरीर पर जंक फूड का असर",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_video_id": "BQYY8RVJSoc",
+    "posted_yt_at": "2026-11-29T15:20:34.757401+00:00"
   },
   {
     "id": "2SohgBNXKbo_c1",
