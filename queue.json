@@ -3209,8 +3209,13 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_video_id": "sZ9t1mLMZkw",
-    "posted_yt_at": "2026-11-29T16:50:31.898388+00:00"
+    "posted_yt_at": "2026-11-29T16:50:31.898388+00:00",
+    "yt_seo_status": "done"
   }
 ]
