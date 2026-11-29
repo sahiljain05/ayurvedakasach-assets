@@ -2867,9 +2867,14 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_video_id": "1a42pRyA5XM",
-    "posted_yt_at": "2026-11-29T07:20:36.982255+00:00"
+    "posted_yt_at": "2026-11-29T07:20:36.982255+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "90rTHaPS2fc_c1",
