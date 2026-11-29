@@ -285,7 +285,15 @@ def localizations(seo):
 
 
 def videos_update(Y, tok, vid, c, seo):
-    body = {"id": vid, "snippet": snippet(seo, c), "localizations": localizations(seo),
+    import yt_seo_check as SC  # YT_SEO_CHECK.md: same rules for updates of existing videos
+    snip, locs = snippet(seo, c), localizations(seo)
+    fixed, rep = SC.check("short", SC.short_meta(c, seo, snip, locs))
+    SC.log(c["id"], vid, rep, "pre-update")
+    c["yt_seo_score"] = rep["score"]
+    if rep["hard"]:
+        raise RuntimeError(f"YT SEO CHECK hard fail: {rep['hard']}")
+    snip = {k: fixed[k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")}
+    body = {"id": vid, "snippet": snip, "localizations": locs,
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
     return _req(Y, tok, "PUT", f"{API}/videos?part=snippet,status,localizations", body)
 

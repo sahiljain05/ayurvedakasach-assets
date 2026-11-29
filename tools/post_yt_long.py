@@ -22,6 +22,7 @@ import post_ig as P
 import post_yt as Y
 import yt_seo as S
 import long_build as L
+import yt_seo_check as SC  # sources/YT_SEO_CHECK.md: pre-upload SEO check
 
 LONG = Path("/opt/aks/work/long")
 LQ = Path("/opt/aks/assets/long_queue.json")      # uploaded long videos + pending steps (committed)
@@ -78,8 +79,8 @@ def pending(e, items):
             if not Y._units_ok(COST[step] + (251 if step == "playlist" and pls is None else 0)):
                 print("YT LONG: unit budget for today used; rest tomorrow.", x["id"], step); break
             try:
-                if step == "thumbnail":
-                    thumbnail(tok, vid, d / "thumb.jpg")
+                if step == "thumbnail":  # YT_SEO_CHECK.md 6: a user-supplied review/thumbs/<video or LID>*.jpg wins
+                    thumbnail(tok, vid, SC.user_thumb([vid, x["id"]]) or x.get("thumb") or d / "thumb.jpg")
                 elif step == "captions":
                     captions(tok, vid, (d / "final.srt").read_text(encoding="utf-8"))
                 elif step == "playlist":
@@ -124,6 +125,12 @@ def update_desc(e, lid):
         sys.exit("unit budget for today used; try tomorrow")
     snip = {"title": m["title"], "description": desc, "tags": m["tags"], "categoryId": "27",
             "defaultLanguage": "hi", "defaultAudioLanguage": "hi"}
+    fixed, ck = SC.check("long", SC.long_meta(d, desc, m, plan, rep, snip, None, lid, vid))  # YT_SEO_CHECK.md
+    SC.log(lid, vid, ck, "pre-update")
+    if ck["hard"]:
+        sys.exit(f"YT SEO CHECK hard fail, not updated: {ck['hard']}")
+    desc = fixed["description"]
+    snip = {k: fixed[k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")}
     try:
         S._req(Y, tok, "PUT", f"{S.API}/videos?part=snippet", {"id": vid, "snippet": snip})
     except Exception as ex:
@@ -170,8 +177,18 @@ def upload_today(e):
         print("YT upload budget for today used up; long video not posted.", rep["id"]); return
     snip = {"title": m["title"], "description": desc, "tags": m["tags"], "categoryId": "27",
             "defaultLanguage": "hi", "defaultAudioLanguage": "hi"}
+    # YT_SEO_CHECK.md: check + auto-fix right before the upload; hard fails block it
+    fixed, ck = SC.check("long", SC.long_meta(d, desc, m, plan, rep, snip, None, rep["id"]))
+    SC.log(rep["id"], None, ck)
+    if ck["hard"]:
+        print("YT SEO CHECK blocked long upload:", rep["id"], ck["hard"])
+        L.log_md(f"- {rep['id']} upload BLOCKED by YT SEO CHECK (score {ck['score']}): {'; '.join(ck['hard'])}")
+        save_lq(lq(), f"yt long seo check blocked {rep['id']}"); return
+    desc = fixed["description"]
+    snip = {k: fixed[k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")}
+    (d / "description.txt").write_text(desc, encoding="utf-8")
     try:
-        v = Y.upload(Y.access_token(e), str(final), m["title"], desc, snip, None, notify=True)
+        v = Y.upload(Y.access_token(e), str(final), snip["title"], desc, snip, fixed.get("localizations") or None, notify=True)
     except Y.QuotaExceeded as ex:
         Y.charge(rep["id"], "quotaExceeded"); print("YT quota exceeded; long video not posted.", ex); return
     except Exception as ex:
@@ -187,11 +204,13 @@ def upload_today(e):
              f"- thumbnail chosen: thumb_{thc.get('chosen')}.jpg by {thc.get('chosen_by')} "
              f"(scores {', '.join(k + '=' + str(v.get('score')) for k, v in (thc.get('variants') or {}).items())})\n"
              f"- CTA question: {L.cta_question(plan, m)} (mid-video at {(rep.get('cta') or {}).get('at')} s + end card + comment)\n"
-             f"- title: {m['title']}\n- duration: {L.hms(rep['duration'])} ({rep['duration']:.0f} s)\n- URL: {url}\n"
+             f"- title: {snip['title']}\n- YT SEO check score: {ck['score']}"
+             + (f" (auto-fixed: {', '.join(ck['fixes'])})" if ck["fixes"] else "") + f"\n- duration: {L.hms(rep['duration'])} ({rep['duration']:.0f} s)\n- URL: {url}\n"
              f"- segments (source id + original timestamps):\n{segs}\n- shorts linked: {n}\n- Shorts reuse: {rep['shorts_reuse']['ratio']:.0%}")
     items = lq()
     items.append({"id": rep["id"], "post_date": today, "dir": str(d), "yt_video_id": vid, "url": url,
-                  "posted_at": datetime.now(timezone.utc).isoformat(), "done": []})
+                  "posted_at": datetime.now(timezone.utc).isoformat(), "done": [], "yt_seo_score": ck["score"],
+                  "thumb": fixed.get("thumb")})
     save_lq(items, f"yt long {rep['id']} {vid}")
     pending(e, items)
 

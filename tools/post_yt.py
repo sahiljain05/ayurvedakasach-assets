@@ -25,6 +25,7 @@ sys.path.insert(0, "/opt/aks/app")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import post_ig as P
 import yt_seo as S
+import yt_seo_check as SC  # sources/YT_SEO_CHECK.md: pre-upload SEO check
 
 ENABLED_FLAG = "/opt/aks/.yt_enabled"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
@@ -180,7 +181,8 @@ def daily():
     e = P.env()
     P.git("pull", "--rebase", "-q")
     q = json.load(open(P.QUEUE))
-    clip = next((c for c in q if is_daily(c, since)), None)
+    # YT_SEO_CHECK.md: a clip blocked by the SEO check goes behind the others and is retried on a later run
+    clip = next(iter(sorted((c for c in q if is_daily(c, since)), key=lambda c: bool(c.get("yt_seo_blocked_at")))), None)
     if not clip:
         print("No clip for YouTube."); seo_pending(e, q); return
     now = datetime.now(timezone.utc)
@@ -200,9 +202,24 @@ def daily():
             clip.update(yt_seo=seo, yt_title=seo["title"], yt_tags=S.tags(seo), yt_seo_steps=NEW_STEPS, yt_seo_done=[])
         else:
             clip["yt_seo_status"] = "fallback (generation failed)"
+        snip = S.snippet(seo, clip) if seo else {"title": title, "description": S.with_long_link(desc, clip), "categoryId": "27",
+                                                   "tags": ["Ayurveda", "आयुर्वेद", "Acharya Manish Ji", "Shorts", "health"],
+                                                   "defaultLanguage": "hi", "defaultAudioLanguage": "hi"}
+        locs = S.localizations(seo) if seo else None
+        fixed, rep = SC.check("short", SC.short_meta(clip, seo, snip, locs))
+        SC.log(clip["id"], None, rep)
+        clip["yt_seo_score"] = rep["score"]
+        if rep["hard"]:
+            clip["yt_seo_blocked_at"] = datetime.now(timezone.utc).isoformat(); clip["yt_seo_block"] = rep["hard"]
+            clip.pop("yt_seo", None)  # regenerate the metadata on the next try
+            print("YT SEO CHECK blocked upload:", clip["id"], rep["hard"])
+            save(q, f"yt seo check blocked {clip['id']}"); return
+        clip.pop("yt_seo_blocked_at", None); clip.pop("yt_seo_block", None)
+        snip = {k: fixed[k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")}
+        if seo:
+            clip.update(yt_title=snip["title"], yt_tags=snip["tags"])
         try:
-            v = upload(access_token(e), path, title, S.with_long_link(desc, clip), S.snippet(seo, clip) if seo else None,
-                       S.localizations(seo) if seo else None, notify=True)
+            v = upload(access_token(e), path, snip["title"], snip["description"], snip, locs, notify=True)
             charge(clip["id"], "ok " + v["id"])
             clip["yt_video_id"] = v["id"]
             clip["posted_yt_at"] = datetime.now(timezone.utc).isoformat()

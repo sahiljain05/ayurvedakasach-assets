@@ -26,3 +26,4 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-11-27 description re-done in the CTA_THUMB.md format (HxCy2IOcLpQ, title kept)
 
+- L2026-11-27 YT SEO check (29 Nov, read-only live): score 90; open: comment question not in first 150 chars, channel comment ('नाश्ते में आप पहले फल खाते हैं या सीधे रोटी-पराठा?') differs from description question

@@ -2714,7 +2714,8 @@
     ],
     "yt_video_id": "soDcQ0DpUOM",
     "posted_yt_at": "2026-11-29T02:50:39.189726+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "yt_seo_score": 89
   },
   {
     "id": "hyRFr5NeW7g_c1",
@@ -2793,7 +2794,8 @@
     ],
     "yt_video_id": "b2wSnSm-rcE",
     "posted_yt_at": "2026-11-29T05:20:34.595422+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "yt_seo_score": 89
   },
   {
     "id": "hyRFr5NeW7g_c2",
@@ -2874,7 +2876,8 @@
     ],
     "yt_video_id": "1a42pRyA5XM",
     "posted_yt_at": "2026-11-29T07:20:36.982255+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "yt_seo_score": 89
   },
   {
     "id": "90rTHaPS2fc_c1",
@@ -3037,7 +3040,8 @@
     ],
     "yt_video_id": "DJ8KYBNkL00",
     "posted_yt_at": "2026-11-29T12:50:34.025441+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "yt_seo_score": 80
   },
   {
     "id": "-ujtjxItB70_c1",
@@ -3117,7 +3121,8 @@
     ],
     "yt_video_id": "BQYY8RVJSoc",
     "posted_yt_at": "2026-11-29T15:20:34.757401+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "yt_seo_score": 80
   },
   {
     "id": "2SohgBNXKbo_c1",
@@ -3216,6 +3221,7 @@
     ],
     "yt_video_id": "sZ9t1mLMZkw",
     "posted_yt_at": "2026-11-29T16:50:31.898388+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "yt_seo_score": 89
   }
 ]
