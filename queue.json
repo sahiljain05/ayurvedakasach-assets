@@ -3244,5 +3244,48 @@
   "qc": "pass",
   "file": "clips/vabp6TV2s-I_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/vabp6TV2s-I_c1.mp4"
+ },
+ {
+  "id": "vabp6TV2s-I_c2",
+  "source": "vabp6TV2s-I.mp4",
+  "start": 203.89,
+  "end": 257.0,
+  "cut": [],
+  "topic": "we are told milk for calcium, eggs for strength; elephant, rhino, horse have strong bones eating grass and leaves - so why milk and eggs? sunday ho ya monday kabhi na khao ande",
+  "hook": "हाथी को कैल्शियम कहां से?",
+  "title": "हाथी को कैल्शियम कहां से मिलता है? दूध-अंडे पर आचार्य जी का सवाल",
+  "caption": "हाथी की हड्डियां इतनी मज़बूत, पर वो खाता क्या है? घास-फूस! 🐘\nआचार्य मनीष जी पूछते हैं: हमें बचपन से कहा गया कि कैल्शियम के लिए दूध पियो और ताकत के लिए अंडे खाओ, जबकि हाथी, गैंडा और घोड़ा पत्तों और घास से ही पोषण लेते हैं।\nउनका कहना है: संडे हो या मंडे, कभी ना खाओ अंडे।\n\n#AyurvedaKaSach #AcharyaManishJi #PlantBasedDiet #Calcium #Vegetarian #HealthyEating #आयुर्वेद",
+  "cta": "आप कैल्शियम के लिए क्या खाते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=vabp6TV2s-I",
+  "pool_id": "vabp6TV2s-I",
+  "broll": [
+   [
+    14.11,
+    18.01
+   ],
+   [
+    23.31,
+    27.01
+   ]
+  ],
+  "tightened": {
+   "orig_source": "vabp6TV2s-I.mp4",
+   "orig_start": 203.89,
+   "orig_end": 257.0,
+   "cuts": [
+    [
+     239.32,
+     240.0
+    ]
+   ],
+   "removed_s": 0.68
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/vabp6TV2s-I_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/vabp6TV2s-I_c2.mp4"
  }
 ]
