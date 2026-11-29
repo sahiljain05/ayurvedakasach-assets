@@ -1,5 +1,7 @@
 # SEO update for HxCy2IOcLpQ (user approved, 29 Nov)
 
+**Status: APPLIED 29 Nov 2026** (videos.update snippet+localizations, thumbnail untouched). Title/tags/category 27/hi+hi/en localization verified by readback. Chapters: 00:00 intro, 00:10 नियम 1 (true start 00:08; moved to 00:10 because YouTube needs ≥10 s per chapter), 01:17, 02:22, 03:12, 03:58, 04:43, 06:05 सारांश. Units: 105 (2 updates × 50 + 5 list). Old snippet: work/long/L2026-11-27/snippet.bak-2026-11-29_seo.json.
+
 Keyword research (YouTube autocomplete, hl=hi gl=IN, 29 Nov): top searches are
 "khana khane ka sahi tarika", "khana khane ka sahi tarika kya hai", "खाना खाने का सही तरीका (क्या है)",
 "khana khane ke niyam", "ayurved ke anusar khana khane ke niyam", "आयुर्वेद के अनुसार खान पान".
