@@ -3402,10 +3402,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "mF0uxM4hG70",
-    "posted_yt_at": "2026-11-30T05:20:32.787978+00:00"
+    "posted_yt_at": "2026-11-30T05:20:32.787978+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "vP1jso5rn10_c1",
