@@ -43,7 +43,7 @@ ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv4
        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
 FONT = "Noto Sans Devanagari"
 HARD = [(b, "banned claim") for b in P.BANNED] + [(r"(?<!\d)\d{10}(?!\d)|\+91|(?<!\d)\d{5}[ -]\d{5}(?!\d)", "phone number")]
-FLAG = S.SEO_BANNED + [r"हॉस्पिटल|अस्पताल|hospital", r"बिस्वरूप|biswaroop|\bBRC\b|डीआईपी|\bDIP\b", r"मरीज|patient",
+FLAG = S.SEO_BANNED + [r"हॉस्पिटल|अस्पताल|hospital", r"बिस्वरूप|biswaroop|\bBRC\b|डीआईपी|\bDIP\b", r"नेहा|\bneha\b", r"मरीज|patient",
                        r"दवा|दवाई|medicine|गोली", r"बीमारी|रोग", r"रुपये|रुपए|₹|पैकेज|package|फीस|\bfees?\b", r"कैंप|camp"]
 
 

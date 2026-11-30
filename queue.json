@@ -3428,7 +3428,7 @@
     "speaker": "Dr. Neha Sharma (BAMS)",
     "credit_line": "🎥 Clip: Dr. Neha Sharma · Acharya Manish Ji official YouTube · https://www.youtube.com/watch?v=vP1jso5rn10",
     "pool_id": "vP1jso5rn10",
-    "status": "posted_ig",
+    "status": "deleted",
     "qc": "pass",
     "file": "clips/vP1jso5rn10_c1.mp4",
     "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/vP1jso5rn10_c1.mp4",
@@ -3491,6 +3491,13 @@
     "yt_seo_score": 100,
     "yt_video_id": "ougwOX5tOIU",
     "posted_yt_at": "2026-11-30T07:20:35.012306+00:00",
-    "yt_seo_status": "done"
+    "yt_seo_status": "done",
+    "deleted_at": "2026-11-30T08:01:10.137511+00:00",
+    "reason": "user: no Dr. Neha content",
+    "deleted_platforms": {
+      "yt": "deleted",
+      "fb": "deleted",
+      "ig": "failed: API 400 code 100 subcode 33 Unsupported delete request; delete manually in IG app"
+    }
   }
 ]

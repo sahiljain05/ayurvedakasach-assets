@@ -14,7 +14,7 @@ Replaces the stricter parts of the clip compliance screen in daily_prompt.md, se
 1. Cure/guarantee claims for any disease: "theek ho jayega", "jad se khatm", "100%", "guarantee", "kabhi nahi hoga", "ilaaj" presented as a cure, reversing a disease.
 2. Anything that tells or implies to stop, skip, reduce or avoid medicine, insulin, chemo, dialysis, biopsy, surgery or a doctor's treatment.
 3. Patient testimonials or identifiable patients (face/name/number) without documented consent.
-Also still banned: Dr. Biswaroop Roy Chowdhury footage/voice, hospital/package/price promos, specific herb dosages for a disease.
+Also still banned: Dr. Biswaroop Roy Chowdhury footage/voice, Dr. Neha / Dr. Neha Sharma (BAMS, HiiMS staff doctor) footage/voice/credit (user decision 30 Nov 2026; drop any window where she speaks), hospital/package/price promos, specific herb dosages for a disease.
 If a hard-line sentence sits inside an otherwise good window, cut that sentence cleanly (complete sentences before/after) or drop the window.
 
 ## 3. Reel length

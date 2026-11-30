@@ -19,7 +19,7 @@ Both formats must add original value so they are not plain re-uploads (YouTube r
 - Optional short b-roll from our own assets only (no stock without licence).
 
 ## 3. Compliance (stricter, because auto-post)
-- Same screen as Shorts on every segment AND on the joined transcript: no cure/disease claims, no disease names as promise, no stop-medicine hints, no patient testimonials or patients on screen, no Q&A about a named disease, no hospital/package/price/phone promo, no Dr. Biswaroop footage or voice.
+- Same screen as Shorts on every segment AND on the joined transcript: no cure/disease claims, no disease names as promise, no stop-medicine hints, no patient testimonials or patients on screen, no Q&A about a named disease, no hospital/package/price/phone promo, no Dr. Biswaroop footage or voice, no Dr. Neha / Dr. Neha Sharma (BAMS, HiiMS staff doctor) footage, voice or credit (user decision 30 Nov 2026).
 - A segment must start and end on complete sentences; cut out claims inside a segment only if the cut is clean, else drop the segment.
 - Chirp 3 transcript of the final joined video is re-checked before upload; if anything fails, don't post: move to work/long_review/ and log the reason.
 - Face/speaker QC on every segment (no wrong speaker, no long crowd shots).
