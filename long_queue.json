@@ -26,7 +26,12 @@
     "yt_video_id": "sF0aXSvx74Y",
     "url": "https://www.youtube.com/watch?v=sF0aXSvx74Y",
     "posted_at": "2026-12-01T13:30:12.210183+00:00",
-    "done": [],
+    "done": [
+      "thumbnail",
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 97,
     "thumb": "/opt/aks/work/long/L2026-12-01/thumb.jpg"
   }
