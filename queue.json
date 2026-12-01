@@ -3727,7 +3727,58 @@
     "fb_video_id": "1192025026686479",
     "posted_fb_at": "2026-12-01T05:10:12.044276+00:00",
     "ig_media_id": "18166709188498423",
-    "posted_ig_at": "2026-12-01T07:01:04.117686+00:00"
+    "posted_ig_at": "2026-12-01T07:01:04.117686+00:00",
+    "yt_seo": {
+      "primary": "बीमारी कैसे बनती है",
+      "primary_hinglish": "bimari kaise banti hai",
+      "secondary": [
+        "dil ko healthy kaise rakhe",
+        "दिल को स्वस्थ कैसे रखें",
+        "dil ki nason me jamav",
+        "धमनियों में जमाव"
+      ],
+      "title": "बीमारी कैसे बनती है? धमनियों में जमाव 10-12 साल से | Dr. Ish Sharma",
+      "lead": "बीमारी कैसे बनती है? इस क्लिप में Dr. Ish Sharma समझाते हैं कि बीमारी रातों-रात नहीं आती। यह सालों की गलत आदतों से धीरे-धीरे बनती है, और धमनियों में जमाव बचपन से ही शुरू हो सकता है।",
+      "points": [
+        "• हमारा शरीर बीमार पड़ने के लिए नहीं बना है, एक बीमारी कमाने में बहुत मेहनत लगती है",
+        "• गलत डाइट, ज़्यादा स्ट्रेस, प्रदूषण, चोट और बढ़ती उम्र का असर कई सालों तक जमा होता है",
+        "• 10-12 साल की उम्र से ही धमनियों में फोम सेल नाम का पदार्थ जमने लगता है",
+        "• साल-दर-साल यह जमाव गाढ़ा होता जाता है और धमनियों को सख्त कर देता है",
+        "• इसलिए शरीर में यह जमाव न बढ़े, इसके लिए डाइट सुधारना बहुत ज़रूरी है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#दिलकीसेहत",
+        "#सहीडाइट"
+      ],
+      "playlist": "diet",
+      "en_title": "How does disease build up? Artery deposits start at age 10-12 | Dr. Ish Sharma",
+      "en_description": "Dr. Ish Sharma explains that disease builds up over many years, that deposits in the arteries can begin as early as age 10-12, and why correcting your diet matters.",
+      "comment": "आपने अपनी डाइट में आखिरी बार क्या बदलाव किया? 👇",
+      "source_url": "https://www.youtube.com/watch?v=btp7a9t_vs0"
+    },
+    "yt_title": "बीमारी कैसे बनती है? धमनियों में जमाव 10-12 साल से | Dr. Ish Sharma",
+    "yt_tags": [
+      "bimari kaise banti hai",
+      "बीमारी कैसे बनती है",
+      "dil ko healthy kaise rakhe",
+      "दिल को स्वस्थ कैसे रखें",
+      "dil ki nason me jamav",
+      "धमनियों में जमाव",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "06ULdrt9N0o",
+    "posted_yt_at": "2026-12-01T07:20:42.958708+00:00"
   },
   {
     "id": "btp7a9t_vs0_c2",
