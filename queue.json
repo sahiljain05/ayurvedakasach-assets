@@ -3903,7 +3903,60 @@
     "fb_video_id": "4629587380630751",
     "posted_fb_at": "2026-12-01T12:40:10.256326+00:00",
     "ig_media_id": "18178448608399904",
-    "posted_ig_at": "2026-12-01T15:01:02.597299+00:00"
+    "posted_ig_at": "2026-12-01T15:01:02.597299+00:00",
+    "yt_seo": {
+      "primary": "ज़्यादा खाना खाने से क्या होता है",
+      "primary_hinglish": "zyada khana khane se kya hota hai",
+      "secondary": [
+        "jyada khana khane se kya nuksan hota hai",
+        "overeating ke nuksan",
+        "kam khana khane ke fayde",
+        "khana kam khane ke kya fayde hain",
+        "fasting ke fayde in hindi"
+      ],
+      "title": "ज़्यादा खाना खाने से क्या होता है? | Dr. Ish Sharma",
+      "lead": "ज़्यादा खाना खाने से क्या होता है? इस क्लिप में Dr. Ish Sharma बताते हैं कि हम ज़रूरत से कहीं ज़्यादा खा रहे हैं। वे यह भी बताते हैं कि खाना कम करने और सही तरीके से उपवास रखने का रास्ता क्या है।",
+      "points": [
+        "• ज़्यादातर बीमारियाँ कैलोरी ओवरलोड से होती हैं, यानी ज़रूरत से ज़्यादा खाने से।",
+        "• दुनिया में भूख से कम और ओवरईटिंग से ज़्यादा लोग मर रहे हैं।",
+        "• सवाल यह है कि हम खाना खा रहे हैं या खाना हमें खा रहा है।",
+        "• आयुर्वेद डॉक्टर से पूछकर उपवास, लंघन या व्रत रखना शुरू कीजिए।",
+        "• खाना कम कीजिए और असली भूख लगने पर ही खाइए।"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#ओवरईटिंग",
+        "#उपवास"
+      ],
+      "playlist": "diet",
+      "en_title": "What happens when you overeat? | Dr. Ish Sharma",
+      "en_description": "Dr. Ish Sharma explains that most diseases come from calorie overload, that more people die of overeating than of hunger, and advises fasting under an Ayurveda doctor's guidance and eating only when truly hungry.",
+      "comment": "आप हफ्ते में कोई उपवास रखते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=btp7a9t_vs0"
+    },
+    "yt_title": "ज़्यादा खाना खाने से क्या होता है? | Dr. Ish Sharma",
+    "yt_tags": [
+      "zyada khana khane se kya hota hai",
+      "ज़्यादा खाना खाने से क्या होता है",
+      "jyada khana khane se kya nuksan hota hai",
+      "overeating ke nuksan",
+      "kam khana khane ke fayde",
+      "khana kam khane ke kya fayde hain",
+      "fasting ke fayde in hindi",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "Yo3kgsHqgX0",
+    "posted_yt_at": "2026-12-01T15:20:31.232036+00:00"
   },
   {
     "id": "9zgouWUD-Bk_c1",
