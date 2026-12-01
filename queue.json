@@ -3758,5 +3758,27 @@
   "qc": "pass",
   "file": "clips/btp7a9t_vs0_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c2.mp4"
+ },
+ {
+  "id": "btp7a9t_vs0_c4",
+  "source": "btp7a9t_vs0_w4.mp4",
+  "start": 4.57,
+  "end": 37.4,
+  "cut": [],
+  "topic": "most diseases come from calorie overload; more people die of overeating than hunger; fast under an Ayurveda doctor's guidance, eat only on real hunger",
+  "hook": "खाना हमें खा रहा है?",
+  "title": "भूख से कम, ओवरईटिंग से ज़्यादा लोग बीमार? | Dr. Ish Sharma",
+  "caption": "हम खाना खा रहे हैं या खाना हमें खा रहा है? 🍽️\nDr. Ish Sharma (Acharya Manish Ji के official channel पर) कहते हैं: ज़्यादातर बीमारियों के पीछे कैलोरी ओवरलोड है, हम ज़रूरत से कहीं ज़्यादा खा रहे हैं।\nउनकी सलाह: आयुर्वेद डॉक्टर से पूछकर उपवास/लंघन शुरू कीजिए, खाना कम कीजिए और असली भूख लगने पर ही खाइए।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Overeating #Fasting #Langhan #आयुर्वेद",
+  "cta": "आप हफ्ते में कोई उपवास रखते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Dr. Ish Sharma",
+  "credit_line": "🎥 Clip: Dr. Ish Sharma · Acharya Manish Ji official YouTube · https://www.youtube.com/watch?v=btp7a9t_vs0",
+  "live_id": "btp7a9t_vs0",
+  "live_offset": 3550.2,
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/btp7a9t_vs0_c4.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c4.mp4"
  }
 ]
