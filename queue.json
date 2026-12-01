@@ -3724,5 +3724,39 @@
   "qc": "pass",
   "file": "clips/btp7a9t_vs0_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c1.mp4"
+ },
+ {
+  "id": "btp7a9t_vs0_c2",
+  "source": "btp7a9t_vs0_w2.mp4",
+  "start": 2.85,
+  "end": 39.56,
+  "cut": [],
+  "topic": "most of your worries never come true, but the stress they cause raises cortisol; vishado roga vardhananam",
+  "hook": "आपके ज़्यादातर स्ट्रेस झूठे हैं!",
+  "title": "आपकी ज़्यादातर चिंताएं झूठी निकलती हैं! | Dr. Ish Sharma",
+  "caption": "कल क्या होगा, परसों क्या होगा… ज़्यादातर चिंताएं कभी सच ही नहीं होतीं! 🧠\nDr. Ish Sharma (Acharya Manish Ji के official channel पर) कहते हैं: अपनी परेशानियों की लिस्ट बनाइए, ज़्यादातर झूठी निकलेंगी। पर जब तक वो झूठी साबित हों, तनाव शरीर पर असर डालता रहता है।\nवो आयुर्वेद का सूत्र 'विषादो रोगवर्धनानाम्' याद दिलाते हैं: स्ट्रेस हर बीमारी को बढ़ाता है। इसलिए: Easy living, simple thinking.\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Stress #MentalHealth #SimpleLiving #आयुर्वेद",
+  "cta": "आपकी कौन-सी चिंता बाद में झूठी निकली?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Dr. Ish Sharma",
+  "credit_line": "🎥 Clip: Dr. Ish Sharma · Acharya Manish Ji official YouTube · https://www.youtube.com/watch?v=btp7a9t_vs0",
+  "live_id": "btp7a9t_vs0",
+  "live_offset": 577.5,
+  "tightened": {
+   "orig_source": "btp7a9t_vs0_w2.mp4",
+   "orig_start": 2.85,
+   "orig_end": 39.56,
+   "cuts": [
+    [
+     17.76,
+     18.44
+    ]
+   ],
+   "removed_s": 0.68
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/btp7a9t_vs0_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c2.mp4"
  }
 ]
