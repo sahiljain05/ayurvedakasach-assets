@@ -3780,5 +3780,47 @@
   "qc": "pass",
   "file": "clips/btp7a9t_vs0_c4.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c4.mp4"
+ },
+ {
+  "id": "9zgouWUD-Bk_c1",
+  "source": "9zgouWUD-Bk_w1.mp4",
+  "start": 47.93,
+  "end": 86.52,
+  "cut": [],
+  "topic": "digestion so strong you could digest a stone; light fasting after a heavy night; langhanam param aushadham",
+  "hook": "ऐसा पाचन कि पत्थर भी पच जाए!",
+  "title": "पाचन ऐसा कि पत्थर भी पच जाए! लंघनम् परम औषधम् | Dr. Yashika Jain",
+  "caption": "आपका पाचन ऐसा होना चाहिए कि पत्थर भी पचा लें! 🔥\nDr. Yashika Jain (Acharya Manish Ji के official channel पर) अपने गुरु जी की बात बताती हैं: थोड़ा बाहर का खाया और बीमार पड़ गए, ये आयुर्वेद नहीं है। शरीर को रोज़ की प्रैक्टिस से मज़बूत बनाना है।\nउनकी सलाह: रात को कुछ गलत खा लिया हो, तो सुबह थोड़ा उपवास कर लीजिए। आयुर्वेदिक परंपरा में कहा गया है: 'लंघनम् परम औषधम्'।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Digestion #Agni #Fasting #आयुर्वेद",
+  "cta": "भारी खाने के बाद अगली सुबह आप क्या करते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Dr. Yashika Jain",
+  "credit_line": "🎥 Clip: Dr. Yashika Jain · Acharya Manish Ji official YouTube · https://www.youtube.com/watch?v=9zgouWUD-Bk",
+  "live_id": "9zgouWUD-Bk",
+  "live_offset": 113.7,
+  "tightened": {
+   "orig_source": "9zgouWUD-Bk_w1.mp4",
+   "orig_start": 47.93,
+   "orig_end": 86.52,
+   "cuts": [
+    [
+     52.36,
+     53.44
+    ],
+    [
+     74.2,
+     74.88
+    ],
+    [
+     76.88,
+     77.56
+    ]
+   ],
+   "removed_s": 2.44
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/9zgouWUD-Bk_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/9zgouWUD-Bk_c1.mp4"
  }
 ]
