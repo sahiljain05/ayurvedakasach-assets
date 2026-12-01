@@ -3720,12 +3720,14 @@
     "credit_line": "🎥 Clip: Dr. Ish Sharma · Acharya Manish Ji official YouTube · https://www.youtube.com/watch?v=btp7a9t_vs0",
     "live_id": "btp7a9t_vs0",
     "live_offset": 452.4,
-    "status": "ready",
+    "status": "posted_ig",
     "qc": "pass",
     "file": "clips/btp7a9t_vs0_c1.mp4",
     "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c1.mp4",
     "fb_video_id": "1192025026686479",
-    "posted_fb_at": "2026-12-01T05:10:12.044276+00:00"
+    "posted_fb_at": "2026-12-01T05:10:12.044276+00:00",
+    "ig_media_id": "18166709188498423",
+    "posted_ig_at": "2026-12-01T07:01:04.117686+00:00"
   },
   {
     "id": "btp7a9t_vs0_c2",
