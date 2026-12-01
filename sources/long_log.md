@@ -34,3 +34,22 @@ One entry per long video: topic, format, segments (source id + original timestam
 - dropped: EpBx-Ikiyyw / Lxfrc3VeLGE / DKxueUT9V6k / UdheBvq8ukA / 1pHhrZKjp34 (burned-in phone number / CALL NOW / HiiMS admission promo), gAQYvwfPYJg + JAJmonUPeyY (disease-claim title overlay, third-party show), 8CImGfdXc5s 9158-9215 (crowd shots only), wuYzX-_AFl8 (stock b-roll), Ph6GRvUZN1Y (promo poster, <40 s usable), pET8b5mZhCw 3945-4004 (face QC fail, wide stage), I-Ayh9XxAsc 784-789 (audience close-ups), 2Q26zAao1Vg 0-6.9 (stock image, 'सारी बीमारी की जड़')
 - URL: (set by post_yt_long.py)
 
+## L2026-12-01 posted 2026-12-01 19:00 IST
+- topic: रात की आदतें और नींद
+- format: compilation
+- thumbnail chosen: thumb_a.jpg by checks (score) (scores a=154.3, b=153.7)
+- CTA question: आप सोने से कितनी देर पहले फोन छोड़ते हैं? (mid-video at 128.6 s + end card + comment)
+- title: सोने का सही तरीका: रात की 6 आदतें | आचार्य मनीष जी के नियम
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title)
+- duration: 06:20 (380 s)
+- URL: https://www.youtube.com/watch?v=sF0aXSvx74Y
+- segments (source id + original timestamps):
+  - I-Ayh9XxAsc 13:09-13:54 · शरीर में है हीलिंग पावर
+  - I-Ayh9XxAsc 13:54-15:09 · रात को शरीर कैसे चार्ज होता है
+  - 2Q26zAao1Vg 00:06-00:50 · नियम 1: सोने से पहले मोबाइल दूर
+  - DmWr7zGSa84 46:20-47:20 (cuts [[20.6, 23.5]]) · नियम 2: पानी और ज़ीरो वाट बल्ब
+  - JY8TSvbsrpc 00:32-01:54 (cuts [[74.4, 84.3]]) · नियम 3: ब्रश, दिशा और बाईं करवट
+  - mTf1Alqlvu8 00:23-01:06 (cuts [[37.3, 39.35]]) · नियम 4: सिरहाने अदरक-हल्दी
+- shorts linked: 0
+- Shorts reuse: 28%
+
