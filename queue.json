@@ -3821,7 +3821,58 @@
     "fb_video_id": "1143509148455945",
     "posted_fb_at": "2026-12-01T07:10:12.563704+00:00",
     "ig_media_id": "18102550454433469",
-    "posted_ig_at": "2026-12-01T12:30:42.943768+00:00"
+    "posted_ig_at": "2026-12-01T12:30:42.943768+00:00",
+    "yt_seo": {
+      "primary": "स्ट्रेस कैसे कम करें",
+      "primary_hinglish": "stress kaise kam kare",
+      "secondary": [
+        "chinta kaise dur kare",
+        "overthinking kaise band kare",
+        "mental stress kaise kam kare",
+        "stress se hone wali bimari"
+      ],
+      "title": "स्ट्रेस कैसे कम करें? ज़्यादातर चिंताएं झूठी निकलती हैं",
+      "lead": "स्ट्रेस कैसे कम करें? इस क्लिप में Dr. Ish Sharma बताते हैं कि हमारी ज़्यादातर चिंताएं कभी सच ही नहीं होतीं, फिर भी वो हमें लंबे समय तक तनाव देती रहती हैं।",
+      "points": [
+        "• अपनी परेशानियों की लिस्ट बनाइए, उनमें से ज़्यादातर बाद में झूठी निकलेंगी",
+        "• कोई चिंता कल झूठी निकलती है, कोई 10 साल बाद, पर तब तक वो तनाव देती रहती है",
+        "• तनाव से कॉर्टिसोल लेवल बढ़ा रहता है और बीमारियां आती रहती हैं",
+        "• आयुर्वेद का सूत्र 'विषादो रोगवर्धनानाम्': स्ट्रेस हर बीमारी को बढ़ाता है",
+        "• इसलिए ज़िंदगी सरल रखिए: Easy living, simple thinking"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#Stress",
+        "#चिंता"
+      ],
+      "playlist": "general",
+      "en_title": "How to reduce stress? Most of your worries turn out to be false",
+      "en_description": "Dr. Ish Sharma explains that most of our worries never come true, yet the stress they cause keeps cortisol high, and recalls the Ayurvedic sutra that grief and stress make every illness worse.",
+      "comment": "आपकी कौन-सी चिंता बाद में झूठी निकली? 👇",
+      "source_url": "https://www.youtube.com/watch?v=btp7a9t_vs0"
+    },
+    "yt_title": "स्ट्रेस कैसे कम करें? ज़्यादातर चिंताएं झूठी निकलती हैं",
+    "yt_tags": [
+      "stress kaise kam kare",
+      "स्ट्रेस कैसे कम करें",
+      "chinta kaise dur kare",
+      "overthinking kaise band kare",
+      "mental stress kaise kam kare",
+      "stress se hone wali bimari",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "ulaYYGP2tKM",
+    "posted_yt_at": "2026-12-01T12:50:36.661579+00:00"
   },
   {
     "id": "btp7a9t_vs0_c4",
