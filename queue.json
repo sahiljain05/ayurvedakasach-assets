@@ -3653,57 +3653,6 @@
   "yt_seo_status": "done"
  },
  {
-  "id": "ojYoAQfyj60_c2",
-  "source": "ojYoAQfyj60_w2.mp4",
-  "start": 8.41,
-  "end": 48.56,
-  "cut": [
-   [
-    34.3,
-    35.6
-   ]
-  ],
-  "topic": "samosa example: a food is not healthy just because it gives you no gas right away",
-  "hook": "गैस नहीं बनी, तो समोसा हेल्दी?",
-  "title": "गैस नहीं बनी तो समोसा हेल्दी? आचार्य मनीष जी का जवाब",
-  "caption": "समोसा खाकर गैस नहीं बनी, तो क्या वो हेल्दी है? 🥟\nआचार्य मनीष जी समझाते हैं: दो लोगों ने समोसा खाया, एक को तुरंत गैस बनी, दूसरे को नहीं। जिसकी बॉडी तुरंत रिस्पॉन्स देती है उसे हम एलर्जी कह देते हैं, पर जिसकी बॉडी चुप है, नुकसान उसके अंदर भी होता है।\nआचार्य जी के अनुसार, तुरंत तकलीफ न होना किसी चीज़ के अच्छे होने का सबूत नहीं है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Digestion #JunkFood #HealthyEating #आयुर्वेद",
-  "cta": "क्या आप भी सोचते थे कि जो चीज़ सूट करे वो हेल्दी है?",
-  "research_short": "",
-  "research": [],
-  "speaker": "Acharya Manish Ji",
-  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=ojYoAQfyj60",
-  "live_id": "ojYoAQfyj60",
-  "live_offset": 4526.0,
-  "tightened": {
-   "orig_source": "ojYoAQfyj60_w2.mp4",
-   "orig_start": 8.41,
-   "orig_end": 48.56,
-   "cuts": [
-    [
-     12.52,
-     13.36
-    ],
-    [
-     17.96,
-     20.12
-    ],
-    [
-     21.08,
-     21.76
-    ],
-    [
-     34.3,
-     35.6
-    ]
-   ],
-   "removed_s": 4.98
-  },
-  "status": "needs_review",
-  "qc": "pass",
-  "file": "clips/ojYoAQfyj60_c2.mp4",
-  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ojYoAQfyj60_c2.mp4"
- },
- {
   "id": "btp7a9t_vs0_c1",
   "source": "btp7a9t_vs0_w1.mp4",
   "start": 6.16,
