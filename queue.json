@@ -4204,5 +4204,61 @@
   "qc": "pass",
   "file": "clips/E3q5jo_LgAg_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/E3q5jo_LgAg_c3.mp4"
+ },
+ {
+  "id": "E3q5jo_LgAg_c4",
+  "source": "E3q5jo_LgAg_w2.mp4",
+  "start": 10.37,
+  "end": 72.0,
+  "topic": "time as medicine: 'medicine' means anything that gives relief (air as medicine); the body runs on the sun, and after 6 pm digestive enzymes and hormones don't come",
+  "hook": "6 बजे के बाद खाना क्यों नहीं?",
+  "title": "टाइम एज मेडिसिन: शाम 6 बजे के बाद खाना क्यों नहीं? | आचार्य मनीष जी",
+  "caption": "शाम 6 बजे के बाद खाना क्यों नहीं? ⏰\nआचार्य मनीष जी का फॉर्मूला: 'टाइम एज मेडिसिन'। मेडिसिन का मतलब सिर्फ दवाई नहीं, हर वो चीज़ जो राहत दे, हवा भी और सही समय भी।\nआचार्य जी बताते हैं कि हमारा शरीर सूरज के हिसाब से चलता है, और उनके अनुसार 6 बजे के बाद खाना पचाने वाले एंजाइम्स और हार्मोन्स साथ नहीं देते।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #TimeAsMedicine #Dinner #Digestion #आयुर्वेद",
+  "cta": "आप रात का खाना कितने बजे खाते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=E3q5jo_LgAg",
+  "live_id": "E3q5jo_LgAg",
+  "live_offset": 1360,
+  "transcript": "E3q5jo_LgAg_w2.json",
+  "cut": [
+   [
+    39.5,
+    45.7
+   ],
+   [
+    64.44,
+    65.98
+   ]
+  ],
+  "tightened": {
+   "orig_source": "E3q5jo_LgAg_w2.mp4",
+   "orig_start": 10.37,
+   "orig_end": 72.0,
+   "cuts": [
+    [
+     39.5,
+     45.7
+    ],
+    [
+     52.4,
+     53.12
+    ],
+    [
+     55.48,
+     56.2
+    ],
+    [
+     64.44,
+     65.98
+    ]
+   ],
+   "removed_s": 9.18
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/E3q5jo_LgAg_c4.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/E3q5jo_LgAg_c4.mp4"
  }
 ]
