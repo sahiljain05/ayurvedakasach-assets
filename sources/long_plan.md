@@ -6,7 +6,8 @@ Rotation: 3 topic compilations : 1 single long segment. The build session keeps 
 |---|---|---|---|
 | 2026-11-27 (Fri) | compilation | खाने के नियम: कब, कैसे और क्या खाएं (आचार्य जी के नियम) | ready (खाना खाने का सही तरीका: आचार्य जी के 6 नियम \| Ayurveda Diet) |
 | 2026-12-01 (Tue) | compilation | रात की आदतें और नींद | ready (सोने का सही तरीका: रात की 6 आदतें \| आचार्य मनीष जी के नियम) |
-| 2026-12-04 (Fri) | compilation | सुबह की दिनचर्या: आचार्य जी के नियम | planned |
+| 2026-12-04 (Fri) | compilation | सुबह की दिनचर्या: आचार्य जी के नियम | ready (सुबह उठते ही क्या करना चाहिए? आचार्य जी के 5 नियम \| सुबह की दिनचर्या) |
 | 2026-12-08 (Tue) | single | one continuous 6-12 min lifestyle explanation by Acharya Ji (best stretch from live_videos.txt) | planned |
 | 2026-12-11 (Fri) | compilation | पानी कब और कैसे पिएं (आचार्य जी के नियम) | planned |
 | 2026-12-15 (Tue) | compilation | पैदल चलना, धूप और व्यायाम (आचार्य जी के नियम) | planned |
+| 2026-12-18 (Fri) | compilation | सर्दियों में खान-पान और दिनचर्या (आचार्य जी के नियम) | planned |

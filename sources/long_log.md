@@ -55,3 +55,11 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-01 thumbnail: uploaded thumb_a.jpg (sF0aXSvx74Y)
 
+
+## L2026-12-04 BUILT (2026-12-02), status ready, post 2026-12-04 19:00 IST
+- topic: सुबह की दिनचर्या (compilation), title: सुबह उठते ही क्या करना चाहिए? आचार्य जी के 5 नियम | सुबह की दिनचर्या
+- duration: 6:09 (369.4 s), 1 build (+1 restart of the same build, stopped early for a tool timeout); thumb a (nU2PjgftoNk stage frame; vertical sources fail the face-on-one-side check)
+- Shorts reuse: long_build 0% (matches by video id only). Counted by hand, same speech re-uploaded under other ids: XxUQrxLH02A 23.6-49.1 = w5EpsKIMGIA_c1 (~26 s); N6qDiATK54I ukadu/ginger part = Wd2ia1AycRY_c2 (~25 s) -> ~51 s / 327 s = ~16%. N6qDi 103-122 also repeats ~20 s of the 1 Dec long video (mTf1Alqlvu8 segment, same interview)
+- segments (source id, original seconds): XxUQrxLH02A 0.4-49.1; N6qDiATK54I 56.4-122.7; NoNknMw0LrM 0.0-91.7; nU2PjgftoNk 5896.9-5947.8; N6qDiATK54I 122.9-192.7
+- dropped: oAUTKUqdZzU 1461-1596 (Dr. Neha), 0wYD__uCsf8 ('बीमारियों से बचाती है' overlay), 8DqAuLhQCwM (stock-image template), POZt-70c3dA / 7C7jG6kmwZY 406-452 / -e4MAVCp1PU (burned-in phone numbers), EpBx-Ikiyyw (CALL NOW promo), uTVZNUuxU88 / R4sM4wUvV64 (cancer/heart/diabetes claims), 2JR1K2_Kdps (garbled, 'कोई हॉस्पिटल नहीं चाहिए')
+- CTA: आप सुबह उठकर सबसे पहले क्या करते हैं? (mid-video 123.0 s + end card + comment)
