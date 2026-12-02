@@ -4060,5 +4060,51 @@
   "qc": "pass",
   "file": "clips/btp7a9t_vs0_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/btp7a9t_vs0_c3.mp4"
+ },
+ {
+  "id": "9msc0XUtuLY_c2",
+  "source": "9msc0XUtuLY_w1.mp4",
+  "start": 28.29,
+  "end": 98.2,
+  "topic": "Ayurveda: vata is the mover, pitta and kapha are 'lame'; no machine measures vata, only nadi pariksha; mental disorders start with vata imbalance, emotions are its biggest cause",
+  "hook": "हवा को मापने की कोई मशीन है?",
+  "title": "वात ही चलायमान है: मन के विकार और वात | Dr. Yashika Jain",
+  "caption": "हवा (वात) को मापने की कोई मशीन है क्या? 🤔\nDr. Yashika Jain (Acharya Manish Ji के official channel पर) बताती हैं कि वात को कोई मशीन नहीं माप सकती, आयुर्वेदिक वैद्य उसे नाड़ी से परखते हैं। उनके अनुसार वात बिगड़े तो पित्त और कफ भी बिगड़ते हैं।\nउनकी बात: मानसिक विकारों की शुरुआत वात से होती है, और इमोशंस इसका सबसे बड़ा कारण हैं।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Vata #Tridosha #NadiPariksha #आयुर्वेद",
+  "cta": "आपका वात कब सबसे ज़्यादा बिगड़ता है?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Dr. Yashika Jain",
+  "credit_line": "🎥 Clip: Dr. Yashika Jain · Acharya Manish Ji official YouTube · https://www.youtube.com/watch?v=9msc0XUtuLY",
+  "live_id": "9msc0XUtuLY",
+  "live_offset": 942,
+  "transcript": "9msc0XUtuLY_w1.json",
+  "tightened": {
+   "orig_source": "9msc0XUtuLY_w1.mp4",
+   "orig_start": 28.29,
+   "orig_end": 98.2,
+   "cuts": [
+    [
+     43.08,
+     43.96
+    ],
+    [
+     49.88,
+     50.8
+    ],
+    [
+     60.04,
+     61.0
+    ],
+    [
+     79.88,
+     80.72
+    ]
+   ],
+   "removed_s": 3.6
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/9msc0XUtuLY_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/9msc0XUtuLY_c2.mp4"
  }
 ]
