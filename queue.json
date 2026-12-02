@@ -4404,7 +4404,11 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_seo": {
       "primary": "सूरज ढलने के बाद खाना क्यों नहीं",
@@ -4436,7 +4440,8 @@
       "source_url": "https://www.youtube.com/watch?v=E3q5jo_LgAg"
     },
     "yt_video_id": "Ve_yEydANlc",
-    "posted_yt_at": "2026-12-02T16:50:35.360211+00:00"
+    "posted_yt_at": "2026-12-02T16:50:35.360211+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "E3q5jo_LgAg_c5",
