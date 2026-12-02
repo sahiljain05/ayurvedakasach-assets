@@ -4564,5 +4564,39 @@
   "qc": "pass",
   "file": "clips/E3q5jo_LgAg_c8.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/E3q5jo_LgAg_c8.mp4"
+ },
+ {
+  "id": "E3q5jo_LgAg_c9",
+  "source": "E3q5jo_LgAg_w6.mp4",
+  "start": 29.61,
+  "end": 71.08,
+  "topic": "wedding buffet from 8 pm to 12 am: soup, bhalle, papdi, chowmein, manchurian, milk, barfi, dinner, ice cream, coffee, kulfi, paan, eating non-stop for four hours strains the liver",
+  "hook": "शादी में 8 से 12 बजे तक खाते रहते हो?",
+  "title": "शादी में 8 से 12 बजे तक खाना = लीवर पर बोझ | आचार्य मनीष जी",
+  "caption": "शादी में 8 बजे सूप, 9 बजे मंचूरियन, 10 बजे खाना, 11 बजे आइसक्रीम... 🍽️\nआचार्य मनीष जी समझाते हैं कि शादी में हम 4 घंटे तक लगातार कुछ न कुछ खाते रहते हैं: पेट में जगह नहीं होती, फिर भी नीयत भूखी रहती है।\nआचार्य जी के अनुसार 8 से 12 बजे तक 'मशीन चलाने' का बोझ सीधा लीवर पर पड़ता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Liver #WeddingFood #Overeating #आयुर्वेद",
+  "cta": "शादी में आप सबसे ज्यादा क्या खाते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=E3q5jo_LgAg",
+  "live_id": "E3q5jo_LgAg",
+  "live_offset": 1287,
+  "transcript": "E3q5jo_LgAg_w6.json",
+  "tightened": {
+   "orig_source": "E3q5jo_LgAg_w6.mp4",
+   "orig_start": 29.61,
+   "orig_end": 71.08,
+   "cuts": [
+    [
+     59.96,
+     60.88
+    ]
+   ],
+   "removed_s": 0.92
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/E3q5jo_LgAg_c9.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/E3q5jo_LgAg_c9.mp4"
  }
 ]
