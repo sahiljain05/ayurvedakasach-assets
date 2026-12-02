@@ -4063,7 +4063,58 @@
     "ig_media_id": "18115389620266468",
     "posted_ig_at": "2026-12-02T02:31:10.515102+00:00",
     "fb_video_id": "2324265218425443",
-    "posted_fb_at": "2026-12-02T02:40:12.996728+00:00"
+    "posted_fb_at": "2026-12-02T02:40:12.996728+00:00",
+    "yt_seo": {
+      "primary": "हम बीमार क्यों पड़ते हैं",
+      "primary_hinglish": "ham bimar kyon padte hain",
+      "secondary": [
+        "ham bimar kyon padte hain",
+        "pachan agni kaise badhaye",
+        "मंदाग्नि क्या है",
+        "पाचन अग्नि कैसे बढ़ाएं",
+        "bina bhookh khana khana chahiye ya nahi"
+      ],
+      "title": "हम बीमार क्यों पड़ते हैं? आयुर्वेद का गोल्डन रूल | Dr. Ish Sharma",
+      "lead": "हम बीमार क्यों पड़ते हैं? इस क्लिप में Dr. Ish Sharma आयुर्वेद का सूत्र 'रोगाः सर्वेऽपि मन्देऽग्नौ' समझाते हैं और बताते हैं कि कमज़ोर अग्नि यानी मंदाग्नि को आयुर्वेद रोगों का सबसे बड़ा कारण क्यों मानता है।",
+      "points": [
+        "• जब अग्नि (मेटाबॉलिज्म) कमज़ोर होती है, तो खाना ठीक से नहीं पचता और पोषण सही से प्रोसेस नहीं होता",
+        "• बचा हुआ कचरा मल, मूत्र और पसीने से पूरा नहीं निकल पाता और धातुओं, त्वचा, दिल, किडनी, लिवर, दिमाग और आंखों में जमने लगता है",
+        "• आयुर्वेद में बैक्टीरिया और वायरस (भूत और जीवाणु) का भी वर्णन है, लेकिन सबसे बड़ा कारण कमज़ोर मेटाबॉलिज्म को बताया गया है",
+        "• अग्नि मज़बूत रखने का पहला नियम: बिना भूख के खाना नहीं, घड़ी देखकर खाना नहीं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#पाचन",
+        "#मंदाग्नि"
+      ],
+      "playlist": "digestion",
+      "en_title": "Why Do We Fall Ill? Ayurveda's Golden Rule | Dr. Ish Sharma",
+      "en_description": "Dr. Ish Sharma explains the Ayurvedic principle that weak digestive fire (mandagni) lets undigested residue settle in the body's tissues, and gives the first rule for keeping it strong: never eat without hunger.",
+      "comment": "आपको आखिरी बार असली भूख कब लगी थी? 👇",
+      "source_url": "https://www.youtube.com/watch?v=btp7a9t_vs0"
+    },
+    "yt_title": "हम बीमार क्यों पड़ते हैं? आयुर्वेद का गोल्डन रूल | Dr. Ish Sharma",
+    "yt_tags": [
+      "हम बीमार क्यों पड़ते हैं",
+      "ham bimar kyon padte hain",
+      "pachan agni kaise badhaye",
+      "मंदाग्नि क्या है",
+      "पाचन अग्नि कैसे बढ़ाएं",
+      "bina bhookh khana khana chahiye ya nahi",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 91,
+    "yt_video_id": "HNf9mkHivOs",
+    "posted_yt_at": "2026-12-02T02:50:34.431323+00:00"
   },
   {
     "id": "9msc0XUtuLY_c2",
