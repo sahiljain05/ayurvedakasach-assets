@@ -4267,7 +4267,60 @@
     "ig_media_id": "17926821123223175",
     "posted_ig_at": "2026-12-02T07:01:04.772203+00:00",
     "fb_video_id": "2321042908674634",
-    "posted_fb_at": "2026-12-02T07:10:12.844946+00:00"
+    "posted_fb_at": "2026-12-02T07:10:12.844946+00:00",
+    "yt_seo": {
+      "primary": "सोने की सही दिशा",
+      "primary_hinglish": "sone ki sahi disha",
+      "secondary": [
+        "kis disha me sir karke sona chahiye",
+        "left side sone ke fayde",
+        "subah uthne ka sahi tarika",
+        "khana khane ke baad susti kyon aati hai",
+        "khana khane ke baad neend kyu aati hai"
+      ],
+      "title": "सोने की सही दिशा कौन सी है? भारी खाने के बाद सुस्ती क्यों?",
+      "lead": "सोने की सही दिशा कौन सी है और किस करवट लेटना चाहिए? इस क्लिप में आचार्य मनीष जी सोने और उठने का तरीका बताते हैं, और समझाते हैं कि भारी खाने के बाद सुस्ती और नींद क्यों आती है।",
+      "points": [
+        "• रात को सिर पूर्व या दक्षिण दिशा में रखकर सोएं",
+        "• हमेशा बाईं करवट लेटें और सुबह दाईं करवट से उठें",
+        "• आंख खुलते ही न उठें, पहले लेटे-लेटे शरीर को हिलाएं",
+        "• आचार्य जी के अनुसार भारी या देर रात का खाना पचाने में 2.5-3 लीटर खून पेट की तरफ चला जाता है, इसलिए छोले-भटूरे या पराठों के बाद सुस्ती आती है",
+        "• इसीलिए लंबे सफर में ड्राइवर को हल्का खाना खाने की सलाह दी जाती है, और फल खाकर आने वाले लोग ज्यादा एक्टिव रहते हैं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#सोनेकीसहीदिशा",
+        "#दिनचर्या"
+      ],
+      "playlist": "routine",
+      "en_title": "What is the right direction to sleep? Why do you feel sluggish after a heavy meal?",
+      "en_description": "Acharya Manish Ji explains which direction to sleep in, which side to lie on and how to get up, and why heavy meals make you feel drowsy.",
+      "comment": "आप किस करवट सोते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=E3q5jo_LgAg"
+    },
+    "yt_title": "सोने की सही दिशा कौन सी है? भारी खाने के बाद सुस्ती क्यों?",
+    "yt_tags": [
+      "सोने की सही दिशा",
+      "sone ki sahi disha",
+      "kis disha me sir karke sona chahiye",
+      "left side sone ke fayde",
+      "subah uthne ka sahi tarika",
+      "khana khane ke baad susti kyon aati hai",
+      "khana khane ke baad neend kyu aati hai",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "OTGsaCtgTy8",
+    "posted_yt_at": "2026-12-02T07:20:36.665916+00:00"
   },
   {
     "id": "E3q5jo_LgAg_c4",
