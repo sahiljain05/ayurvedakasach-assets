@@ -4567,7 +4567,58 @@
     "ig_media_id": "18018059366777706",
     "posted_ig_at": "2026-12-03T02:31:08.240688+00:00",
     "fb_video_id": "2350400015711746",
-    "posted_fb_at": "2026-12-03T02:40:11.735717+00:00"
+    "posted_fb_at": "2026-12-03T02:40:11.735717+00:00",
+    "yt_seo": {
+      "primary": "नाभि क्या है",
+      "primary_hinglish": "nabhi kya hai",
+      "secondary": [
+        "nabhi ka mahatva",
+        "nabhi kya hoti hai",
+        "nabhi kya hota hai",
+        "नाभि शरीर का केंद्र"
+      ],
+      "title": "नाभि क्या है? शरीर का सेंटर क्यों मानी जाती है | आचार्य मनीष जी",
+      "lead": "नाभि क्या है और इसे शरीर का सेंटर क्यों माना जाता है? इस क्लिप में आचार्य मनीष जी समझाते हैं कि मां के पेट में हमारा पूरा जीवन नाभि से ही चलता था।",
+      "points": [
+        "• जन्म से पहले हम नाभि के ज़रिए मां के प्लेसेंटा से जुड़े हुए थे",
+        "• मां के पेट में भोजन और ऑक्सीजन हमें नाभि से ही मिल रहे थे",
+        "• कार्बन डाइऑक्साइड और बाकी वेस्ट भी नाभि से ही बाहर जा रहा था",
+        "• इसलिए नाभि में सारी नसें जुड़ी हैं और इसे शरीर का सेंटर कहा जाता है",
+        "• आयुर्वेद के अनुसार 72,000 नस-नाड़ियां नाभि से जुड़ी हुई हैं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#नाभि",
+        "#NabhiKaMahatva"
+      ],
+      "playlist": "general",
+      "en_title": "What is the navel? Why it is called the body's centre | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains that in the womb we got food and oxygen and passed waste through the navel, which is why it is called the body's centre, with 72,000 nadis joined to it according to Ayurveda.",
+      "comment": "क्या आप नाभि में तेल लगाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=E3q5jo_LgAg"
+    },
+    "yt_title": "नाभि क्या है? शरीर का सेंटर क्यों मानी जाती है | आचार्य मनीष जी",
+    "yt_tags": [
+      "नाभि क्या है",
+      "nabhi kya hai",
+      "nabhi ka mahatva",
+      "nabhi kya hoti hai",
+      "nabhi kya hota hai",
+      "नाभि शरीर का केंद्र",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "GFWmVAi0IMg",
+    "posted_yt_at": "2026-12-03T02:50:36.058769+00:00"
   },
   {
     "id": "E3q5jo_LgAg_c9",
