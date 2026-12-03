@@ -4766,5 +4766,40 @@
   "qc": "pass",
   "file": "clips/prM18FDTuSg_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/prM18FDTuSg_c1.mp4"
+ },
+ {
+  "id": "prM18FDTuSg_c2",
+  "source": "prM18FDTuSg.mp4",
+  "start": 147.0,
+  "end": 233.36,
+  "cut": [],
+  "topic": "five conditions for cow milk to be amrit: Indian humped cow, grazes freely on herbs, no growth hormones/injections/antibiotics, first calf not before 3.5 years and natural breeding (no artificial insemination), no pesticide in fodder",
+  "hook": "गाय का दूध अमृत, पर 5 शर्तें!",
+  "title": "गाय का दूध कब अमृत है? 5 शर्तें | आचार्य मनीष जी",
+  "caption": "गाय का दूध अमृत है... लेकिन सिर्फ इन 5 शर्तों पर! 🐄\nआचार्य मनीष जी के अनुसार: 1) कूबड़ वाली भारतीय गाय, 2) खुली चरने वाली, 3) कोई ग्रोथ हार्मोन या दूध बढ़ाने का इंजेक्शन नहीं, 4) साढ़े तीन साल से पहले मां न बनी हो और बच्चा प्राकृतिक तरीके से, 5) चारे में कोई पेस्टिसाइड नहीं।\nआपके घर आने वाला दूध कितनी शर्तें पूरी करता है?\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #DesiCow #CowMilk #A2Milk #दूध #आयुर्वेद",
+  "cta": "आपके दूध वाली गाय कितनी शर्तें पूरी करती है?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=prM18FDTuSg",
+  "pool_id": "prM18FDTuSg",
+  "broll": [
+   [
+    153.7,
+    156.55
+   ],
+   [
+    213.2,
+    216.25
+   ],
+   [
+    224.95,
+    229.3
+   ]
+  ],
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/prM18FDTuSg_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/prM18FDTuSg_c2.mp4"
  }
 ]
