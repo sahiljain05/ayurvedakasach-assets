@@ -4615,10 +4615,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "GFWmVAi0IMg",
-    "posted_yt_at": "2026-12-03T02:50:36.058769+00:00"
+    "posted_yt_at": "2026-12-03T02:50:36.058769+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "E3q5jo_LgAg_c9",
