@@ -63,3 +63,21 @@ One entry per long video: topic, format, segments (source id + original timestam
 - segments (source id, original seconds): XxUQrxLH02A 0.4-49.1; N6qDiATK54I 56.4-122.7; NoNknMw0LrM 0.0-91.7; nU2PjgftoNk 5896.9-5947.8; N6qDiATK54I 122.9-192.7
 - dropped: oAUTKUqdZzU 1461-1596 (Dr. Neha), 0wYD__uCsf8 ('बीमारियों से बचाती है' overlay), 8DqAuLhQCwM (stock-image template), POZt-70c3dA / 7C7jG6kmwZY 406-452 / -e4MAVCp1PU (burned-in phone numbers), EpBx-Ikiyyw (CALL NOW promo), uTVZNUuxU88 / R4sM4wUvV64 (cancer/heart/diabetes claims), 2JR1K2_Kdps (garbled, 'कोई हॉस्पिटल नहीं चाहिए')
 - CTA: आप सुबह उठकर सबसे पहले क्या करते हैं? (mid-video 123.0 s + end card + comment)
+## L2026-12-04 posted 2026-12-04 19:00 IST
+- topic: सुबह की दिनचर्या: आचार्य जी के नियम
+- format: compilation
+- thumbnail chosen: thumb_a.jpg by checks (score) (scores a=154.5, b=154.2)
+- CTA question: आप सुबह उठकर सबसे पहले क्या करते हैं? (mid-video at 123.0 s + end card + comment)
+- title: सुबह उठते ही क्या करना चाहिए? आचार्य जी के 5 नियम | सुबह की दिनचर्या
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title)
+- duration: 06:09 (369 s)
+- URL: https://www.youtube.com/watch?v=AZve9YWfBLE
+- segments (source id + original timestamps):
+  - XxUQrxLH02A 00:00-00:49 · नियम 1: गुनगुना पानी, प्राणायाम, स्नान
+  - N6qDiATK54I 00:56-02:02 · नियम 2: उठते ही सीधे खड़े न हों
+  - NoNknMw0LrM 00:00-01:31 · नियम 3: उकड़ू बैठना क्यों ज़रूरी
+  - nU2PjgftoNk 1:38:16-1:39:07 · नियम 4: पार्क में नंगे पांव
+  - N6qDiATK54I 02:02-03:12 · नियम 5: धूप और फलों वाला नाश्ता
+- shorts linked: 0
+- Shorts reuse: 0%
+

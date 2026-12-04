@@ -34,5 +34,16 @@
     ],
     "yt_seo_score": 97,
     "thumb": "/opt/aks/work/long/L2026-12-01/thumb.jpg"
+  },
+  {
+    "id": "L2026-12-04",
+    "post_date": "2026-12-04",
+    "dir": "/opt/aks/work/long/L2026-12-04",
+    "yt_video_id": "AZve9YWfBLE",
+    "url": "https://www.youtube.com/watch?v=AZve9YWfBLE",
+    "posted_at": "2026-12-04T13:30:12.518021+00:00",
+    "done": [],
+    "yt_seo_score": 97,
+    "thumb": "/opt/aks/work/long/L2026-12-04/thumb.jpg"
   }
 ]
