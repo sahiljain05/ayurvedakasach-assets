@@ -4819,10 +4819,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "dpaXMsaeBR8",
-    "posted_yt_at": "2026-12-04T02:50:37.397812+00:00"
+    "posted_yt_at": "2026-12-04T02:50:37.397812+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "prM18FDTuSg_c2",
