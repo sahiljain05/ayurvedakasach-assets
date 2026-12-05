@@ -5182,5 +5182,51 @@
   "qc": "pass",
   "file": "clips/ygLRMLcsNTw_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ygLRMLcsNTw_c1.mp4"
+ },
+ {
+  "id": "YLX1NjGHk8g_c1",
+  "source": "YLX1NjGHk8g.mp4",
+  "start": 32.89,
+  "end": 137.0,
+  "cut": [
+   [
+    38.65,
+    60.5
+   ]
+  ],
+  "topic": "mandagni aur kupit mal: ayurveda mein rog ki jad",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "YLX1NjGHk8g",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=YLX1NjGHk8g",
+  "hook": "जो पचा नहीं, वही बीमारी",
+  "title": "आयुर्वेद: जो पचा नहीं, वही बीमारी | मंदाग्नि और कुपित मल | आचार्य मनीष जी",
+  "caption": "आयुर्वेद के अनुसार बीमारी की जड़ कहां है? 🔥\nआचार्य मनीष जी आयुर्वेद का सूत्र समझाते हैं: \"सर्वे रोगा अपि मंदाग्नि ही\": रोगों की जड़ मंद अग्नि यानी कमजोर पाचन है। खाना ठीक से न पचे तो अधपचा भोजन (कुपित मल/टॉक्सिन) शरीर में जमा होता है।\nउनके शब्दों में: \"जो पचा नहीं, वही है बीमारी।\"\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Agni #Digestion #GutHealth #Ama",
+  "cta": "आपका पाचन कैसा रहता है?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "YLX1NjGHk8g.mp4",
+   "orig_start": 32.89,
+   "orig_end": 137.0,
+   "cuts": [
+    [
+     38.65,
+     60.5
+    ],
+    [
+     62.12,
+     63.2
+    ],
+    [
+     116.04,
+     116.76
+    ]
+   ],
+   "removed_s": 23.65
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/YLX1NjGHk8g_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/YLX1NjGHk8g_c1.mp4"
  }
 ]
