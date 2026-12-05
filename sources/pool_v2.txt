@@ -2,13 +2,13 @@
 # Disease titles INCLUDED under RULES_V2 (clips stay on diet/routine/home habits/Ayurveda view). Dropped: testimonial/patient story, hospital/centre/package/price/promo, product (kit/CD) launches, mantra/havan, Dr. Biswaroop, Dr. Neha.
 # Skipped IDs already in pool_videos.txt, new_videos.txt, live_videos.txt, webinar_log.md, long_log.md, queue.json.
 # id | title | length | views | date | status
-WK3AfArOweY | फैटी लिवर के लक्षण / लिवर खराब होने के कारण / फैटी लिवर का इलाज / Acharya Manish Ji | 15:00 | 431000 | 2018-12-06 | todo
-seLwKFTy43w | Can Acidity & Gas Cause Diabetes? / Acharya Manish Ji / HiiMS | 17:01 | 355000 | 2018-12-06 | todo
-BpMT-le_Ovs | Is Diabetes Curable Naturally? / Acharya Manish Ji / HiiMS | 29:36 | 354000 | 2016-12-06 | todo
-ZrIFmwOgS8Y | फैटी लिवर का इलाज / लिवर डिटॉक्स कैसे करें / पित्त की थैली में पथरी / Acharya Manish Ji | 5:37 | 339000 | 2025-12-06 | todo
-A5g19f-EUIM | शुगर कैसे कंट्रोल करें / डायबिटीज में क्या खाना चाहिए / हाई बीपी का इलाज / Acharya Manish Ji | 8:05 | 315000 | 2024-12-06 | todo
-lofmBbjrXIQ | Blood Pressure & Diabetes Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 15:23 | 307000 | 2023-12-06 | todo
-kC1QZCL-q-s | शुगर कैसे कंट्रोल करें / किडनी खराब होने के लक्षण / हाई बीपी कैसे कम करें / Acharya Manish Ji | 13:13 | 264000 | 2022-12-06 | todo
+WK3AfArOweY | फैटी लिवर के लक्षण / लिवर खराब होने के कारण / फैटी लिवर का इलाज / Acharya Manish Ji | 15:00 | 431000 | 2018-12-06 | skipped (TV-style: promo ticker with phones + kit price in every frame, divya kit inserts, 2026-12-05)
+seLwKFTy43w | Can Acidity & Gas Cause Diabetes? / Acharya Manish Ji / HiiMS | 17:01 | 355000 | 2018-12-06 | skip-res (640x360, 2026-12-05)
+BpMT-le_Ovs | Is Diabetes Curable Naturally? / Acharya Manish Ji / HiiMS | 29:36 | 354000 | 2016-12-06 | skip-res (450x360, 2026-12-05)
+ZrIFmwOgS8Y | फैटी लिवर का इलाज / लिवर डिटॉक्स कैसे करें / पित्त की थैली में पथरी / Acharya Manish Ji | 5:37 | 339000 | 2025-12-06 | done (0 clips: liver-flush protocol with cure/gallstone claims, avoid-surgery hint, clinic/package promo, 2026-12-05)
+A5g19f-EUIM | शुगर कैसे कंट्रोल करें / डायबिटीज में क्या खाना चाहिए / हाई बीपी का इलाज / Acharya Manish Ji | 8:05 | 315000 | 2024-12-06 | in_progress
+lofmBbjrXIQ | Blood Pressure & Diabetes Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 15:23 | 307000 | 2023-12-06 | skipped (CALL NOW phone ticker every frame + patient testimonials, 2026-12-05)
+kC1QZCL-q-s | शुगर कैसे कंट्रोल करें / किडनी खराब होने के लक्षण / हाई बीपी कैसे कम करें / Acharya Manish Ji | 13:13 | 264000 | 2022-12-06 | skip-res (360x640, 2026-12-05)
 GIsPCy7cn24 | बच्चा न होने के कारण / IVF के नुकसान / इनफर्टिलिटी का इलाज / Acharya Manish Ji | 14:24 | 260000 | 2024-12-06 | todo
 TSdrK_ZSQmo | Most Common Causes of Kidney Failure / Acharya Manish Ji / HiiMS | 11:51 | 205000 | 2023-12-06 | todo
 tI1YEL_d1X4 | Can You Stop Diabetes Medicines? / Acharya Manish Ji / HiiMS | 29:29 | 184000 | 2016-12-06 | todo
