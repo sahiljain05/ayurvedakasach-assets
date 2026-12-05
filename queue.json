@@ -4950,5 +4950,48 @@
   "qc": "pass",
   "file": "clips/A5g19f-EUIM_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/A5g19f-EUIM_c2.mp4"
+ },
+ {
+  "source": "A5g19f-EUIM.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "A5g19f-EUIM",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=A5g19f-EUIM",
+  "research": [],
+  "research_short": "",
+  "id": "A5g19f-EUIM_c1",
+  "start": 74.01,
+  "end": 148.4,
+  "cut": [],
+  "topic": "sone aur uthne ka sahi tareeka",
+  "hook": "सुबह उठने की ये गलती मत करना",
+  "title": "सोने और उठने का सही तरीका | आचार्य मनीष जी",
+  "caption": "सुबह बिस्तर से झटके से उठते हैं? रुकिए! 🛏️\nआचार्य मनीष जी के अनुसार सोते समय सिर पूरब या दक्षिण की ओर रखें और बाईं करवट लेटें।\nसुबह पहले बॉडी को हिलाएं, फिर दाईं करवट से उठें, हाथ रगड़कर आंखों पर लगाएं और उकड़ू बैठकर गुनगुना पानी पिएं।\n\n#AyurvedaKaSach #AcharyaManishJi #Dinacharya #MorningRoutine #SleepTips #Ayurveda #HealthyHabits",
+  "cta": "आप सुबह बिस्तर से कैसे उठते हैं?",
+  "broll": [
+   [
+    101.96,
+    106.68
+   ]
+  ],
+  "tightened": {
+   "orig_source": "A5g19f-EUIM.mp4",
+   "orig_start": 74.01,
+   "orig_end": 148.4,
+   "cuts": [
+    [
+     99.64,
+     100.52
+    ],
+    [
+     142.44,
+     143.08
+    ]
+   ],
+   "removed_s": 1.52
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/A5g19f-EUIM_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/A5g19f-EUIM_c1.mp4"
  }
 ]
