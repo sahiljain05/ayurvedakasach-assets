@@ -5043,5 +5043,38 @@
   "qc": "pass",
   "file": "clips/A5g19f-EUIM_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/A5g19f-EUIM_c3.mp4"
+ },
+ {
+  "id": "PAi_wgQNQ-s_c1",
+  "source": "PAi_wgQNQ-s.mp4",
+  "start": 135.53,
+  "end": 178.84,
+  "cut": [],
+  "topic": "chaba chaba ke khana, 32 baar",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "PAi_wgQNQ-s",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=PAi_wgQNQ-s",
+  "hook": "एक बाइट, 32 बार चबाओ",
+  "title": "खाना कितनी बार चबाएं? 32 बार का नियम | आचार्य मनीष जी",
+  "caption": "खाना जल्दी-जल्दी निगल जाते हैं? 🍽️\nआचार्य मनीष जी बताते हैं: अंगूठे के नाखून जितनी छोटी बाइट लें और उसे 32 बार चबाएं, ताकि मुंह की लार और एंजाइम्स खाने के साथ पेट में जाएं।\nऔर जिस दिन गुस्सा, टेंशन या मूड खराब हो, उस दिन खाना न खाएं।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #MindfulEating #Digestion #HealthyHabits #ChewYourFood",
+  "cta": "आप एक बाइट को कितनी बार चबाते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "PAi_wgQNQ-s.mp4",
+   "orig_start": 135.53,
+   "orig_end": 178.84,
+   "cuts": [
+    [
+     153.44,
+     154.08
+    ]
+   ],
+   "removed_s": 0.64
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/PAi_wgQNQ-s_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/PAi_wgQNQ-s_c1.mp4"
  }
 ]
