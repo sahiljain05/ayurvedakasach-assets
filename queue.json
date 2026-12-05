@@ -4993,5 +4993,55 @@
   "qc": "pass",
   "file": "clips/A5g19f-EUIM_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/A5g19f-EUIM_c1.mp4"
+ },
+ {
+  "source": "A5g19f-EUIM.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "A5g19f-EUIM",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=A5g19f-EUIM",
+  "research": [],
+  "research_short": "",
+  "id": "A5g19f-EUIM_c3",
+  "start": 293.85,
+  "end": 344.96,
+  "cut": [
+   [
+    316.8,
+    322.4
+   ],
+   [
+    334.4,
+    336.5
+   ]
+  ],
+  "topic": "salad pehle, safed namak-cheeni nahi",
+  "hook": "खाने से पहले सलाद, नमक सफेद नहीं",
+  "title": "लंच-डिनर का नियम: पहले सलाद, सफेद नमक-चीनी नहीं | आचार्य मनीष जी",
+  "caption": "लंच और डिनर का आसान नियम 🥗\nआचार्य मनीष जी के अनुसार: अपने वजन × 5 ग्राम सलाद पहले खाएं (70 किलो = 350 ग्राम), फिर अपना सामान्य खाना।\nसफेद नमक की जगह सेंधा नमक और सफेद चीनी की जगह गुड़; उनके अनुसार ज़्यादा नमक ब्लड प्रेशर बढ़ाता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #SaladFirst #SendhaNamak #Jaggery #HealthyKitchen",
+  "cta": "आपके घर में कौन सा नमक इस्तेमाल होता है?",
+  "tightened": {
+   "orig_source": "A5g19f-EUIM.mp4",
+   "orig_start": 293.85,
+   "orig_end": 344.96,
+   "cuts": [
+    [
+     297.96,
+     298.68
+    ],
+    [
+     316.92,
+     322.04
+    ],
+    [
+     334.28,
+     336.5
+    ]
+   ],
+   "removed_s": 8.06
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/A5g19f-EUIM_c3.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/A5g19f-EUIM_c3.mp4"
  }
 ]
