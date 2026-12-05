@@ -20,3 +20,7 @@ Problem: on 5 Dec the queue had 0 ready clips, so every IG/FB/YT slot logged "No
 - Don't touch the long-video crons.
 - When the run ends, add a line to logs/buffer_alert.log and review/BUFFER_ALERT.md with the ready count.
 - Commit and push. Print one line: POOL V2 READY with pool size, run PID and the current ready count.
+
+## 4. Pool order (user decision, 6 Dec 2026 IST)
+- pool_v2.txt and pool_videos.txt are no longer taken top-down. Alternate by IST day-of-year: even day = newest upload first (date column, newest first), odd day = most-viewed first. in_progress lines always first; ties by views, then file order.
+- app/run.sh (used by the nightly run, the 07:30 buffer run and one-off runs) computes the mode at run start with tools/pool_order.py, logs `POOL ORDER: newest|views` in the run log and appends the ordered ID list to the prompt. Note: the date column comes from yt-dlp approximate dates, so "newest" ordering is approximate for older uploads.
