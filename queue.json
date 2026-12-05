@@ -5140,5 +5140,47 @@
   "qc": "pass",
   "file": "clips/tZEhGpeZ6a8_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/tZEhGpeZ6a8_c1.mp4"
+ },
+ {
+  "id": "ygLRMLcsNTw_c1",
+  "source": "ygLRMLcsNTw.mp4",
+  "start": 197.77,
+  "end": 235.16,
+  "cut": [
+   [
+    224.3,
+    230.25
+   ]
+  ],
+  "topic": "gussa aaye to: chandra nadi saans aur nange paon mitti",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "ygLRMLcsNTw",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=ygLRMLcsNTw",
+  "hook": "गुस्सा आए तो ये 2 काम करो",
+  "title": "गुस्सा आए तो क्या करें? 2 आसान तरीके | आचार्य मनीष जी",
+  "caption": "बहुत गुस्सा आ रहा है? 😤\nआचार्य मनीष जी के दो आसान तरीके: दाईं नाक बंद करके बाईं नाक से सांस लें और छोड़ें।\nदूसरा, चप्पल उतारकर नंगे पांव मिट्टी, घास या रेत पर खड़े हो जाएं; उनके अनुसार कुछ ही मिनटों में मन शांत होने लगता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Pranayam #AngerManagement #Grounding #MentalHealth #Ayurveda",
+  "cta": "गुस्सा आने पर आप क्या करते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "ygLRMLcsNTw.mp4",
+   "orig_start": 197.77,
+   "orig_end": 235.16,
+   "cuts": [
+    [
+     204.88,
+     205.56
+    ],
+    [
+     224.3,
+     230.72
+    ]
+   ],
+   "removed_s": 7.1
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/ygLRMLcsNTw_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ygLRMLcsNTw_c1.mp4"
  }
 ]
