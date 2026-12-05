@@ -5228,5 +5228,42 @@
   "qc": "pass",
   "file": "clips/YLX1NjGHk8g_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/YLX1NjGHk8g_c1.mp4"
+ },
+ {
+  "source": "ehQeZmcV2rI.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "ehQeZmcV2rI",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=ehQeZmcV2rI",
+  "research": [],
+  "research_short": "",
+  "cut": [],
+  "id": "ehQeZmcV2rI_c1",
+  "start": 46.93,
+  "end": 90.56,
+  "topic": "vajrasan mein baithkar khana",
+  "hook": "खाना ऐसे खाओ, शरीर वज्र बने",
+  "title": "वज्रासन में बैठकर खाना क्यों खाएं? | आचार्य मनीष जी",
+  "caption": "खाना कैसे बैठकर खाते हैं? 🧘\nआचार्य मनीष जी का सुझाव: घर पर एक छोटी चौकी या स्टूल रखें और वज्रासन में बैठकर उस पर खाना खाएं।\nउनके अनुसार उम्र के साथ झुकने और भूलने की आदत से वज्रासन बचाव में मदद करता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Vajrasana #Yoga #HealthyHabits #Ayurveda #EatingHabits",
+  "cta": "क्या आप वज्रासन में बैठ पाते हैं?",
+  "tightened": {
+   "orig_source": "ehQeZmcV2rI.mp4",
+   "orig_start": 46.93,
+   "orig_end": 90.56,
+   "cuts": [
+    [
+     67.96,
+     68.6
+    ],
+    [
+     80.88,
+     81.64
+    ]
+   ],
+   "removed_s": 1.4
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/ehQeZmcV2rI_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ehQeZmcV2rI_c1.mp4"
  }
 ]
