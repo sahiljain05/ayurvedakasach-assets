@@ -1,0 +1,204 @@
+# POOL_V2.md pool (built 2026-12-05 with yt-dlp --flat-playlist, approximate dates): official @acharyamanishji /videos uploads, 4-60 min, ranked by views, top 200.
+# Disease titles INCLUDED under RULES_V2 (clips stay on diet/routine/home habits/Ayurveda view). Dropped: testimonial/patient story, hospital/centre/package/price/promo, product (kit/CD) launches, mantra/havan, Dr. Biswaroop, Dr. Neha.
+# Skipped IDs already in pool_videos.txt, new_videos.txt, live_videos.txt, webinar_log.md, long_log.md, queue.json.
+# id | title | length | views | date | status
+WK3AfArOweY | फैटी लिवर के लक्षण / लिवर खराब होने के कारण / फैटी लिवर का इलाज / Acharya Manish Ji | 15:00 | 431000 | 2018-12-06 | todo
+seLwKFTy43w | Can Acidity & Gas Cause Diabetes? / Acharya Manish Ji / HiiMS | 17:01 | 355000 | 2018-12-06 | todo
+BpMT-le_Ovs | Is Diabetes Curable Naturally? / Acharya Manish Ji / HiiMS | 29:36 | 354000 | 2016-12-06 | todo
+ZrIFmwOgS8Y | फैटी लिवर का इलाज / लिवर डिटॉक्स कैसे करें / पित्त की थैली में पथरी / Acharya Manish Ji | 5:37 | 339000 | 2025-12-06 | todo
+A5g19f-EUIM | शुगर कैसे कंट्रोल करें / डायबिटीज में क्या खाना चाहिए / हाई बीपी का इलाज / Acharya Manish Ji | 8:05 | 315000 | 2024-12-06 | todo
+lofmBbjrXIQ | Blood Pressure & Diabetes Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 15:23 | 307000 | 2023-12-06 | todo
+kC1QZCL-q-s | शुगर कैसे कंट्रोल करें / किडनी खराब होने के लक्षण / हाई बीपी कैसे कम करें / Acharya Manish Ji | 13:13 | 264000 | 2022-12-06 | todo
+GIsPCy7cn24 | बच्चा न होने के कारण / IVF के नुकसान / इनफर्टिलिटी का इलाज / Acharya Manish Ji | 14:24 | 260000 | 2024-12-06 | todo
+TSdrK_ZSQmo | Most Common Causes of Kidney Failure / Acharya Manish Ji / HiiMS | 11:51 | 205000 | 2023-12-06 | todo
+tI1YEL_d1X4 | Can You Stop Diabetes Medicines? / Acharya Manish Ji / HiiMS | 29:29 | 184000 | 2016-12-06 | todo
+sB4B-G-C7Io | Ayurveda: Unveiling the Complete Solution to Diseases by Addressing Root Causes | 34:55 | 184000 | 2023-12-06 | todo
+pqgC2TrG20U | Why Health Insurance Is Important? / Acharya Manish Ji / HiiMS | 11:29 | 175000 | 2023-12-06 | todo
+RJMy7b0XxPo | Prevent Kidney Failure Naturally / Benefits of Gokhru / Acharya Manish Ji / HiiMS | 4:48 | 136000 | 2022-12-06 | todo
+24j92lQWMA4 | स्टेज 4 कैंसर का इलाज / कीमोथेरेपी के साइड इफेक्ट्स / कैंसर के लक्षण / Acharya Manish Ji | 10:38 | 130000 | 2025-12-06 | todo
+SjajByKMkq0 | Gall Bladder Stone Treatment / Causes, Symptoms & Ayurvedic Treatment / Acharya Manish Ji / HiiMS | 7:25 | 126000 | 2019-12-06 | todo
+PAi_wgQNQ-s | Diabetes Prevention Tips / Healthy Diet Advice / Acharya Manish Ji / HiiMS | 5:24 | 126000 | 2022-12-06 | todo
+5QxjfdgzbP4 | Heart Disease Treatment / Best Ayurvedic Cure / Acharya Manish Ji | 9:29 | 125000 | 2025-12-06 | todo
+kWpzxAhDx7U | How to Get Relief from Depression & Anxiety Naturally / Acharya Manish Ji | 15:07 | 116000 | 2017-12-06 | todo
+XAvklAXoUBU | Vitiligo (Leucoderma) Treatment / Ayurvedic Care / Acharya Manish Ji / HiiMS | 6:36 | 104000 | 2020-12-06 | todo
+ZWHx-lh9-38 | Diabetes & Thyroid Treatment / DIP Diet Benefits / Acharya Manish Ji / HiiMS | 15:09 | 99000 | 2023-12-06 | todo
+NH_19HQ8Vc0 | Back Pain Relief / Belan Therapy / Acharya Manish Ji | 5:24 | 99000 | 2025-12-06 | todo
+CR4UQycebVc | How to Get Joint Pain Relief Naturally? / Acharya Manish Ji / HiiMS | 12:40 | 98000 | 2018-12-06 | todo
+tKI_I2QLdbg | आंखों की रोशनी कैसे बढ़ाएं / चश्मा हटाने के उपाय / आंखों की एक्सरसाइज / Acharya Manish Ji | 9:56 | 94000 | 2022-12-06 | todo
+zNq9AA4SDpg | Acidity & Gas Causes / Shocking Truth About Milk Tea / Acharya Manish Ji / HiiMS | 4:00 | 93000 | 2018-12-06 | todo
+KJgUkyIg_ZE | Artificial Insemination / The Dark Truth of the Milk Industry / Acharya Manish Ji / HiiMS | 12:35 | 89000 | 2020-12-06 | todo
+8f_DEpddLj8 | An Appeal to Make Ayurveda Tax Free / Acharya Manish Ji / HiiMS | 5:29 | 88000 | 2018-12-06 | todo
+ksCPnf4mpXc | Can Kidney Failure Be Reversed? / Special Talk With Acharya Manish Ji / HiiMS@Aniruddhacharyaji | 42:41 | 87000 | 2025-12-06 | todo
+6_roxPxrzK4 | How to Prevent Liver Failure Naturally / Lifestyle Tips / HiiMS | 10:50 | 85000 | 2019-12-06 | todo
+Z5piEXrfwCo | वजन कम करने का सबसे आसान तरीका / पेट की चर्बी गायब / नेचुरल डाइट प्लान / Acharya Manish Ji Bharti Tv | 42:29 | 84000 | 2024-12-06 | todo
+_wDWluN0Gi8 | Early Signs of Liver Damage / Causes & Ayurvedic Cure / Acharya Manish Ji | 9:56 | 81000 | 2016-12-06 | todo
+XraJwWwe1Q4 | किडनी खराब होने के लक्षण / क्रिएटिनिन कैसे कम करें / किडनी फेलियर का इलाज / Acharya Manish Ji | 14:05 | 79000 | 2022-12-06 | todo
+tZEhGpeZ6a8 | नाभि खिसकने (धरण) के लक्षण और ठीक करने के उपाय / नाभि खिसकने का घरेलू इलाज / Acharya Manish Ji | 5:22 | 78000 | 2026-05-06 | todo
+dy-0YgsrJkI | Cancer Remedy / Power of Green Juice / Acharya Manish Ji | 8:13 | 76000 | 2025-12-06 | todo
+8VrMTUC00zk | पित्त की थैली में पथरी / फैटी लिवर कैसे ठीक करें / गॉल ब्लैडर स्टोन / Acharya Manish Ji | 4:39 | 74000 | 2025-12-06 | todo
+PXjqDqyUoJo | Cancer Prevention Tips / Importance of a Balanced Diet / Acharya Manish Ji / HiiMS | 29:21 | 71000 | 2016-12-06 | todo
+JWmCkAzOprc | How Your Lifestyle Creates Diseases / Ayurvedic Perspective / Acharya Manish Ji / @talkswithnamit​ | 57:27 | 71000 | 2025-12-06 | todo
+AFkg0OH_5Sc | Liver / Kidney / Uterus / Heart / Gall Bladder / Blood Pressure / Sugar / Operation / Diseases /Cure | 29:45 | 69000 | 2019-12-06 | todo
+qX6q-PjjrR8 | बच्चा नहीं हो रहा क्या करें / IVF क्या है / बांझपन के कारण / Acharya Manish Ji | 36:31 | 68000 | 2024-12-06 | todo
+emll5GHwLQs | What is Cancer? / Causes, Symptoms & Natural Cure / Achayra Manish Ji / HiiMS | 4:41 | 67000 | 2021-12-06 | todo
+i8FrotXN6u0 | Mouth Ulcer Treatment in Ayurveda / Causes & Natural Cure / Acharya Manish Ji | 17:10 | 65000 | 2018-12-06 | todo
+emWg2ZVBlDY | Liver Failure Treatment / 3 Home Remedies / Acharya Manish Ji / HiiMS | 10:58 | 65000 | 2022-12-06 | todo
+UlewBhDiZvs | Infertility Treatment / Causes, Symptoms & Ayurvedic Cure / Acharya Manish Ji / HiiMS | 5:42 | 63000 | 2021-12-06 | todo
+JGNO7rkV8Zo | Constipation Natural Cure / Benefits of Squat Position / Acharya Manish Ji / HiiMS | 4:52 | 63000 | 2021-12-06 | todo
+8kg1JrtZQMY | High BP & Heart Disease / Risks You Must Know / Acharya Manish Ji | 15:46 | 62000 | 2017-12-06 | todo
+VG5obY2ZNOM | Epilepsy Treatment Breakthrough / Vagus Nerve Stimulation / Dr Awadhesh Pandey / HiiMS | 10:11 | 60000 | 2022-12-06 | todo
+4XwtrAMhLhU | Cancer Prevention Tips / GMO Food Dangers / Acharya Manish Ji / HiiMS | 6:45 | 60000 | 2020-12-06 | todo
+ZAwRyGnxLDk | बीमारी को जड़ से खत्म करना है तो रखें इन बातों का ध्यान /  Acharya Manish / Aacharya Manish ji | 14:36 | 58000 | 2018-12-06 | todo
+4z8S6I-xY9c | Kidney Failure Treatment / Ayurveda vs Allopathy / Acharya Manish Ji / HiiMS | 8:52 | 58000 | 2021-12-06 | todo
+EFtVuVAMuYU | Diabetes Treatment / Side effects of Allopathy Medicines / HiiMS Experts / Acharya Manish Ji | 11:54 | 57000 | 2021-12-06 | todo
+9zw1apHR4qI | Kidney Failure Treatment / Side Effects of Dialysis / Acharya Manish Ji / HiiMS | 5:39 | 56000 | 2023-12-06 | todo
+aKZZNr1EiRI | Powerful Herbs / Gut Health / Acharya Manish Ji / HiiMS Therapy | 7:02 | 55000 | 2026-01-06 | todo
+Mgbbosa-XKk | Liver Damage Signs / Ayurvedic Cure / Acharya Manish Ji | 29:38 | 55000 | 2016-12-06 | todo
+YWg4vRXPXiU | Diabetes Control at Home / Natural & Safe Methods / Acharya Manish Ji / HiiMS | 4:25 | 53000 | 2020-12-06 | todo
+8M-DRkrihDI | गिलोय के फायदे / शरीर में गांठ होने के कारण / लाइपोमा का इलाज / Leech Therapy / Acharya Manish Ji | 4:22 | 53000 | 2024-12-06 | todo
+ehQeZmcV2rI | Heart Blockage Prevention Tips / 3 Yoga Poses / Acharya Manish Ji | 8:45 | 52000 | 2025-12-06 | todo
+ygLRMLcsNTw | Blood Pressure & Migraine Cure / Pranayam Really Works / Acharya Manish Ji | 4:12 | 51000 | 2025-12-06 | todo
+yuwlgkHmjLo | Ulcers Treatment / Causes, Types & Natural Cure / Acharya Manish Ji / HiiMS | 7:13 | 50000 | 2020-12-06 | todo
+ouwojvkanqM | Fever Treatment at Home / Wheatgrass & Giloy Benefits / Acharya Manish Ji /  HiiMS | 4:19 | 47000 | 2023-12-06 | todo
+YLX1NjGHk8g | Indigestion Relief / Body Detox / Panchakarma Benefits / Acharya Manish Ji | 5:50 | 47000 | 2025-12-06 | todo
+rjqa5xEaRss | Cancer Prevention Tips / Green Juice for all Cysts / Acharya Manish Ji | 4:43 | 46000 | 2025-12-06 | todo
+Mx6lChZ0IzM | Sugar / Kidney / Creatinine / Uric Acid / Ayurveda / Eating Habits / Breast Cancer / Shatayupathy | 12:23 | 46000 | 2018-12-06 | todo
+B-yUVjFrCzA | Blood Cancer Prevention Tips / Increase Haemoglobin Naturally / Acharya Manish Ji | 6:56 | 46000 | 2025-12-06 | todo
+qO1_HZLcUmo | Thyroid / Goiter / Thyroid Nodules / Thyroid Cancer / Hypothyroidism / Hyperthyroidism / Symptoms | 6:49 | 45000 | 2019-12-06 | todo
+GgNMWxOMyGA | What Is Kidney Function? / Acharya Manish Ji / HiiMS | 4:11 | 43000 | 2021-12-06 | todo
+x24wfR0Vq2A | Heart Attack / Blockage / Failure / Diseases / Signs / Symptoms / Ayurvedic Solution / Treatment | 10:41 | 42000 | 2019-12-06 | todo
+bVrrNqzphWA | Kidney Failure Causes / Side Effects of Allopathy Medicines / Acharya Manish Ji / HiiMS | 12:43 | 42000 | 2023-12-06 | todo
+RBsIpbNB78c | Diabetes Cure / Ayurvedic Treatment / Acharya Manish Ji / HiiMS | 4:36 | 42000 | 2023-12-06 | todo
+5bLT0vjZJ0E | Kidney Failure Treatment / Symptoms of Heart Disease /  Acharya Manish Ji / HIIMS | 8:19 | 42000 | 2022-12-06 | todo
+-QPi2gbS9Xs | Cancer Prevention Tips / How to make Alkaline Water in Pot? / Acharya Manish Ji / HiiMS | 4:53 | 42000 | 2023-12-06 | todo
+jHJSX5-VbRg | Asthma Treatment / Causes, Symptoms & Natural Cure / Acharya Manish Ji / HiiMS | 6:45 | 41000 | 2020-12-06 | todo
+azeskV6w7vE | Diabetes & BP Reversal Naturally / One Simple Eating Change / Acharya Manish Ji / HiiMS | 7:25 | 40000 | 2022-12-06 | todo
+1HkIlYbv7os | Diarrhea Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 5:21 | 40000 | 2023-12-06 | todo
+FPRe1wA_Zl0 | How to Increase Hemoglobin Naturally? / 3 Powerful Juices / Acharya Manish Ji / HiiMS | 15:44 | 39000 | 2022-12-06 | todo
+aDGaW2OE_sc | जाने किडनी डायलिसिस का ईलाज  / Health And Fitness Tips / Acharya Manish / Aacharya Manish ji | 9:44 | 36000 | 2018-12-06 | todo
+OeSyP9LHIAo | Best Treatment for Cancer / Ayurvedic Cure / Acharya Manish Ji | 43:36 | 36000 | 2025-12-06 | todo
+ugRcYmSPpog | Ayurvedic Treatment for Piles, Fissure, & fistula / Kshaar Shutra /  Acharya Manish Ji / HiiMS | 8:46 | 35000 | 2025-12-06 | todo
+hlI9j_O2Lmo | Asthma Treatment / Causes, Symptoms & Ayurvedic Care / Acharya Manish Ji / HiiMS | 4:12 | 35000 | 2021-12-06 | todo
+P_dUctPQqC4 | Cancer Prevention Drinks / Coconut Milk, Alkaline Water & Green Juice Recipe / Acharya Manish Ji | 35:54 | 34000 | 2022-12-06 | todo
+JTBk_2gtXRQ | पित्ता निकलवाना ही पीते की पथरी का सही इलाज नहीं है ! Is it ok to Remove Gall Bladder Stone? | 5:23 | 34000 | 2019-12-06 | todo
+xWsdfPzax20 | Why Infertility is Increasing? / Causes & Changes Explained / Acharya Manish Ji / HiiMS | 4:36 | 33000 | 2022-12-06 | todo
+kTIfdScxcA8 | Prevent Heart & Asthma Attacks / 3 Simple Home Remedies / Acharya Manish Ji / HiiMS | 6:23 | 33000 | 2022-12-06 | todo
+sUJzeBFZji0 | How to Improve Eyesight Naturally? / Home Remedies / Gut Care Juice / Acharya Manish Ji / HiiMS | 12:47 | 32000 | 2026-01-06 | todo
+FsUNlksQOkk | Cancer Treatment / Immunotherapy in Ayurveda / HiiMS Expert / Acharya Manish Ji | 20:22 | 32000 | 2021-12-06 | todo
+EA-eqpztmsw | हम बीमार क्यों होते हैं / Best Ayurvedic Treatment & Medicine / Acharya Manish / Aacharya Manish ji | 14:47 | 32000 | 2018-12-06 | todo
+z2MlJdYYyeo | Painkillers Side Effect / Kidney Failure / Liver Fail / Acidity Problem / Piles Ayurvedic Treatment | 10:05 | 31000 | 2016-12-06 | todo
+xntxRCURJLs | Can Your Kidney Regenerate Itself? / Ayurvedic Treatment / Acharya Manish Ji / HiiMS | 8:48 | 31000 | 2023-12-06 | todo
+x8SGcO8KQZs | Asthma Treatment / Causes, Symptoms & Natural Care / Acharya Manish Ji / HiiMS | 4:27 | 31000 | 2020-12-06 | todo
+rzMnbSz4d80 | Main Cause of Cancer / Lifestyle / Acharya Manish Ji | 4:58 | 31000 | 2025-12-06 | todo
+24w1YfO8KpU | How to Remove Dark Circles? / Natural Cure / Acharya Manish Ji / HiiMS | 5:41 | 31000 | 2023-12-06 | todo
+Yq2mP6XN8A8 | PCOD/PCOS Treatment / Diet For PCOD / Acharya Manish Ji | 6:19 | 30000 | 2025-12-06 | todo
+OnBXgD4D3lY | Piles / Anal Fissure / Symptom / Causes / Home Remedies / Ayurvedic Solution / Treatment / Shuddhi | 8:34 | 30000 | 2019-12-06 | todo
+pg40xXcnWng | Sugar Problem In Children / Vitamin D Deficiency / Social Media Addiction / Importance of Good Diet | 15:03 | 29000 | 2016-12-06 | todo
+vDnbEeBYZbI | शुगर का आयुर्वेदिक उपचार / Ayurvedic treatment for Diabetes / Acharya Manish / Aacharya Manish ji | 12:40 | 28000 | 2018-12-06 | todo
+L86tZ47baEc | Immunity / Shuddhi / Detox / Immune System / Artificial & Natural Immunity / Immune Response / Types | 7:48 | 28000 | 2019-12-06 | todo
+EUa6YFUL_5M | Ayurveda & India’s Glory / The Golden Bird Explained / Acharya Manish Ji / HiiMS | 4:51 | 28000 | 2021-12-06 | todo
+BxPJSer1Bnc | Get Rid of Dark Circles Naturally / Tips by Rajiv Dixit Ji / HiiMS / Acharya Manish Ji | 39:04 | 28000 | 2022-12-06 | todo
+xmwl56iaxzg | Kidney Failure Treatment at HiiMS / Acharya Manish Ji | 25:28 | 27000 | 2022-12-06 | todo
+QVQzm3y_1Dw | Truth About HiiMS Treatment / Medicines, Therapies & Results Explained / Acharya Manish Ji | 16:52 | 27000 | 2022-12-06 | todo
+7KYZ0RnTpT8 | Rabies Treatment / Side Effects of Vaccination / Acharya Manish Ji / HiiMS | 9:28 | 27000 | 2023-12-06 | todo
+s27perodhn8 | Dengue Fever Treatment / Effective Home Remedies by Acharya Manish Ji / HiiMS | 4:53 | 26000 | 2021-12-06 | todo
+jmcB82UvJE4 | Thalassemia Treatment / Natural Cure Explained / Acharya Manish Ji / HiiMS | 5:11 | 26000 | 2022-12-06 | todo
+jMxOU4Q1tR0 | CKD / Kidney / Transplant / Failure / Dialysis / Stages / Diet / Ayurvedic / Natural / Treatment | 8:51 | 26000 | 2019-12-06 | todo
+e2fSk5f2PBQ | Kidney Failure Treatment at HiiMS / Acharya Manish Ji Explains | 6:44 | 26000 | 2023-12-06 | todo
+Jcj8u3zb4HQ | Ayurveda madad karega PCOD se ladne me / Ayurvedic Treatment / Guru Manish | 5:55 | 26000 | 2020-12-06 | todo
+wFHGKsQdcPc | Virechan / Liver Detox and Digestive Cleansing / Acharya Manish Ji / HiiMS Therapy | 11:42 | 25000 | 2026-01-06 | todo
+hiZoBVhLp_k | Pleural Effusion Relief / Effective Home Remedies / Acharya Manish Ji / HiiMS | 9:52 | 25000 | 2022-12-06 | todo
+_RLiAZCYveY | Headache Treatment / Side Effects of Allopathy Medicines / Acharya Manish Ji / HiiMS | 5:42 | 25000 | 2020-12-06 | todo
+oYLtHIxs9kI | Healthy Heart Secrets / Lifestyle Changes Recommended by Acharya Manish Ji // HiiMS | 5:47 | 24000 | 2022-12-06 | todo
+Yx15ZKv0xZc | Thyroid Problems / Causes & Ayurvedic Treatment / Acharya Manish Ji / HiiMS | 12:20 | 24000 | 2022-12-06 | todo
+KTD2oIvwymg | Menopause in Women / Periods Band Hone Ke Lakshan / Menopause Treatment / Acharya Manish Ji | 5:25 | 24000 | 2026-08-06 | todo
+IgeU4kXl7SY | Drugs / Substance Abuse / Marijuana / Alcohol / Cigarettes / Addiction / Addicts / Natural / Ther... | 6:44 | 24000 | 2019-12-06 | todo
+ULs9fCRkFaA | Health Tips By Acharya Manish Ji: BP, Anger, Gallbladder Stone, Kidney Stone, Heart Disease, Asthma | 25:04 | 23000 | 2019-12-06 | todo
+RMtenoiGuUw | How to Control Blood Pressure? / What You Need to Know / Acharya Manish Ji / HiiMS | 9:56 | 23000 | 2023-12-06 | todo
+4wSwF35Qlxs | Is Kidney Disease Reversible? / Cure Through Ayurveda / Acharya Manish Ji / HiiMS | 4:15 | 23000 | 2022-12-06 | todo
+dJkVuvbpBGE | Overweight / Obesity / Cancer / Heart Attack / High B.P. / Liver Disease - Lose Weight with Ayurveda | 6:43 | 22000 | 2019-12-06 | todo
+HQfd4Ha4NGg | Cancer Treatment at HiiMS / Acharya Manish Ji Explains | 8:42 | 22000 | 2023-12-06 | todo
+Ba1naW-J9gg | Benefits of Ayurvedic Solution / हर बीमारी की जड़ पे वार - आयुर्वेद में है हर समस्या का समाधान | 5:19 | 22000 | 2019-12-06 | todo
+B05lJZUydQo | How Kidney Failure Is Treated at HiiMS / Best Ayurvedic Therapy for Kidney / Acharya Manish Ji | 38:04 | 22000 | 2022-12-06 | todo
+2EraVs2gX-k | Blood Pressure Treatment / Care through Ayurveda / Acharya Manish Ji / HiiMS | 5:59 | 22000 | 2023-12-06 | todo
+h_jNlwysceg | Is Stage 4 Cancer Curable? / Ayurveda’s Approach / Acharya Manish Ji / HiiMS | 4:39 | 21000 | 2023-12-06 | todo
+U1x5k_pJs2w | COPD Treatment / Causes, Symptoms & Ayurvedic Cure / Acharya Manish Ji / HiiMS | 4:02 | 21000 | 2021-12-06 | todo
+4Qo206-y_I8 | How to Improve Eyesight Naturally? / Powerful Eye Care Tips / Acharya Manish Ji / HiiMS | 6:29 | 21000 | 2022-12-06 | todo
+e8cW2q7fc7E | Stop Allopathic Medicines Start Ayurvedic / Ayurvedic Treatment Acharya Manish / Aacharya Manish ji | 13:32 | 20000 | 2018-12-06 | todo
+D7f9ro4qlkY | Diabetes Treatment / Natural & Long-Term Approach / HiiMS / Acharya Manish Ji | 13:03 | 20000 | 2021-12-06 | todo
+BU98Cwm7KmI | How to Prevent Diabetes & Blood Pressure? / Benefits of Malasana / Acharya Manish Ji / HiiMS | 10:39 | 20000 | 2024-12-06 | todo
+yZqhR2qQVpw | How to Improve Eyesight / One Simple Exercise / Acharya Manish Ji / HiiMS | 6:01 | 19000 | 2022-12-06 | todo
+UUw0IlJBMb0 | Prevent Digestive Problems/ Make Alkaline Water at Home / INJK Device / Acharya Manish Ji / HiiMS | 7:32 | 19000 | 2025-12-06 | todo
+FmWZd8j3yfA | Cancer Prevention Tips / Natural Body Detox Therapy / Acharya Manish Ji | 11:33 | 19000 | 2025-12-06 | todo
+5_T0ff-ER9I | Pancreatic Transplant / Slip Disc Problem / Acidity Problem / Liver Problems / Heart Transplant | 15:09 | 19000 | 2016-12-06 | todo
+yg1QUxy2sg8 | Natural Asthma Remedies / Benefits of Cinnamon Explained / Acharya Manish Ji / HiiMS | 5:24 | 18000 | 2022-12-06 | todo
+x7miI9TSBNM | Cancer Treatment / How to Stop Cancer’s Supply Line Naturally / Acharya Manish Ji | 4:09 | 18000 | 2025-12-06 | todo
+pn2ef68osBA | Natural Relief for Acidity & Gas / Ayurvedic Home Remedy / Acharya Manish Ji / HiiMS | 12:18 | 18000 | 2023-12-06 | todo
+M6tsn5Ot3r8 | Janu Basti / Knee Pain and Joint Strength / Acharya Manish Ji / HiiMS Therapy | 5:00 | 18000 | 2026-01-06 | todo
+rlJSW46aWVc | Blood Cancer Treatment / Cured Through Ayurveda / Acharya Manish Ji | 7:03 | 17000 | 2025-12-06 | todo
+ilRd1LMUVgs | क्या आपके साथ ऐसा ही हुआ ? Acharya Manish Ji | 4:03 | 17000 | 2019-12-06 | todo
+ZP79L2CoL6c | Asthma Prevention Tips / Benefits of Blowing the Conch (Shankh) / Acharya Manish Ji / HiiMS | 4:03 | 17000 | 2022-12-06 | todo
+SzbwTPU2QWo | Diabetes Treatment at HiiMS / Neem Karela Therapy / Acharya Manish Ji | 12:38 | 17000 | 2023-12-06 | todo
+AkfbAHbmJII | Cataract Treatment / Cure through Ayurveda / Acharya Manish Ji / HiiMS | 4:37 | 17000 | 2022-12-06 | todo
+p_2gcZ-6p84 | Cancer Prevention Tips / How to Make Your Body Alkaline? / Acharya Manish Ji | 5:00 | 16000 | 2025-12-06 | todo
+YF3ehbWZe8c | PCOD/PCOS Treatment / Women’s Health Tips / Acharya Manish Ji | 4:09 | 16000 | 2025-12-06 | todo
+QbA5MKHNBh0 | Best Kidney Treatment / Cure through Ayurveda / Acharya Manish Ji / HiiMS | 12:33 | 16000 | 2023-12-06 | todo
+wGV0lVXADR4 | Liver Failure Treatment / Causes & Natural Cure / Acharya Manish Ji / HiiMS | 24:28 | 15000 | 2022-12-06 | todo
+w1JT2LWUoK0 | Integrated Healthcare System कैसे काम करता है? / Acharya Manish Ji / Jeena Sikho HiiMS | 45:15 | 15000 | 2026-07-06 | todo
+Z3IDuBwBxzg | How to Prevent Fatty Liver / Natural Detox / Acharya Manish Ji | 5:16 | 15000 | 2025-12-06 | todo
+Ud1NbsGMQTE | Can Kidney Failure Be Treated Naturally? / Ayurvedic Approach / Acharya Manish Ji / HiiMS | 10:26 | 15000 | 2023-12-06 | todo
+-HWo6C2FrDg | Kidney Failure Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 4:08 | 15000 | 2023-12-06 | todo
+kMpi8k-swTs | LPG Shortage के बीच 7 दिन का Ayurvedic Diet Plan / Iran Israel USA War Impact / Acharya Manish Ji | 7:25 | 14000 | 2026-04-06 | todo
+dvKfNauN8BI | How to Control Blood Pressure Naturally? / One Simple Change / Acharya Manish Ji / HiiMS | 6:09 | 14000 | 2023-12-06 | todo
+WJw9IzQWOxU | Schizophrenia Treatment / Medicine Side Effects Revealed / Acharya Manish Ji / HiiMS | 4:48 | 14000 | 2023-12-06 | todo
+NA8kjFEgcPw | Male Sex Problem / Causes & Natural Cure / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 21:25 | 14000 | 2022-12-06 | todo
+JDTrHNhoxlY | Kidney Treatment Without Dialysis / Hot Water Immersion Benefits / Acharya Manish Ji / HiiMS Doctors | 5:48 | 14000 | 2022-12-06 | todo
+BfB-GNok2mo | Kidney & Liver Failure Prevention / Natural Remedies / Acharya Manish Ji / HiiMS | 11:20 | 14000 | 2022-12-06 | todo
+9kSXa_qq3Yk | Indigestion Solution / Body Detox / Acharya Manish Ji | 5:30 | 14000 | 2025-12-06 | todo
+-QfDlxbkhrY | How Jeena Sikho Comes to Existence? / Inspiring Journey / Acharya Manish Ji | 4:23 | 14000 | 2025-12-06 | todo
+5BHSwpQv85k | Improve Gut Health / Alkaline Water / INJK Device / Acharya Manish Ji | 6:21 | 13000 | 2025-12-06 | todo
+q7Uw8k2Sgk4 | Kidney Disease Reversal / Ayurvedic Care / Acharya Manish Ji / HiiMS | 11:41 | 12000 | 2023-12-06 | todo
+hi7wH-ckaDo | Meditation Therapy / Stress Relief and Mental Peace / Acharya Manish Ji / HiiMS Therapy | 14:28 | 12000 | 2026-01-06 | todo
+cRNkKqkhWlI | Liver Diseases Prevention Tips / Main Cause of all Diseases / Acharya Manish Ji | 6:53 | 12000 | 2025-12-06 | todo
+cG64CwXcsGg | Improve Eyesight Naturally / Home Remedies / Acharya Manish Ji / HiiMS | 4:08 | 12000 | 2023-12-06 | todo
+OMlA00KpgQA | Is Ayurveda Treatment Covered Under Ayushman Insurance? / Acharya Manish Ji / HiiMS@AshwiniUpadhyay​ | 9:13 | 12000 | 2024-12-06 | todo
+FCkkkdurJF4 | बीमारी के लक्ष्णों पर ध्यान दो / Symptoms of Disease / Fitness / Acharya Manish / Aacharya Manish ji | 13:16 | 12000 | 2018-12-06 | todo
+E1by65ym_Jg | Cancer Treatment in HiiMS / Chemical Free Treatment / Acharya Manish Ji | 9:29 | 12000 | 2022-12-06 | todo
+DOpXgv5CsmM | गठिया बाय को जड़ से कैसे खत्म करें / Rheumatoid Arthritis के कारण, लक्षण और इलाज / Acharya Manish Ji | 8:21 | 12000 | 2026-02-06 | todo
+D7g4kV7XYq4 | 4th Stage Breast Cancer Treatment / Natural Remedy for Cyst / Acharya Manish Ji | 4:39 | 12000 | 2025-12-06 | todo
+D1A80wibczM | Cancer Prevention Tips / How Alkaline Water Helps Your Body / INJK Device / Acharya Manish Ji | 8:57 | 12000 | 2025-12-06 | todo
+ACSHo2gNhsM | Sunlight as Medicine / Vitamin D Deficiency and Immunity Boost / Acharya Manish Ji / HiiMS Therapy | 4:37 | 12000 | 2026-01-06 | todo
+yYiythPXD5o | Can Ayurveda Treat Cancer? / Legal Bias Toward Allopathy Explained / Acharya Manish Ji / / HiiMS | 9:59 | 11000 | 2025-12-06 | todo
+fY882PLbvSE | What Is Cancer? / Causes & Natural Cure / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 14:14 | 11000 | 2022-12-06 | todo
+SLDxFdjZE-4 | Kidney Failure Treatment /  Reverse Kidney Naturally / Acharya Manish Ji | 4:35 | 11000 | 2025-12-06 | todo
+RToMx2UN2rw | Cold & Cough Cure Naturally / 3 Powerful Home Remedies / Acharya Manish Ji / HiiMS | 10:31 | 11000 | 2022-12-06 | todo
+ITs3nr6Wl44 | Treatment for Weak Immunity / Ayurvedic Solution / Acharya Manish ji | 10:55 | 11000 | 2025-12-06 | todo
+m1BfAEQGkro | Cancer Prevention Tips / How to Make Alkaline Water / Acharya Manish Ji / HiiMS | 4:52 | 10000 | 2022-12-06 | todo
+go7Sgr8u8ko | Get Relief from Every Disease with Ayurveda, Learn How from Acharya Manish Ji! Ayurveda Guru | 31:44 | 10000 | 2019-12-06 | todo
+d-v-t7qBR9Y | Diabetes Treatment in Ayurveda / DIP Diet Benefits / Acharya Manish Ji / HiiMS @theavadhojhaofficial​ | 4:41 | 10000 | 2025-12-06 | todo
+c8-y6JEpY0U | Cancer Treatment / Cancer Prevention Diet / Acharya Manish Ji | 4:44 | 10000 | 2025-12-06 | todo
+blzkmbnRTy0 | Ayurvedic Treatment for Piles (Haemorrhoids) - Jeena Sikho/Acharya Manish / Aacharya Manish ji | 9:33 | 10000 | 2018-12-06 | todo
+aU444IWQgCc | Kidney Failure Treatment in Ayurveda / World Kidney Day / Acharya Manish Ji / HiiMS | 4:48 | 10000 | 2020-12-06 | todo
+S8m2x1J5glk | हार्ट अटैक से बचने के लिए कौन से टेस्ट कराएं / Free Blood Test / Acharya Manish Ji | 20:04 | 10000 | 2026-11-06 | todo
+ERr3Nh8w-WE | Heart Health के लिए Best Ayurvedic Herbs / Hriday Care Juice /Constipation & Gas Relief/ Pet Shuddhi | 7:03 | 10000 | 2026-03-06 | todo
+Clgg6R51-ns | Diabetes Cure / DIP Diet Benefits / Acharya Manish Ji | 4:23 | 10000 | 2025-12-06 | todo
+009DMdmGMO8 | डायबिटीज कैसे कंट्रोल करें / हाई बीपी का इलाज / शुगर कम करने के उपाय / Acharya Manish Ji | 5:39 | 10000 | 2026-10-06 | todo
+rPc0GbjdUpE | Cure Thyroid Problem Permanently / Everything You Should Know / Achayra Manish Ji / HiiMS | 5:10 | 9600 | 2022-12-06 | todo
+i711reHYgSs | L4 L5 S1 Slip Disc / स्लिप डिस्क के लक्षण / साइटिका का इलाज / Acharya Manish Ji | 11:25 | 9600 | 2026-11-06 | todo
+SELxgeF57Aw | Kidney Problems Treatment / Ayurvedic Care / Acharya Manish Ji | 7:41 | 9600 | 2025-12-06 | todo
+LwDQajxM_uM | Chronic Kidney Disease (CKD) Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 6:38 | 9200 | 2022-12-06 | todo
+BloIiwwKhcU | Cancer Kya hai? / Cancer Ke Karan Kya hain? / Cancer Ka ilaj Kya hai / Acharya Manish Ji | 16:55 | 9200 | 2026-03-06 | todo
+vo7rSNkrgs4 | सफेद दाग क्यों होते हैं / Leucoderma के कारण / सफेद दाग का इलाज / Vitiligo का इलाज Acharya Manish Ji | 5:13 | 9100 | 2026-10-06 | todo
+azR6LRupMWQ | How to Improve Weak Eyesight Natural Ways / Acharya Manish Ji / HiiMS | 4:55 | 8600 | 2022-12-06 | todo
+Y2JKaBCtboY | Heart Disease Prevention / Asanas for Cardiovascular Health / Acharya Manish Ji / HiiMS | 8:49 | 8600 | 2023-12-06 | todo
+-X3IICm2tVM | Overeating / Fast Food / Junk Food / Weight Loss / Digestion / Overweight / Acidity / Gastric | 4:39 | 8500 | 2019-12-06 | todo
+q6qw7N-FE5w | Kati Basti / Lower Back Pain, Disc and Sciatica Relief / Acharya Manish Ji / HiiMS Therapy | 18:10 | 8400 | 2026-01-06 | todo
+NrprkisjqaA | Viral Fever Prevention Tips During Monsoon / Kadha Recipe / Acharya Manish Ji / HiiMS | 4:27 | 8200 | 2023-12-06 | todo
+m_bTOmL9HbQ | How to Reverse Diabetes? / Alkaline Water Benefits / INJK Device / Acharya Manish Ji | 5:22 | 8100 | 2025-12-06 | todo
+3u1rD0y5JpQ | गांठ (Lump) से हैं परेशान? / गांठ (Tumor) का कारण / गांठ का जड़ से इलाज / Acharya Manish Ji | 5:28 | 8100 | 2026-07-06 | todo
+OqvhkzzocBM | ब्लड कैंसर के लक्षण / ब्लड कैंसर का इलाज / कीमोथेरेपी के साइड इफेक्ट / Acharya Manish Ji | 5:11 | 7900 | 2026-11-06 | todo
+5o9C4KlplQU | How Ayurveda is Better than Modern Medicines - Acharya Manish / Aacharya Manish ji | 5:01 | 7900 | 2018-12-06 | todo
+ctYm1k1CQ6c | Why Ayurveda is Better Than Allopathy / Ayurvedic vs Allopathic / Acharya Manish | 16:49 | 7800 | 2018-12-06 | todo
+66NWb7yRl_g | Liver Cirrhosis Explained / Stages & Symptoms / Acharya Manish Ji / HiiMS | 25:51 | 7800 | 2022-12-06 | todo
+iMRazXuPB9I | Infertility in Female / Women Health & Treatment / Guru Manish | 5:49 | 7700 | 2020-12-06 | todo
+ysathK50b8o | Coronavirus Truths Explained / Acharya Manish Ji / HiiMS | 12:17 | 7500 | 2021-12-06 | todo
