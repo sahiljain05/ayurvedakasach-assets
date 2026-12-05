@@ -5286,5 +5286,57 @@
   "qc": "pass",
   "file": "clips/Yq2mP6XN8A8_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Yq2mP6XN8A8_c1.mp4"
+ },
+ {
+  "id": "rzMnbSz4d80_c1",
+  "source": "rzMnbSz4d80.mp4",
+  "start": 50.41,
+  "end": 112.28,
+  "cut": [
+   [
+    68.5,
+    76.45
+   ]
+  ],
+  "topic": "der raat sona, liver ki safai ka samay aur neend",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "rzMnbSz4d80",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=rzMnbSz4d80",
+  "hook": "रात 1-3 बजे नींद खुलती है?",
+  "title": "रात 1 से 3 बजे नींद खुलना: लीवर का इशारा? | आचार्य मनीष जी",
+  "caption": "रात को 1 से 3 बजे के बीच नींद खुल जाती है? 🌙\nआचार्य मनीष जी के अनुसार रात को सोते समय शरीर की मरम्मत होती है और देर रात सोने से ये कमज़ोर होती है; उनके मुताबिक 1-3 बजे बार-बार नींद खुलना लीवर का इशारा हो सकता है।\nउनकी सलाह: रात 10:30-11 बजे तक सो जाएं और सोने से 1 घंटा पहले फोन छोड़ दें।\n\n#AyurvedaKaSach #AcharyaManishJi #SleepHealth #LiverHealth #Ayurveda #Dinacharya #NoPhoneBeforeBed",
+  "cta": "आप रात को कितने बजे सोते हैं?",
+  "research": [],
+  "research_short": "",
+  "broll": [
+   [
+    81.9,
+    84.3
+   ]
+  ],
+  "tightened": {
+   "orig_source": "rzMnbSz4d80.mp4",
+   "orig_start": 50.41,
+   "orig_end": 112.28,
+   "cuts": [
+    [
+     55.6,
+     56.32
+    ],
+    [
+     68.48,
+     77.44
+    ],
+    [
+     84.36,
+     85.0
+    ]
+   ],
+   "removed_s": 10.32
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/rzMnbSz4d80_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/rzMnbSz4d80_c1.mp4"
  }
 ]
