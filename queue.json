@@ -5170,7 +5170,60 @@
     "ig_media_id": "18044993054895497",
     "posted_ig_at": "2026-12-06T07:01:43.531475+00:00",
     "fb_video_id": "29384345041225103",
-    "posted_fb_at": "2026-12-06T07:10:11.945439+00:00"
+    "posted_fb_at": "2026-12-06T07:10:11.945439+00:00",
+    "yt_seo": {
+      "primary": "खाने से पहले सलाद",
+      "primary_hinglish": "khana khane se pehle salad khana chahie",
+      "secondary": [
+        "salad kitna khana chahiye",
+        "salad khane se pehle khana chahiye ya baad mein",
+        "safed namak ke nuksan",
+        "sendha namak ke fayde",
+        "kya chini ki jagah gud kha sakte hain"
+      ],
+      "title": "खाने से पहले सलाद कितना खाएं? वजन × 5 का नियम | आचार्य मनीष जी",
+      "lead": "खाने से पहले सलाद कितना खाना चाहिए? इस क्लिप में आचार्य मनीष जी लंच और डिनर का आसान फॉर्मूला बताते हैं: वजन गुणा पांच। साथ ही वे बताते हैं कि सफेद नमक और सफेद चीनी की जगह क्या लें।",
+      "points": [
+        "• दोपहर और शाम को पहले वजन × 5 ग्राम सलाद खाएं, जैसे 70 किलो वजन है तो 350 ग्राम",
+        "• सलाद में खीरा, टमाटर, मूली, गाजर, प्याज, जो पसंद हो",
+        "• सलाद के बाद अपना सामान्य खाना: रोटी, चावल, दलिया, चिवड़ा",
+        "• सफेद नमक छोड़ें, ज़रूरत हो तो सेंधा नमक लें, नमक ज़्यादा न खाएं",
+        "• सफेद चीनी की जगह गुड़ या शक्कर; उनके अनुसार सफेद नमक-चीनी में ब्लीच और केमिकल डाले जाते हैं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#सलाद",
+        "#सेंधानमक"
+      ],
+      "playlist": "diet",
+      "en_title": "How much salad before meals? The weight × 5 rule | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji shares a simple lunch and dinner rule: eat salad equal to your weight × 5 grams first, and swap white salt and sugar for rock salt and jaggery.",
+      "comment": "आपके घर में कौन सा नमक इस्तेमाल होता है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=A5g19f-EUIM"
+    },
+    "yt_title": "खाने से पहले सलाद कितना खाएं? वजन × 5 का नियम | आचार्य मनीष जी",
+    "yt_tags": [
+      "khana khane se pehle salad khana chahie",
+      "खाने से पहले सलाद",
+      "salad kitna khana chahiye",
+      "salad khane se pehle khana chahiye ya baad mein",
+      "safed namak ke nuksan",
+      "sendha namak ke fayde",
+      "kya chini ki jagah gud kha sakte hain",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "hT4kVkiTLes",
+    "posted_yt_at": "2026-12-06T07:20:35.172193+00:00"
   },
   {
     "id": "PAi_wgQNQ-s_c1",
