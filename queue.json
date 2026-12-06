@@ -5921,5 +5921,42 @@
   "qc": "pass",
   "file": "clips/KTD2oIvwymg_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/KTD2oIvwymg_c1.mp4"
+ },
+ {
+  "id": "-HWo6C2FrDg_c1",
+  "source": "-HWo6C2FrDg.mp4",
+  "start": 11.05,
+  "end": 42.6,
+  "cut": [],
+  "topic": "baadal/baarish wale din kam khaana: pashu-pakshi kam khaate hain, hum pakode",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "-HWo6C2FrDg",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=-HWo6C2FrDg",
+  "hook": "बारिश में पकोड़े? जानवर उल्टा करते हैं!",
+  "title": "बादल-बारिश वाले दिन कम क्यों खाएं? | आचार्य मनीष जी",
+  "caption": "बारिश आते ही पकोड़े-कचौड़ी? ज़रा पक्षियों और जानवरों से सीखिए! 🌧️🐦\nआचार्य मनीष जी कहते हैं: जिस दिन सूरज कम निकलता है, उस दिन पाचन रस भी कम बनते हैं, इसलिए चिड़िया, कबूतर, गाय जैसे जीव उस दिन कम खाते हैं।\nऔर हम उसी दिन डबल खाते हैं।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Digestion #MonsoonDiet #Agni #MindfulEating",
+  "cta": "बारिश के दिन आप क्या खाना पसंद करते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "-HWo6C2FrDg.mp4",
+   "orig_start": 11.05,
+   "orig_end": 42.6,
+   "cuts": [
+    [
+     16.08,
+     17.0
+    ],
+    [
+     28.8,
+     29.6
+    ]
+   ],
+   "removed_s": 1.72
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/-HWo6C2FrDg_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/-HWo6C2FrDg_c1.mp4"
  }
 ]
