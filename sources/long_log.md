@@ -83,3 +83,13 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-04 thumbnail: uploaded thumb_a.jpg (AZve9YWfBLE)
 
+
+## L2026-12-08 NOT BUILT (2026-12-06), status blocked, nothing to post on 2026-12-08
+- format: single (plan row). No plan.json, no render, no upload.
+- yt-dlp: "Sign in to confirm you're not a bot" on every call (format list nU2PjgftoNk / E3q5jo_LgAg, 2 tries 5 min apart). live_dl.sh windows and ytcaps.py captions are both impossible; /opt/aks/source holds no usable source file. The task forbids full-video downloads (vidIQ import), so no material could be fetched.
+- single-stretch search over all 30 cached long caption files (work/*.yt.txt, >= 8 min) + full Chirp transcripts: no compliant 6-12 min continuous Acharya Ji stretch on one lifestyle topic.
+  - Meerut lives (pET8b5mZhCw, oAUTKUqdZzU, nU2PjgftoNk, 8CImGfdXc5s, wXNi7FqgUdg, Zi6ajp0wyag): the long clean runs are guided meditation / prayer / logistics; the talk runs carry disease-harm claims (buffalo milk -> kidney/liver), other speakers, crude asides.
+  - E3q5jo_LgAg podcast 40-52 min: cancer/heart "never happens" claims, fever "90 of 100 cured", stop-medicine hints.
+  - s0BbVcK9bW4 (yoga talk): every part rejected before (thyroid tablets, eye/cataract, heart 99.9 %, hospital promo).
+  - KUfMsK_yM0w / NTAf2tPXpDg (meditation): audience on camera, speaker off camera, 360p; 0J9_8hkRePo: two-voice narration, not Acharya Ji; HMT98oY9hj8: third-party session.
+- Needed to post on 8 Dec: yt-dlp working again (or explicit permission for a full vidIQ import), then either a fresh live/podcast for the single, or swap 8 Dec to a compilation (water material found in captions: nU2PjgftoNk 7740-7890 / 7980-8130, 8CImGfdXc5s 7140-7230, oAUTKUqdZzU 5160-5430, x35csNZKqYE 210-360, E3q5jo_LgAg 4860-4940) and push the single to 22 Dec.
