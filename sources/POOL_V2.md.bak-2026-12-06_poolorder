@@ -1,0 +1,22 @@
+# Pool V2: refill the empty queue (6 Dec 2026)
+
+Problem: on 5 Dec the queue had 0 ready clips, so every IG/FB/YT slot logged "No ready clips". All source lists are marked done. The old pool filter (SOURCE_POOL.md §1) still drops every title that names a disease. That filter predates RULES_V2.md, which the user approved on 26 Nov and which allows diet and lifestyle advice for a named disease. RULES_V2.md wins.
+
+## 1. Rebuild the pool
+- List all regular uploads of @acharyamanishji with yt-dlp --flat-playlist (listing still works). Fields: id, title, duration, views, date.
+- Keep videos that are 4–60 min long. **Include titles that name a disease** (sugar, BP, thyroid, joints, liver, kidney, PCOD, gas/acidity, weight, etc.). Clips from them must stay on diet, routine, home habits or the Ayurveda view.
+- Still drop: testimonials/patient stories, hospital/centre/package/price/promo, product launches, mantra/havan, Dr. Biswaroop, and Dr. Neha / Dr. Neha Sharma.
+- Skip any ID already in pool_videos.txt, new_videos.txt, live_videos.txt, webinar_log.md, long_log.md or queue.json.
+- Rank by views. Write the top 200 to sources/pool_v2.txt (id | title | length | views | date | status=todo). Commit.
+
+## 2. Process
+- yt-dlp downloads are blocked, so fetch each source with the vidIQ import path from SOURCE_POOL.md. Skip a source if it is over 299 MB or if vidIQ returns a file below 480p, and mark it `skip-size` or `skip-res`.
+- Use the same selection, QC, speaker crop, caption, CTA and SEO-check rules as now. Reels are 30–180 s. Up to 3 clips per video.
+- Every window must pass the 3 hard lines in RULES_V2.md: no cure/guarantee claims; no advice to stop or avoid medicine, chemo, dialysis, biopsy or surgery; no identifiable patients without consent. No herb dosages for a disease. Captions and titles must not promise a cure.
+- Source order for the nightly run and the 07:30 buffer run: live_videos.txt todo → pool_v2.txt todo → pool_videos.txt todo → new_videos.txt todo.
+
+## 3. Now
+- Start a run right away (setsid nohup, single-instance lock) on pool_v2.txt. Target: 12 ready clips. Push each clip as soon as it is ready, as run.sh v2 already does, so the 6 Dec slots can post the first ones.
+- Don't touch the long-video crons.
+- When the run ends, add a line to logs/buffer_alert.log and review/BUFFER_ALERT.md with the ready count.
+- Commit and push. Print one line: POOL V2 READY with pool size, run PID and the current ready count.
