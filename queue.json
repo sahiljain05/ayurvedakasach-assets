@@ -5058,7 +5058,60 @@
     "ig_media_id": "18120114377141132",
     "posted_ig_at": "2026-12-06T05:01:04.043453+00:00",
     "fb_video_id": "2161741544457091",
-    "posted_fb_at": "2026-12-06T05:10:14.760978+00:00"
+    "posted_fb_at": "2026-12-06T05:10:14.760978+00:00",
+    "yt_seo": {
+      "primary": "सोने का सही तरीका",
+      "primary_hinglish": "sone ka sahi tarika",
+      "secondary": [
+        "kis disha me sona chahiye",
+        "subah uthne ka sahi tarika",
+        "सोने का सही तरीका दिशा",
+        "रात को सोने का सही तरीका",
+        "subah bistar se kaise uthe"
+      ],
+      "title": "सोने का सही तरीका और सुबह उठने का नियम | Acharya Manish Ji",
+      "lead": "सोने का सही तरीका क्या है और सुबह बिस्तर से कैसे उठना चाहिए? इस वीडियो में आचार्य मनीष जी बताते हैं कि सोते समय सिर किस दिशा में रखें, किस करवट लेटें और सुबह नींद खुलते ही क्या करें।",
+      "points": [
+        "• सोते समय सिर पूरब या दक्षिण दिशा की ओर रखें",
+        "• लेटते समय बाईं करवट लेटें, नींद में शरीर जैसे भी हो जाए, कोई बात नहीं",
+        "• खाना खाने के बाद एकदम नहीं लेटना चाहिए",
+        "• सुबह बिस्तर से झटके से न उठें, पहले बॉडी को हिलाकर खून का दौरा सही करें, फिर दाईं करवट से उठकर बैठें",
+        "• हाथ रगड़कर गरम करें, आंखों और चेहरे पर लगाएं, जो सांस चल रही हो वही पांव पहले जमीन पर रखें और उकड़ू बैठकर गरम पानी पिएं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#सोनेकासहीतरीका",
+        "#दिनचर्या"
+      ],
+      "playlist": "routine",
+      "en_title": "The Right Way to Sleep and the Morning Wake-Up Rule | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains which direction to sleep in, why to lie on your left side, and how to get out of bed slowly in the morning.",
+      "comment": "आप सुबह बिस्तर से कैसे उठते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=A5g19f-EUIM"
+    },
+    "yt_title": "सोने का सही तरीका और सुबह उठने का नियम | Acharya Manish Ji",
+    "yt_tags": [
+      "सोने का सही तरीका",
+      "sone ka sahi tarika",
+      "kis disha me sona chahiye",
+      "subah uthne ka sahi tarika",
+      "सोने का सही तरीका दिशा",
+      "रात को सोने का सही तरीका",
+      "subah bistar se kaise uthe",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "NUaiS5s-k14",
+    "posted_yt_at": "2026-12-06T05:20:35.651018+00:00"
   },
   {
     "source": "A5g19f-EUIM.mp4",
