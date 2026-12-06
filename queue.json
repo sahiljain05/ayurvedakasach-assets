@@ -5108,10 +5108,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "NUaiS5s-k14",
-    "posted_yt_at": "2026-12-06T05:20:35.651018+00:00"
+    "posted_yt_at": "2026-12-06T05:20:35.651018+00:00",
+    "yt_seo_status": "done"
   },
   {
     "source": "A5g19f-EUIM.mp4",
