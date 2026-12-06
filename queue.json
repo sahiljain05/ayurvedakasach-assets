@@ -5883,5 +5883,43 @@
   "qc": "pass",
   "file": "clips/KTD2oIvwymg_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/KTD2oIvwymg_c2.mp4"
+ },
+ {
+  "id": "KTD2oIvwymg_c1",
+  "source": "KTD2oIvwymg.mp4",
+  "start": 34.25,
+  "end": 131.6,
+  "cut": [
+   [
+    53.7,
+    60.4
+   ]
+  ],
+  "topic": "menopause: hormone badlav, haddi aur muscle ghatna, 50 ke baad khud ka dhyan",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "KTD2oIvwymg",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=KTD2oIvwymg",
+  "hook": "मेनोपॉज: जो दिखता नहीं, वो ज़्यादा खतरनाक",
+  "title": "मेनोपॉज के बाद महिलाओं के शरीर में क्या बदलता है? | आचार्य मनीष जी",
+  "caption": "मेनोपॉज सिर्फ पीरियड्स बंद होना नहीं, एक महिला की पूरी ज़िंदगी बदल देने वाला पड़ाव है। 🌸\nआचार्य मनीष जी बताते हैं: हार्मोन का लेवल बदलता है, इमोशनल हेल्थ पर असर पड़ता है, और अंदर ही अंदर हड्डियां व मसल्स कमज़ोर होने लगते हैं।\nपूरी ज़िंदगी परिवार के लिए जीने वाली महिलाओं को 50 के बाद सबसे पहले खुद का ध्यान रखना है।\n\n#AyurvedaKaSach #AcharyaManishJi #Menopause #WomensHealth #Ayurveda #BoneHealth #SelfCare",
+  "cta": "आपके घर में मां-बहन अपना ध्यान रखती हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "KTD2oIvwymg.mp4",
+   "orig_start": 34.25,
+   "orig_end": 131.6,
+   "cuts": [
+    [
+     53.7,
+     60.4
+    ]
+   ],
+   "removed_s": 6.7
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/KTD2oIvwymg_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/KTD2oIvwymg_c1.mp4"
  }
 ]
