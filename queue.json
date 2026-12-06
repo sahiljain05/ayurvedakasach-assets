@@ -5958,5 +5958,42 @@
   "qc": "pass",
   "file": "clips/-HWo6C2FrDg_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/-HWo6C2FrDg_c1.mp4"
+ },
+ {
+  "id": "kMpi8k-swTs_c1",
+  "source": "kMpi8k-swTs.mp4",
+  "start": 108.61,
+  "end": 239.6,
+  "cut": [],
+  "topic": "7 din ka bina chulhe wala diet chart: raat-subah ki aadat, plate 1 phal, salad, sprouts, patton ka juice",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "kMpi8k-swTs",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=kMpi8k-swTs",
+  "hook": "7 दिन बिना चूल्हे का डाइट चार्ट",
+  "title": "7 दिन का बिना पकाए खाने वाला डाइट चार्ट | आचार्य मनीष जी",
+  "caption": "गैस सिलेंडर नहीं? आचार्य मनीष जी का 7 दिन का बिना चूल्हे वाला डाइट चार्ट! 🥗🍎\nरात को मंजन करके सोना, सुबह हल्दी-अदरक-कड़ी पत्ता चबाना, नाश्ते में पहले फल (50 किलो से ऊपर 500 ग्राम) फिर अंकुरित चाट और नारियल।\nलंच में सलाद, चटनी और हरे पत्तों का जूस, डिनर में थोड़ा सलाद-फल काली मिर्च के साथ।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #RawFoodDiet #Sprouts #FruitsFirst #DietChart",
+  "cta": "क्या आप 3 दिन भी ये डाइट ट्राई करेंगे?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "kMpi8k-swTs.mp4",
+   "orig_start": 108.61,
+   "orig_end": 239.6,
+   "cuts": [
+    [
+     219.12,
+     220.24
+    ],
+    [
+     234.56,
+     235.6
+    ]
+   ],
+   "removed_s": 2.16
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/kMpi8k-swTs_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/kMpi8k-swTs_c1.mp4"
  }
 ]
