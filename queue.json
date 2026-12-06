@@ -4953,7 +4953,60 @@
     "ig_media_id": "18004612992010541",
     "posted_ig_at": "2026-12-06T02:30:41.077329+00:00",
     "fb_video_id": "1483801427033714",
-    "posted_fb_at": "2026-12-06T02:40:14.464088+00:00"
+    "posted_fb_at": "2026-12-06T02:40:14.464088+00:00",
+    "yt_seo": {
+      "primary": "रोटी चावल एक साथ खाना चाहिए या नहीं",
+      "primary_hinglish": "roti chawal ek sath khana chahie ya nahin",
+      "secondary": [
+        "chawal roti ek sath khane ke nuksan",
+        "गेहूं और चावल एक साथ",
+        "ek time par ek anaj",
+        "millets mix karke khana chahiye ya nahi",
+        "पूरे दिन एक ही अनाज"
+      ],
+      "title": "रोटी चावल एक साथ खाना चाहिए या नहीं? | Acharya Manish Ji",
+      "lead": "रोटी चावल एक साथ खाना चाहिए या नहीं? इस वीडियो में आचार्य मनीष जी बताते हैं कि थाली में गेहूं और चावल एक साथ खाना बड़ी गलती क्यों है, और पूरे दिन अनाज कैसे चुनें।",
+      "points": [
+        "• गेहूं और चावल दो अलग अनाज हैं, दोनों का डाइजेशन टाइम अलग है",
+        "• एक समय पर एक ही अनाज खाएं, मिलेट्स भी मिलाकर न खाएं, एक बार में एक मिलेट",
+        "• पूरे दिन एक ही अनाज खाएं: दोपहर में चावल खाए तो शाम को भी चावल",
+        "• सुबह रोटी खाई तो शाम को भी रोटी खाने की कोशिश करें",
+        "• आचार्य जी के अनुसार अलग-अलग अन्न देने से बॉडी डिस्टर्ब होती है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#रोटीचावल",
+        "#आहार"
+      ],
+      "playlist": "diet",
+      "en_title": "Should You Eat Roti and Rice Together? | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why wheat and rice should not be eaten together, and advises eating one grain at a time, ideally the same grain all day.",
+      "comment": "आप रोटी और चावल साथ खाते हैं या अलग? 👇",
+      "source_url": "https://www.youtube.com/watch?v=A5g19f-EUIM"
+    },
+    "yt_title": "रोटी चावल एक साथ खाना चाहिए या नहीं? | Acharya Manish Ji",
+    "yt_tags": [
+      "roti chawal ek sath khana chahie ya nahin",
+      "रोटी चावल एक साथ खाना चाहिए या नहीं",
+      "chawal roti ek sath khane ke nuksan",
+      "गेहूं और चावल एक साथ",
+      "ek time par ek anaj",
+      "millets mix karke khana chahiye ya nahi",
+      "पूरे दिन एक ही अनाज",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 91,
+    "yt_video_id": "GcvyBpHXu-8",
+    "posted_yt_at": "2026-12-06T02:50:36.259347+00:00"
   },
   {
     "source": "A5g19f-EUIM.mp4",
