@@ -5709,10 +5709,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 96,
     "yt_video_id": "LllVrcYuk6w",
-    "posted_yt_at": "2026-12-07T05:20:32.731453+00:00"
+    "posted_yt_at": "2026-12-07T05:20:32.731453+00:00",
+    "yt_seo_status": "done"
   },
   {
     "source": "ehQeZmcV2rI.mp4",
