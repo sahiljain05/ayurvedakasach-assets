@@ -6408,5 +6408,38 @@
   "qc": "pass",
   "file": "clips/i711reHYgSs_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/i711reHYgSs_c2.mp4"
+ },
+ {
+  "id": "i711reHYgSs_c3",
+  "source": "i711reHYgSs.mp4",
+  "start": 357.89,
+  "end": 392.0,
+  "cut": [],
+  "topic": "dabi disc par zor se massage nahi; sone ka sahi tarika, ghutno ke neeche takiya",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "i711reHYgSs",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=i711reHYgSs",
+  "hook": "कमर दर्द में ऐसे सोइए",
+  "title": "कमर दर्द में सोने का सही तरीका | आचार्य मनीष जी",
+  "caption": "कमर दर्द या दबी नस है? सोने का तरीका बदलिए! 🛏️\nआचार्य मनीष जी बताते हैं: दबी हुई डिस्क पर कभी जोर से मसाज न करें, सीधे झटके से न उठें और न झुकें।\nबाईं करवट लेटें या पीठ के बल लेटकर सिर, पैरों और घुटनों के नीचे तकिया रखें, इससे नस पर दबाव कम होता है।\n\n#AyurvedaKaSach #AcharyaManishJi #BackPain #SlipDisc #SleepingPosition #KamarDard #Ayurveda",
+  "cta": "आप किस करवट सोते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "i711reHYgSs.mp4",
+   "orig_start": 357.89,
+   "orig_end": 392.0,
+   "cuts": [
+    [
+     365.68,
+     366.8
+    ]
+   ],
+   "removed_s": 1.12
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/i711reHYgSs_c3.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/i711reHYgSs_c3.mp4"
  }
 ]
