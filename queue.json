@@ -5661,7 +5661,58 @@
     "ig_media_id": "18105002042475429",
     "posted_ig_at": "2026-12-07T05:01:03.788412+00:00",
     "fb_video_id": "1445443521133505",
-    "posted_fb_at": "2026-12-07T05:10:14.017971+00:00"
+    "posted_fb_at": "2026-12-07T05:10:14.017971+00:00",
+    "yt_seo": {
+      "primary": "मंदाग्नि क्या है",
+      "primary_hinglish": "mandagni kya hai",
+      "secondary": [
+        "mandagni rog kya hai",
+        "अजीर्ण रोग क्या होता है",
+        "kamjor pachan ke lakshan",
+        "sarve roga api mandagni"
+      ],
+      "title": "मंदाग्नि क्या है? जो पचा नहीं, वही बीमारी | आयुर्वेद का सूत्र",
+      "lead": "मंदाग्नि क्या है और आयुर्वेद इसे रोगों की जड़ क्यों मानता है? इस क्लिप में आचार्य मनीष जी श्लोक \"सर्वे रोगा अपि मंदाग्नि\" का अर्थ समझाते हैं और बताते हैं कि अधपचा भोजन शरीर में कुपित मल बनकर कैसे जमा होता है।",
+      "points": [
+        "• मंदाग्नि यानी कमजोर पाचन: लीवर, आमाशय, पैंक्रियास और स्प्लीन का कमजोर होना, मेटाबोलिज्म का धीमा होना",
+        "• अजीर्ण यानी इनडाइजेशन: एसिड, गैस, अफारा या पेट साफ न होना इसी के रूप हैं",
+        "• कुपित मल यानी सड़ा हुआ, अधपचा भोजन जो शरीर में कहीं भी जमा हो जाता है",
+        "• जहां यह टॉक्सिन जमा होता है, वहीं परेशानी पैदा होती है",
+        "• आचार्य जी के शब्दों में: जो पचा नहीं, वही है बीमारी"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#मंदाग्नि",
+        "#पाचन"
+      ],
+      "playlist": "digestion",
+      "en_title": "What is Mandagni? What isn't digested becomes disease | An Ayurveda principle",
+      "en_description": "Acharya Manish Ji explains the Ayurvedic verse 'sarve roga api mandagni' and how undigested food turns into toxins (kupit mal) that build up in the body.",
+      "comment": "आपका पाचन कैसा रहता है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=YLX1NjGHk8g"
+    },
+    "yt_title": "मंदाग्नि क्या है? जो पचा नहीं, वही बीमारी | आयुर्वेद का सूत्र",
+    "yt_tags": [
+      "मंदाग्नि क्या है",
+      "mandagni kya hai",
+      "mandagni rog kya hai",
+      "अजीर्ण रोग क्या होता है",
+      "kamjor pachan ke lakshan",
+      "sarve roga api mandagni",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 96,
+    "yt_video_id": "LllVrcYuk6w",
+    "posted_yt_at": "2026-12-07T05:20:32.731453+00:00"
   },
   {
     "source": "ehQeZmcV2rI.mp4",
