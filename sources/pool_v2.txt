@@ -164,7 +164,7 @@ cG64CwXcsGg | Improve Eyesight Naturally / Home Remedies / Acharya Manish Ji / H
 OMlA00KpgQA | Is Ayurveda Treatment Covered Under Ayushman Insurance? / Acharya Manish Ji / HiiMS@AshwiniUpadhyay​ | 9:13 | 12000 | 2024-12-06 | todo
 FCkkkdurJF4 | बीमारी के लक्ष्णों पर ध्यान दो / Symptoms of Disease / Fitness / Acharya Manish / Aacharya Manish ji | 13:16 | 12000 | 2018-12-06 | todo
 E1by65ym_Jg | Cancer Treatment in HiiMS / Chemical Free Treatment / Acharya Manish Ji | 9:29 | 12000 | 2022-12-06 | todo
-DOpXgv5CsmM | गठिया बाय को जड़ से कैसे खत्म करें / Rheumatoid Arthritis के कारण, लक्षण और इलाज / Acharya Manish Ji | 8:21 | 12000 | 2026-02-06 | todo
+DOpXgv5CsmM | गठिया बाय को जड़ से कैसे खत्म करें / Rheumatoid Arthritis के कारण, लक्षण और इलाज / Acharya Manish Ji | 8:21 | 12000 | 2026-02-06 | skipped (patients treated on camera + 82704 phone ticker, 2026-12-07)
 D7g4kV7XYq4 | 4th Stage Breast Cancer Treatment / Natural Remedy for Cyst / Acharya Manish Ji | 4:39 | 12000 | 2025-12-06 | todo
 D1A80wibczM | Cancer Prevention Tips / How Alkaline Water Helps Your Body / INJK Device / Acharya Manish Ji | 8:57 | 12000 | 2025-12-06 | todo
 ACSHo2gNhsM | Sunlight as Medicine / Vitamin D Deficiency and Immunity Boost / Acharya Manish Ji / HiiMS Therapy | 4:37 | 12000 | 2026-01-06 | todo
@@ -179,24 +179,24 @@ d-v-t7qBR9Y | Diabetes Treatment in Ayurveda / DIP Diet Benefits / Acharya Manis
 c8-y6JEpY0U | Cancer Treatment / Cancer Prevention Diet / Acharya Manish Ji | 4:44 | 10000 | 2025-12-06 | todo
 blzkmbnRTy0 | Ayurvedic Treatment for Piles (Haemorrhoids) - Jeena Sikho/Acharya Manish / Aacharya Manish ji | 9:33 | 10000 | 2018-12-06 | todo
 aU444IWQgCc | Kidney Failure Treatment in Ayurveda / World Kidney Day / Acharya Manish Ji / HiiMS | 4:48 | 10000 | 2020-12-06 | todo
-S8m2x1J5glk | हार्ट अटैक से बचने के लिए कौन से टेस्ट कराएं / Free Blood Test / Acharya Manish Ji | 20:04 | 10000 | 2026-11-06 | todo
-ERr3Nh8w-WE | Heart Health के लिए Best Ayurvedic Herbs / Hriday Care Juice /Constipation & Gas Relief/ Pet Shuddhi | 7:03 | 10000 | 2026-03-06 | todo
+S8m2x1J5glk | हार्ट अटैक से बचने के लिए कौन से टेस्ट कराएं / Free Blood Test / Acharya Manish Ji | 20:04 | 10000 | 2026-11-06 | skipped (hospital free-test promo throughout, 2026-12-07)
+ERr3Nh8w-WE | Heart Health के लिए Best Ayurvedic Herbs / Hriday Care Juice /Constipation & Gas Relief/ Pet Shuddhi | 7:03 | 10000 | 2026-03-06 | skipped (product promo (Hriday juice) outdoor, 2026-12-07)
 Clgg6R51-ns | Diabetes Cure / DIP Diet Benefits / Acharya Manish Ji | 4:23 | 10000 | 2025-12-06 | todo
-009DMdmGMO8 | डायबिटीज कैसे कंट्रोल करें / हाई बीपी का इलाज / शुगर कम करने के उपाय / Acharya Manish Ji | 5:39 | 10000 | 2026-10-06 | todo
+009DMdmGMO8 | डायबिटीज कैसे कंट्रोल करें / हाई बीपी का इलाज / शुगर कम करने के उपाय / Acharya Manish Ji | 5:39 | 10000 | 2026-10-06 | skipped (4-day camp promo + insulin/BP goli band claims, 2026-12-07)
 rPc0GbjdUpE | Cure Thyroid Problem Permanently / Everything You Should Know / Achayra Manish Ji / HiiMS | 5:10 | 9600 | 2022-12-06 | todo
-i711reHYgSs | L4 L5 S1 Slip Disc / स्लिप डिस्क के लक्षण / साइटिका का इलाज / Acharya Manish Ji | 11:25 | 9600 | 2026-11-06 | todo
+i711reHYgSs | L4 L5 S1 Slip Disc / स्लिप डिस्क के लक्षण / साइटिका का इलाज / Acharya Manish Ji | 11:25 | 9600 | 2026-11-06 | in_progress
 SELxgeF57Aw | Kidney Problems Treatment / Ayurvedic Care / Acharya Manish Ji | 7:41 | 9600 | 2025-12-06 | todo
 LwDQajxM_uM | Chronic Kidney Disease (CKD) Treatment / Ayurvedic Cure / Acharya Manish Ji / HiiMS | 6:38 | 9200 | 2022-12-06 | todo
-BloIiwwKhcU | Cancer Kya hai? / Cancer Ke Karan Kya hain? / Cancer Ka ilaj Kya hai / Acharya Manish Ji | 16:55 | 9200 | 2026-03-06 | todo
-vo7rSNkrgs4 | सफेद दाग क्यों होते हैं / Leucoderma के कारण / सफेद दाग का इलाज / Vitiligo का इलाज Acharya Manish Ji | 5:13 | 9100 | 2026-10-06 | todo
+BloIiwwKhcU | Cancer Kya hai? / Cancer Ke Karan Kya hain? / Cancer Ka ilaj Kya hai / Acharya Manish Ji | 16:55 | 9200 | 2026-03-06 | skip-res (640x360, 2026-12-07)
+vo7rSNkrgs4 | सफेद दाग क्यों होते हैं / Leucoderma के कारण / सफेद दाग का इलाज / Vitiligo का इलाज Acharya Manish Ji | 5:13 | 9100 | 2026-10-06 | in_progress
 azR6LRupMWQ | How to Improve Weak Eyesight Natural Ways / Acharya Manish Ji / HiiMS | 4:55 | 8600 | 2022-12-06 | todo
 Y2JKaBCtboY | Heart Disease Prevention / Asanas for Cardiovascular Health / Acharya Manish Ji / HiiMS | 8:49 | 8600 | 2023-12-06 | todo
 -X3IICm2tVM | Overeating / Fast Food / Junk Food / Weight Loss / Digestion / Overweight / Acidity / Gastric | 4:39 | 8500 | 2019-12-06 | todo
 q6qw7N-FE5w | Kati Basti / Lower Back Pain, Disc and Sciatica Relief / Acharya Manish Ji / HiiMS Therapy | 18:10 | 8400 | 2026-01-06 | todo
 NrprkisjqaA | Viral Fever Prevention Tips During Monsoon / Kadha Recipe / Acharya Manish Ji / HiiMS | 4:27 | 8200 | 2023-12-06 | todo
 m_bTOmL9HbQ | How to Reverse Diabetes? / Alkaline Water Benefits / INJK Device / Acharya Manish Ji | 5:22 | 8100 | 2025-12-06 | todo
-3u1rD0y5JpQ | गांठ (Lump) से हैं परेशान? / गांठ (Tumor) का कारण / गांठ का जड़ से इलाज / Acharya Manish Ji | 5:28 | 8100 | 2026-07-06 | todo
-OqvhkzzocBM | ब्लड कैंसर के लक्षण / ब्लड कैंसर का इलाज / कीमोथेरेपी के साइड इफेक्ट / Acharya Manish Ji | 5:11 | 7900 | 2026-11-06 | todo
+3u1rD0y5JpQ | गांठ (Lump) से हैं परेशान? / गांठ (Tumor) का कारण / गांठ का जड़ से इलाज / Acharya Manish Ji | 5:28 | 8100 | 2026-07-06 | skipped (hall session with identifiable patients + crowd, 2026-12-07)
+OqvhkzzocBM | ब्लड कैंसर के लक्षण / ब्लड कैंसर का इलाज / कीमोथेरेपी के साइड इफेक्ट / Acharya Manish Ji | 5:11 | 7900 | 2026-11-06 | skipped (patient testimonial before/after + chemo talk, 2026-12-07)
 5o9C4KlplQU | How Ayurveda is Better than Modern Medicines - Acharya Manish / Aacharya Manish ji | 5:01 | 7900 | 2018-12-06 | todo
 ctYm1k1CQ6c | Why Ayurveda is Better Than Allopathy / Ayurvedic vs Allopathic / Acharya Manish | 16:49 | 7800 | 2018-12-06 | todo
 66NWb7yRl_g | Liver Cirrhosis Explained / Stages & Symptoms / Acharya Manish Ji / HiiMS | 25:51 | 7800 | 2022-12-06 | todo
