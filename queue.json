@@ -5841,7 +5841,57 @@
     "ig_media_id": "18076708487746390",
     "posted_ig_at": "2026-12-07T12:31:06.231293+00:00",
     "fb_video_id": "2160101914688769",
-    "posted_fb_at": "2026-12-07T12:40:13.065601+00:00"
+    "posted_fb_at": "2026-12-07T12:40:13.065601+00:00",
+    "yt_seo": {
+      "primary": "पीरियड्स में क्या खाना चाहिए",
+      "primary_hinglish": "periods mein kya khana chahiye",
+      "secondary": [
+        "पीरियड्स में क्या नहीं खाना चाहिए",
+        "periods me kya nahi khana chahiye",
+        "पीरियड टाइम में क्या नहीं खाना चाहिए",
+        "periods me kya khana chahiye aur kya nahi"
+      ],
+      "title": "पीरियड्स में क्या खाना चाहिए? हल्का आहार क्यों ज़रूरी | आचार्य मनीष जी",
+      "lead": "पीरियड्स में क्या खाना चाहिए, इस पर आचार्य मनीष जी बताते हैं कि उन दिनों शरीर अपनी गंदगी बाहर निकालने का काम कर रहा होता है, इसलिए खाना हल्का और थोड़ा होना चाहिए।",
+      "points": [
+        "• उनके अनुसार पीरियड्स के दिनों में लघु यानी हल्का आहार लें और छोटे-छोटे पोर्शन में थोड़ा खाएं।",
+        "• उनका कहना है कि परौंठे, पूरी, पकोड़ा, पिज़्ज़ा, बर्गर, टिक्की, समोसा, गोलगप्पे जैसा भारी खाना शरीर को सफाई नहीं करने देता।",
+        "• वे कहते हैं कि आजकल यह बात न स्कूल-कॉलेज सिखा रहे हैं, न दादी-नानी।",
+        "• उनके मुताबिक पुराने समय में इन्हीं दिनों में किचन में जाने से मना इसलिए किया जाता था कि अग्नि पर पका आहार न खाया जाए।"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#पीरियड्स",
+        "#हल्काआहार"
+      ],
+      "playlist": "diet",
+      "en_title": "What to eat during periods? Why a light diet matters | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why women should eat light meals in small portions during periods and avoid heavy fried food like puri, pakoda and tikki.",
+      "comment": "पीरियड्स के दिनों में आप क्या खाती हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=Yq2mP6XN8A8"
+    },
+    "yt_title": "पीरियड्स में क्या खाना चाहिए? हल्का आहार क्यों ज़रूरी | आचार्य मनीष जी",
+    "yt_tags": [
+      "पीरियड्स में क्या खाना चाहिए",
+      "periods mein kya khana chahiye",
+      "पीरियड्स में क्या नहीं खाना चाहिए",
+      "periods me kya nahi khana chahiye",
+      "पीरियड टाइम में क्या नहीं खाना चाहिए",
+      "periods me kya khana chahiye aur kya nahi",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 94,
+    "yt_video_id": "Slhks7Su-Is",
+    "posted_yt_at": "2026-12-07T12:50:35.198481+00:00"
   },
   {
     "id": "rzMnbSz4d80_c1",
