@@ -6591,5 +6591,46 @@
   "qc": "pass",
   "file": "clips/cRNkKqkhWlI_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/cRNkKqkhWlI_c2.mp4"
+ },
+ {
+  "id": "cRNkKqkhWlI_c3",
+  "source": "cRNkKqkhWlI.mp4",
+  "start": 360.17,
+  "end": 396.8,
+  "cut": [],
+  "topic": "ghar ki Diwali safai jaisi shareer ki safai: deep tissue toxins kab nikale the",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "cRNkKqkhWlI",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=cRNkKqkhWlI",
+  "hook": "शरीर की दिवाली कब मनाई?",
+  "title": "शरीर की दिवाली सफाई कब की थी? | आचार्य मनीष जी",
+  "caption": "घर की दिवाली वाली सफाई तो हर साल करते हैं, शरीर की कब की थी? 🪔\nआचार्य मनीष जी का उदाहरण: रोज़ झाड़ू-पोछा करने पर भी दिवाली पर घर से एक्स्ट्रा गंदगी निकलती है।\nवैसे ही रोज़ पेट साफ होने के बावजूद आयुर्वेद शरीर की गहरी सफाई (डिटॉक्स) पर ज़ोर देता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Detox #Panchakarma #Ayurveda #HealthyLiving #Diwali",
+  "cta": "आपने आखिरी बार शरीर की गहरी सफाई कब की थी?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "cRNkKqkhWlI.mp4",
+   "orig_start": 360.17,
+   "orig_end": 396.8,
+   "cuts": [
+    [
+     366.0,
+     366.68
+    ],
+    [
+     373.44,
+     378.24
+    ],
+    [
+     384.36,
+     385.64
+    ]
+   ],
+   "removed_s": 6.76
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/cRNkKqkhWlI_c3.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/cRNkKqkhWlI_c3.mp4"
  }
 ]
