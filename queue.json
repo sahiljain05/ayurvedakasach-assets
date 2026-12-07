@@ -6441,5 +6441,60 @@
   "qc": "pass",
   "file": "clips/i711reHYgSs_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/i711reHYgSs_c3.mp4"
+ },
+ {
+  "id": "cRNkKqkhWlI_c1",
+  "source": "cRNkKqkhWlI.mp4",
+  "start": 19.1,
+  "end": 79.32,
+  "cut": [],
+  "topic": "hum bimar kyon padte hain: sarve roga api mandagni - kamzor agni, pachan, metabolism",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "cRNkKqkhWlI",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=cRNkKqkhWlI",
+  "hook": "हम बीमार क्यों पड़ते हैं?",
+  "title": "हम बीमार क्यों पड़ते हैं? आयुर्वेद का जवाब: मंदाग्नि | आचार्य मनीष जी",
+  "caption": "हम बीमार क्यों पड़ते हैं? आयुर्वेद का एक लाइन का जवाब 🔥\nआचार्य मनीष जी बताते हैं कि आयुर्वेद में माना जाता है: \"सर्वे रोगा अपि मंदाग्नि\", यानी ज़्यादातर रोगों की जड़ कमजोर अग्नि है।\nकमजोर पाचन, कमजोर मेटाबॉलिज्म और पेट का ठीक से साफ न होना, यहीं से बीमारी की शुरुआत मानी जाती है।\n\n#AyurvedaKaSach #AcharyaManishJi #Agni #Digestion #GutHealth #Ayurveda #Metabolism",
+  "cta": "आपका पेट रोज़ सुबह ठीक से साफ होता है?",
+  "research": [],
+  "research_short": "",
+  "broll": [
+   [
+    41.2,
+    42.8
+   ],
+   [
+    44.45,
+    46.4
+   ]
+  ],
+  "tightened": {
+   "orig_source": "cRNkKqkhWlI.mp4",
+   "orig_start": 19.1,
+   "orig_end": 79.32,
+   "cuts": [
+    [
+     33.28,
+     35.0
+    ],
+    [
+     48.56,
+     49.44
+    ],
+    [
+     51.96,
+     52.8
+    ],
+    [
+     66.44,
+     67.24
+    ]
+   ],
+   "removed_s": 4.24
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/cRNkKqkhWlI_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/cRNkKqkhWlI_c1.mp4"
  }
 ]
