@@ -7109,5 +7109,68 @@
   "qc": "pass",
   "file": "clips/Y2JKaBCtboY_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Y2JKaBCtboY_c1.mp4"
+ },
+ {
+  "id": "Y2JKaBCtboY_c2",
+  "source": "Y2JKaBCtboY.mp4",
+  "start": 173.77,
+  "end": 253.24,
+  "cut": [
+   [
+    192.3,
+    224.3
+   ]
+  ],
+  "topic": "the second heart is the calf: brain holds ~150 g blood, each calf ~250 g, so the calves hold about three times the brain's blood; the old saying 'akal ghutnon mein'",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "Y2JKaBCtboY",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=Y2JKaBCtboY",
+  "hook": "शरीर का दूसरा दिल कहां है?",
+  "title": "शरीर का दूसरा दिल कहां है? पिंडली का राज़ | आचार्य मनीष जी",
+  "caption": "शरीर का दूसरा दिल कहां है? 🦵\nआचार्य मनीष जी बताते हैं: पिंडली! उनके अनुसार दिमाग में करीब 150 ml खून रहता है और एक पिंडली में करीब 250 ml।\nयानी दोनों पिंडलियों में दिमाग से लगभग तीन गुना खून। शायद इसीलिए कहावत बनी, \"अकल घुटनों में है\" 😄\n\n#AyurvedaKaSach #AcharyaManishJi #CalfMuscle #BloodCirculation #HumanBody",
+  "cta": "आपने \"अकल घुटनों में\" वाली कहावत सुनी है?",
+  "research": [],
+  "research_short": "",
+  "broll": [],
+  "tightened": {
+   "orig_source": "Y2JKaBCtboY.mp4",
+   "orig_start": 173.77,
+   "orig_end": 253.24,
+   "cuts": [
+    [
+     178.68,
+     181.6
+    ],
+    [
+     185.04,
+     186.24
+    ],
+    [
+     190.92,
+     191.68
+    ],
+    [
+     192.84,
+     224.2
+    ],
+    [
+     232.0,
+     232.96
+    ],
+    [
+     238.68,
+     239.4
+    ],
+    [
+     247.6,
+     248.48
+    ]
+   ],
+   "removed_s": 38.8
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/Y2JKaBCtboY_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Y2JKaBCtboY_c2.mp4"
  }
 ]
