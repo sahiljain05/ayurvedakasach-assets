@@ -7063,5 +7063,51 @@
   "qc": "pass",
   "file": "clips/Clgg6R51-ns_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Clgg6R51-ns_c1.mp4"
+ },
+ {
+  "id": "Y2JKaBCtboY_c1",
+  "source": "Y2JKaBCtboY.mp4",
+  "start": 87.69,
+  "end": 173.0,
+  "cut": [],
+  "topic": "how hard the heart works: about 5 L blood, ~70 ml per beat x 72 beats = whole blood volume every minute; arteries, veins and capillaries joined would be about 1.5 lakh km",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "Y2JKaBCtboY",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=Y2JKaBCtboY",
+  "hook": "1 मिनट में पूरे शरीर का खून दिल से गुजरता है",
+  "title": "1 मिनट में पूरे शरीर का खून दिल से गुजरता है | दिल कितना काम करता है | आचार्य मनीष जी",
+  "caption": "सोचिए, हर 1 मिनट में शरीर का लगभग पूरा खून दिल से होकर गुजरता है ❤️\nआचार्य मनीष जी समझाते हैं: शरीर में लगभग 5 लीटर खून, हर धड़कन में करीब 70 ml, और मिनट में 72 धड़कन।\nउनके अनुसार सारी नसें जोड़ दें तो लंबाई लगभग डेढ़ लाख किलोमीटर होती है। इतना मेहनती पंप है हमारा दिल!\n\n#AyurvedaKaSach #AcharyaManishJi #HeartHealth #HumanBody #Ayurveda",
+  "cta": "क्या आपको पता था दिल 1 मिनट में इतना खून पंप करता है?",
+  "research": [],
+  "research_short": "",
+  "broll": [],
+  "tightened": {
+   "orig_source": "Y2JKaBCtboY.mp4",
+   "orig_start": 87.69,
+   "orig_end": 173.0,
+   "cuts": [
+    [
+     90.36,
+     91.4
+    ],
+    [
+     123.76,
+     124.4
+    ],
+    [
+     136.36,
+     137.08
+    ],
+    [
+     142.44,
+     143.16
+    ]
+   ],
+   "removed_s": 3.12
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/Y2JKaBCtboY_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Y2JKaBCtboY_c1.mp4"
  }
 ]
