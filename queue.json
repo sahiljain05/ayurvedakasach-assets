@@ -7003,5 +7003,65 @@
   "qc": "pass",
   "file": "clips/ACSHo2gNhsM_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ACSHo2gNhsM_c1.mp4"
+ },
+ {
+  "id": "Clgg6R51-ns_c1",
+  "source": "Clgg6R51-ns.mp4",
+  "start": 156.33,
+  "end": 246.84,
+  "cut": [
+   [
+    221.0,
+    223.2
+   ]
+  ],
+  "topic": "never eat roti and rice together: one grain per day; two grains = two glucose spikes, pancreas tires early; eat whole grains, sprouted dals, millets; soak grains (millets 4-6 h, wheat 2 h), dry, then grind",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "Clgg6R51-ns",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=Clgg6R51-ns",
+  "hook": "रोटी और चावल एक साथ कभी नहीं",
+  "title": "रोटी और चावल एक साथ क्यों नहीं? एक दिन, एक अनाज | आचार्य मनीष जी",
+  "caption": "रोटी और चावल एक साथ? आचार्य मनीष जी कहते हैं, कभी नहीं 🍚🫓\nउनके अनुसार दिन भर एक ही अनाज लें: रोटी खाई तो पूरा दिन रोटी, चावल खाए तो पूरा दिन चावल। दो अनाज = ब्लड में दो ग्लूकोज़ स्पाइक।\nसाबुत अनाज, अंकुरित दालें और मिलेट्स लें, और आटा पिसवाने से पहले अनाज भिगोकर सुखा लें (मिलेट्स 4-6 घंटे, गेहूं 2 घंटे)।\n\n#AyurvedaKaSach #AcharyaManishJi #Millets #HealthyEating #BloodSugar",
+  "cta": "आप एक ही खाने में रोटी और चावल दोनों खाते हैं?",
+  "research": [],
+  "research_short": "",
+  "broll": [
+   [
+    157.5,
+    161.3
+   ],
+   [
+    214.4,
+    221.0
+   ],
+   [
+    223.2,
+    224.0
+   ]
+  ],
+  "tightened": {
+   "orig_source": "Clgg6R51-ns.mp4",
+   "orig_start": 156.33,
+   "orig_end": 246.84,
+   "cuts": [
+    [
+     158.8,
+     159.48
+    ],
+    [
+     221.0,
+     223.2
+    ],
+    [
+     230.48,
+     231.32
+    ]
+   ],
+   "removed_s": 3.72
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/Clgg6R51-ns_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Clgg6R51-ns_c1.mp4"
  }
 ]
