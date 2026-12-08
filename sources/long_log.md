@@ -93,3 +93,6 @@ One entry per long video: topic, format, segments (source id + original timestam
   - s0BbVcK9bW4 (yoga talk): every part rejected before (thyroid tablets, eye/cataract, heart 99.9 %, hospital promo).
   - KUfMsK_yM0w / NTAf2tPXpDg (meditation): audience on camera, speaker off camera, 360p; 0J9_8hkRePo: two-voice narration, not Acharya Ji; HMT98oY9hj8: third-party session.
 - Needed to post on 8 Dec: yt-dlp working again (or explicit permission for a full vidIQ import), then either a fresh live/podcast for the single, or swap 8 Dec to a compilation (water material found in captions: nU2PjgftoNk 7740-7890 / 7980-8130, 8CImGfdXc5s 7140-7230, oAUTKUqdZzU 5160-5430, x35csNZKqYE 210-360, E3q5jo_LgAg 4860-4940) and push the single to 22 Dec.
+## 2026-12-08: no long video posted
+- reason: no ready build in work/long for this date
+
