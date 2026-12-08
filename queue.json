@@ -7172,5 +7172,65 @@
   "qc": "pass",
   "file": "clips/Y2JKaBCtboY_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Y2JKaBCtboY_c2.mp4"
+ },
+ {
+  "id": "SLDxFdjZE-4_c1",
+  "source": "SLDxFdjZE-4.mp4",
+  "start": 166.95,
+  "end": 256.08,
+  "cut": [
+   [
+    207.4,
+    238.8
+   ]
+  ],
+  "topic": "no food after sunset: birds eat in the morning, never at night, while we hunt for bhature, momos, maggi, chowmein at night; our elders ate twice a day; if hungry after 6 pm eat fruit, salad, coconut water; fruit is 'cooked' by the earth",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "SLDxFdjZE-4",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=SLDxFdjZE-4",
+  "hook": "सूरज डूबने के बाद कोई जानवर खाना नहीं खाता",
+  "title": "सूरज डूबने के बाद खाना क्यों नहीं? दो वक्त का भोजन | आचार्य मनीष जी",
+  "caption": "सूरज डूबने के बाद दुनिया का कोई जानवर खाना नहीं खाता, सिर्फ इंसान 🌇\nआचार्य मनीष जी कहते हैं: पक्षी सुबह दाना चुगते हैं, पर हम रात को भटूरे, मोमोज़, मैगी ढूंढते हैं। हमारे दादा-परदादा दो वक्त ही खाते थे।\nशाम 6 बजे के बाद भूख लगे तो फल, सलाद या नारियल पानी लें।\n\n#AyurvedaKaSach #AcharyaManishJi #NoFoodAfterSunset #Dinacharya #HealthyHabits",
+  "cta": "आप रात का खाना कितने बजे खाते हैं?",
+  "research": [],
+  "research_short": "",
+  "broll": [
+   [
+    174.16,
+    179.12
+   ],
+   [
+    181.28,
+    186.08
+   ],
+   [
+    187.68,
+    190.6
+   ],
+   [
+    241.24,
+    242.92
+   ]
+  ],
+  "tightened": {
+   "orig_source": "SLDxFdjZE-4.mp4",
+   "orig_start": 166.95,
+   "orig_end": 256.08,
+   "cuts": [
+    [
+     190.6,
+     191.32
+    ],
+    [
+     207.4,
+     238.8
+    ]
+   ],
+   "removed_s": 32.12
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/SLDxFdjZE-4_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/SLDxFdjZE-4_c1.mp4"
  }
 ]
