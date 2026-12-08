@@ -6536,7 +6536,58 @@
     "ig_media_id": "17932597485436184",
     "posted_ig_at": "2026-12-08T15:00:44.122799+00:00",
     "fb_video_id": "1713996057050825",
-    "posted_fb_at": "2026-12-08T15:10:11.575048+00:00"
+    "posted_fb_at": "2026-12-08T15:10:11.575048+00:00",
+    "yt_seo": {
+      "primary": "बारिश में क्या खाना चाहिए",
+      "primary_hinglish": "barish me kya khana chahiye",
+      "secondary": [
+        "बारिश में क्या नहीं खाना चाहिए",
+        "barish ke mausam me kya khana chahiye",
+        "बारिश के मौसम में क्या खाएं",
+        "बारिश में क्या खाएं"
+      ],
+      "title": "बारिश में क्या खाना चाहिए? जानवरों से सीखिए | आचार्य मनीष जी",
+      "lead": "बारिश में क्या खाना चाहिए? आचार्य मनीष जी बताते हैं कि जिस दिन सूरज नहीं निकलता या कम निकलता है, उस दिन पशु-पक्षी कम खाते हैं, जबकि हम उसी दिन पकोड़े-कचौड़ी बनाकर ज़्यादा खा लेते हैं।",
+      "points": [
+        "• चिड़िया, तोते, कबूतर, कुत्ता, बिल्ली और गाय बादल-बारिश वाले दिन कम खाना खाते हैं",
+        "• सूरज कम निकलता है तो शरीर में पाचन रस (डाइजेशन जूसेस) भी कम बनते हैं",
+        "• हम बारिश आते ही पकोड़े और कचौड़ी बनाते हैं, यानी जानवरों से उल्टा करते हैं",
+        "• जानवर समझदार हैं और उस दिन कम खाते हैं, पर हमें उसी दिन डबल खाना चाहिए",
+        "• आचार्य जी कहते हैं कि इसी आदत की वजह से अस्पतालों में भीड़ है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#बारिश",
+        "#पाचन"
+      ],
+      "playlist": "diet",
+      "en_title": "What to eat in the rainy season? Learn from animals | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains that birds and animals eat less on cloudy, rainy days because the body makes fewer digestive juices when there is little sun, while people eat more pakodas and kachoris on those same days.",
+      "comment": "बारिश के दिन आप क्या खाना पसंद करते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=-HWo6C2FrDg"
+    },
+    "yt_title": "बारिश में क्या खाना चाहिए? जानवरों से सीखिए | आचार्य मनीष जी",
+    "yt_tags": [
+      "बारिश में क्या खाना चाहिए",
+      "barish me kya khana chahiye",
+      "बारिश में क्या नहीं खाना चाहिए",
+      "barish ke mausam me kya khana chahiye",
+      "बारिश के मौसम में क्या खाएं",
+      "बारिश में क्या खाएं",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "Di-FjCvuW40",
+    "posted_yt_at": "2026-12-08T15:20:33.752396+00:00"
   },
   {
     "id": "kMpi8k-swTs_c1",
