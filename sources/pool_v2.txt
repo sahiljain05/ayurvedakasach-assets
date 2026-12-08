@@ -101,7 +101,7 @@ BxPJSer1Bnc | Get Rid of Dark Circles Naturally / Tips by Rajiv Dixit Ji / HiiMS
 xmwl56iaxzg | Kidney Failure Treatment at HiiMS / Acharya Manish Ji | 25:28 | 27000 | 2022-12-06 | skip-res (640x360, 2026-12-06)
 QVQzm3y_1Dw | Truth About HiiMS Treatment / Medicines, Therapies & Results Explained / Acharya Manish Ji | 16:52 | 27000 | 2022-12-06 | skip-res (640x360, 2026-12-06)
 7KYZ0RnTpT8 | Rabies Treatment / Side Effects of Vaccination / Acharya Manish Ji / HiiMS | 9:28 | 27000 | 2023-12-06 | skipped (crowd/patient interviews with reporter, ticker, 2026-12-06)
-s27perodhn8 | Dengue Fever Treatment / Effective Home Remedies by Acharya Manish Ji / HiiMS | 4:53 | 26000 | 2021-12-06 | todo
+s27perodhn8 | Dengue Fever Treatment / Effective Home Remedies by Acharya Manish Ji / HiiMS | 4:53 | 26000 | 2021-12-06 | skipped (herb remedy dosage for dengue + hospital-avoid framing + product offer, 2026-12-08)
 jmcB82UvJE4 | Thalassemia Treatment / Natural Cure Explained / Acharya Manish Ji / HiiMS | 5:11 | 26000 | 2022-12-06 | skipped (call-now strip + promo sidebar with Dr BRC photo, 2026-12-06)
 jMxOU4Q1tR0 | CKD / Kidney / Transplant / Failure / Dialysis / Stages / Diet / Ayurvedic / Natural / Treatment | 8:51 | 26000 | 2019-12-06 | skipped (stock animation + patient clip with phone frame, 2026-12-06)
 e2fSk5f2PBQ | Kidney Failure Treatment at HiiMS / Acharya Manish Ji Explains | 6:44 | 26000 | 2023-12-06 | skipped (news interview, clinic ticker in crop, patients, 2026-12-06)
@@ -138,7 +138,7 @@ M6tsn5Ot3r8 | Janu Basti / Knee Pain and Joint Strength / Acharya Manish Ji / Hi
 rlJSW46aWVc | Blood Cancer Treatment / Cured Through Ayurveda / Acharya Manish Ji | 7:03 | 17000 | 2025-12-06 | skipped (patient testimonial, blood-cancer cure title, 2026-12-06)
 ilRd1LMUVgs | क्या आपके साथ ऐसा ही हुआ ? Acharya Manish Ji | 4:03 | 17000 | 2019-12-06 | skipped (call-now overlay + subtitle band in crop, 'allopathy fails' promo, 2026-12-06)
 ZP79L2CoL6c | Asthma Prevention Tips / Benefits of Blowing the Conch (Shankh) / Acharya Manish Ji / HiiMS | 4:03 | 17000 | 2022-12-06 | skip-res (360x640, 2026-12-06)
-SzbwTPU2QWo | Diabetes Treatment at HiiMS / Neem Karela Therapy / Acharya Manish Ji | 12:38 | 17000 | 2023-12-06 | todo
+SzbwTPU2QWo | Diabetes Treatment at HiiMS / Neem Karela Therapy / Acharya Manish Ji | 12:38 | 17000 | 2023-12-06 | skipped (patient interviews + HiiMS ticker in frame, 2026-12-08)
 AkfbAHbmJII | Cataract Treatment / Cure through Ayurveda / Acharya Manish Ji / HiiMS | 4:37 | 17000 | 2022-12-06 | skipped (third-party PM speech footage + stock, 2026-12-06)
 p_2gcZ-6p84 | Cancer Prevention Tips / How to Make Your Body Alkaline? / Acharya Manish Ji | 5:00 | 16000 | 2025-12-06 | skipped (outdoor yoga event crowds, phone strip, 2026-12-06)
 YF3ehbWZe8c | PCOD/PCOS Treatment / Women’s Health Tips / Acharya Manish Ji | 4:09 | 16000 | 2025-12-06 | done (0 clips, 2026-12-06: boils 'cancer bach gaya' claim, leaf/calcium point already used, no clean 30s window, promo)
@@ -154,20 +154,20 @@ WJw9IzQWOxU | Schizophrenia Treatment / Medicine Side Effects Revealed / Acharya
 NA8kjFEgcPw | Male Sex Problem / Causes & Natural Cure / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 21:25 | 14000 | 2022-12-06 | skip-res (640x360, 2026-12-06)
 JDTrHNhoxlY | Kidney Treatment Without Dialysis / Hot Water Immersion Benefits / Acharya Manish Ji / HiiMS Doctors | 5:48 | 14000 | 2022-12-06 | skipped (staff doctors + call-now strip/Dr BRC sidebar, 2026-12-06)
 BfB-GNok2mo | Kidney & Liver Failure Prevention / Natural Remedies / Acharya Manish Ji / HiiMS | 11:20 | 14000 | 2022-12-06 | skip-res (360x640, 2026-12-06)
-9kSXa_qq3Yk | Indigestion Solution / Body Detox / Acharya Manish Ji | 5:30 | 14000 | 2025-12-06 | todo
--QfDlxbkhrY | How Jeena Sikho Comes to Existence? / Inspiring Journey / Acharya Manish Ji | 4:23 | 14000 | 2025-12-06 | todo
+9kSXa_qq3Yk | Indigestion Solution / Body Detox / Acharya Manish Ji | 5:30 | 14000 | 2025-12-06 | in_progress
+-QfDlxbkhrY | How Jeena Sikho Comes to Existence? / Inspiring Journey / Acharya Manish Ji | 4:23 | 14000 | 2025-12-06 | in_progress
 5BHSwpQv85k | Improve Gut Health / Alkaline Water / INJK Device / Acharya Manish Ji | 6:21 | 13000 | 2025-12-06 | skipped (INJK device product promo throughout, 2026-12-07)
-q7Uw8k2Sgk4 | Kidney Disease Reversal / Ayurvedic Care / Acharya Manish Ji / HiiMS | 11:41 | 12000 | 2023-12-06 | todo
-hi7wH-ckaDo | Meditation Therapy / Stress Relief and Mental Peace / Acharya Manish Ji / HiiMS Therapy | 14:28 | 12000 | 2026-01-06 | todo
+q7Uw8k2Sgk4 | Kidney Disease Reversal / Ayurvedic Care / Acharya Manish Ji / HiiMS | 11:41 | 12000 | 2023-12-06 | skipped (82704 phone overlay beside faces, HiiMS promo interview, 2026-12-08)
+hi7wH-ckaDo | Meditation Therapy / Stress Relief and Mental Peace / Acharya Manish Ji / HiiMS Therapy | 14:28 | 12000 | 2026-01-06 | skipped (guided meditation/mantra/prayer, garbled transcript, 'no doctor needed' at end, 2026-12-08)
 cRNkKqkhWlI | Liver Diseases Prevention Tips / Main Cause of all Diseases / Acharya Manish Ji | 6:53 | 12000 | 2025-12-06 | done (3 clips, 2026-12-07)
-cG64CwXcsGg | Improve Eyesight Naturally / Home Remedies / Acharya Manish Ji / HiiMS | 4:08 | 12000 | 2023-12-06 | todo
+cG64CwXcsGg | Improve Eyesight Naturally / Home Remedies / Acharya Manish Ji / HiiMS | 4:08 | 12000 | 2023-12-06 | skipped (cure claim 'chashma utar jayega' + saliva-in-eyes advice throughout, 2026-12-08)
 OMlA00KpgQA | Is Ayurveda Treatment Covered Under Ayushman Insurance? / Acharya Manish Ji / HiiMS@AshwiniUpadhyay​ | 9:13 | 12000 | 2024-12-06 | todo
 FCkkkdurJF4 | बीमारी के लक्ष्णों पर ध्यान दो / Symptoms of Disease / Fitness / Acharya Manish / Aacharya Manish ji | 13:16 | 12000 | 2018-12-06 | todo
 E1by65ym_Jg | Cancer Treatment in HiiMS / Chemical Free Treatment / Acharya Manish Ji | 9:29 | 12000 | 2022-12-06 | todo
 DOpXgv5CsmM | गठिया बाय को जड़ से कैसे खत्म करें / Rheumatoid Arthritis के कारण, लक्षण और इलाज / Acharya Manish Ji | 8:21 | 12000 | 2026-02-06 | skipped (patients treated on camera + 82704 phone ticker, 2026-12-07)
 D7g4kV7XYq4 | 4th Stage Breast Cancer Treatment / Natural Remedy for Cyst / Acharya Manish Ji | 4:39 | 12000 | 2025-12-06 | skipped (patient interview (breast cancer) - identifiable patient, 2026-12-07)
-D1A80wibczM | Cancer Prevention Tips / How Alkaline Water Helps Your Body / INJK Device / Acharya Manish Ji | 8:57 | 12000 | 2025-12-06 | todo
-ACSHo2gNhsM | Sunlight as Medicine / Vitamin D Deficiency and Immunity Boost / Acharya Manish Ji / HiiMS Therapy | 4:37 | 12000 | 2026-01-06 | todo
+D1A80wibczM | Cancer Prevention Tips / How Alkaline Water Helps Your Body / INJK Device / Acharya Manish Ji | 8:57 | 12000 | 2025-12-06 | skipped (INJK device product demo + 82704 phone overlay, 2026-12-08)
+ACSHo2gNhsM | Sunlight as Medicine / Vitamin D Deficiency and Immunity Boost / Acharya Manish Ji / HiiMS Therapy | 4:37 | 12000 | 2026-01-06 | in_progress
 yYiythPXD5o | Can Ayurveda Treat Cancer? / Legal Bias Toward Allopathy Explained / Acharya Manish Ji / / HiiMS | 9:59 | 11000 | 2025-12-06 | todo
 fY882PLbvSE | What Is Cancer? / Causes & Natural Cure / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 14:14 | 11000 | 2022-12-06 | todo
 SLDxFdjZE-4 | Kidney Failure Treatment /  Reverse Kidney Naturally / Acharya Manish Ji | 4:35 | 11000 | 2025-12-06 | todo
