@@ -6979,7 +6979,60 @@
     "ig_media_id": "18123718325000103",
     "posted_ig_at": "2026-12-09T12:31:33.254104+00:00",
     "fb_video_id": "1175948288253403",
-    "posted_fb_at": "2026-12-09T12:40:13.046060+00:00"
+    "posted_fb_at": "2026-12-09T12:40:13.046060+00:00",
+    "yt_seo": {
+      "primary": "हम बीमार क्यों पड़ते हैं",
+      "primary_hinglish": "hum bimar kyon padte hain",
+      "secondary": [
+        "mandagni rog kya hai",
+        "pet saaf na hona",
+        "pet saaf na hona kya karan hai",
+        "kamjor pachan ke lakshan",
+        "पेट साफ ना होना"
+      ],
+      "title": "हम बीमार क्यों पड़ते हैं? आयुर्वेद का जवाब: मंदाग्नि",
+      "lead": "हम बीमार क्यों पड़ते हैं? इस क्लिप में आचार्य मनीष जी आयुर्वेद का सूत्र \"सर्वे रोगा अपि मंदाग्नि\" समझाते हैं और बताते हैं कि आयुर्वेद के अनुसार बीमारियों का असली कारण क्या माना गया है।",
+      "points": [
+        "• आयुर्वेद कहता है: सर्वे रोगा अपि मंदाग्नि, यानी सभी रोग मंद अग्नि से पैदा होते हैं",
+        "• मंद अग्नि का मतलब है कमजोर पाचन, कमजोर लीवर और कमजोर मेटाबॉलिज्म (चयापचय क्रिया)",
+        "• आचार्य जी कहते हैं कि पहले यह समझें कि बीमारी हुई ही क्यों",
+        "• आयुर्वेद में इसका कारण कमजोर पाचन और कमजोर सिक्रेशन बताया गया है",
+        "• इसका सीधा संकेत है: पेट ठीक से साफ नहीं हो रहा"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#मंदाग्नि",
+        "#पाचन"
+      ],
+      "playlist": "digestion",
+      "en_title": "Why do we fall sick? Ayurveda's answer: Mandagni (weak digestive fire)",
+      "en_description": "Acharya Manish Ji explains the Ayurvedic principle 'sarve roga api mandagni', which holds that illness arises from weak digestion and metabolism.",
+      "comment": "आपका पेट रोज़ सुबह ठीक से साफ होता है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=cRNkKqkhWlI"
+    },
+    "yt_title": "हम बीमार क्यों पड़ते हैं? आयुर्वेद का जवाब: मंदाग्नि",
+    "yt_tags": [
+      "हम बीमार क्यों पड़ते हैं",
+      "hum bimar kyon padte hain",
+      "mandagni rog kya hai",
+      "pet saaf na hona",
+      "pet saaf na hona kya karan hai",
+      "kamjor pachan ke lakshan",
+      "पेट साफ ना होना",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "qIlUHiOkMZA",
+    "posted_yt_at": "2026-12-09T12:50:32.825008+00:00"
   },
   {
     "id": "cRNkKqkhWlI_c2",
