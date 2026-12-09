@@ -203,10 +203,13 @@ ctYm1k1CQ6c | Why Ayurveda is Better Than Allopathy / Ayurvedic vs Allopathic / 
 iMRazXuPB9I | Infertility in Female / Women Health & Treatment / Guru Manish | 5:49 | 7700 | 2020-12-06 | skipped (animated explainer + phone strip, no speaker, 2026-12-08)
 ysathK50b8o | Coronavirus Truths Explained / Acharya Manish Ji / HiiMS | 12:17 | 7500 | 2021-12-06 | skip-res (640x352, 2026-12-08)
 # 2026-12-09 refresh: new uploads since the 5 Dec build (same POOL_V2 filter; hospital tour + celebrity IVF video dropped)
-SXp5ceeThzI | शुगर कंट्रोल करने का तरीका / Diabetes Diet / Acharya Manish Ji (Guru Ji) / Kamiya Jani Curly Tales | 7:41 | 39000 | 2026-12-08 | todo
+SXp5ceeThzI | शुगर कंट्रोल करने का तरीका / Diabetes Diet / Acharya Manish Ji (Guru Ji) / Kamiya Jani Curly Tales | 7:41 | 39000 | 2026-12-08 | done (0 clips: heavy AI/stock-actor B-roll + big text graphics fail QC; other windows duplicate topics, 2026-12-09)
 SiJQn5AvKfA | हार्ट अटैक के शुरुआती लक्षण / WARNING SIGNS OF HEART ATTACK / Acharya Manish Ji (Guru Ji) | 9:35 | 5700 | 2026-12-07 | done (0 clips: guarantee-style diagnostics + anti-biopsy/mammography advice + centre promo, 2026-12-09)
-Z7jP6P-EQCM | एसिडिटी, माइग्रेन और डायबिटीज के घरेलु उपाय / Acharya Manish Ji (Guru Ji) / Kamiya Jani Curly Tales | 6:19 | 10000 | 2026-12-06 | todo
-HKlztqi1af4 | Heart Attack के लक्षण / Heart Attack से बचने के लिए क्या करें? / Acharya Manish Ji | 12:12 | 3800 | 2026-12-01 | in_progress
-d1lBEEQfOCg | सर्दी-जुकाम और बुखार के घरेलू उपाय / सर्दी-जुकाम का घरेलू इलाज / Acharya Manish Ji / Rahul Malodia | 4:36 | 3900 | 2026-11-28 | todo
-m8QGQnhEKPM | PCOD का मतलब क्या है? / PCOS के कारण, लक्षण और निदान / Acharya Manish Ji | 5:16 | 3700 | 2026-11-26 | todo
-D2Zdq6uOMWk | बच्चेदानी में गांठ होने के कारण / Uterine Fibroids / बच्चेदानी में रसौली का इलाज / Acharya Manish Ji | 5:18 | 3000 | 2026-11-19 | todo
+Z7jP6P-EQCM | एसिडिटी, माइग्रेन और डायबिटीज के घरेलु उपाय / Acharya Manish Ji (Guru Ji) / Kamiya Jani Curly Tales | 6:19 | 10000 | 2026-12-06 | done (0 clips: hard lines throughout; only clean window failed framing (interviewer crops), 2026-12-09)
+HKlztqi1af4 | Heart Attack के लक्षण / Heart Attack से बचने के लिए क्या करें? / Acharya Manish Ji | 12:12 | 3800 | 2026-12-01 | done (1 clips, 2026-12-09)
+d1lBEEQfOCg | सर्दी-जुकाम और बुखार के घरेलू उपाय / सर्दी-जुकाम का घरेलू इलाज / Acharya Manish Ji / Rahul Malodia | 4:36 | 3900 | 2026-11-28 | done (0 clips: cure claims + herb doses + anti-medicine throughout, 2026-12-09)
+m8QGQnhEKPM | PCOD का मतलब क्या है? / PCOS के कारण, लक्षण और निदान / Acharya Manish Ji | 5:16 | 3700 | 2026-11-26 | done (0 clips: only window failed framing (listener cutaways, stock actress), 2026-12-09)
+D2Zdq6uOMWk | बच्चेदानी में गांठ होने के कारण / Uterine Fibroids / बच्चेदानी में रसौली का इलाज / Acharya Manish Ji | 5:18 | 3000 | 2026-11-19 | done (0 clips: hard lines throughout + identifiable patient case, 2026-12-09)
+efWnxH34x7A | मीडियास्टाइनल ट्यूमर के लक्षण / छाती में ट्यूमर का इलाज / सांस लेने में तकलीफ / Acharya Manish Ji | 5:10 | 4000 | 2026-11-10 | todo
+dYFeGxhOvCc | हार्ट अटैक के कारण / कार्डियक अरेस्ट के लक्षण / हार्ट अटैक से कैसे बचें / Acharya Manish Ji | 4:33 | 5300 | 2026-11-10 | todo
+pG5cnnG5coU | मधुमेह और High BP का इलाज / Type 2 Diabetes Treatment / Dr. Anshuman / Acharya Manish Ji | 4:25 | 4300 | 2026-10-10 | todo
