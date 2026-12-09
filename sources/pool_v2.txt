@@ -210,6 +210,6 @@ HKlztqi1af4 | Heart Attack के लक्षण / Heart Attack से बच�
 d1lBEEQfOCg | सर्दी-जुकाम और बुखार के घरेलू उपाय / सर्दी-जुकाम का घरेलू इलाज / Acharya Manish Ji / Rahul Malodia | 4:36 | 3900 | 2026-11-28 | done (0 clips: cure claims + herb doses + anti-medicine throughout, 2026-12-09)
 m8QGQnhEKPM | PCOD का मतलब क्या है? / PCOS के कारण, लक्षण और निदान / Acharya Manish Ji | 5:16 | 3700 | 2026-11-26 | done (0 clips: only window failed framing (listener cutaways, stock actress), 2026-12-09)
 D2Zdq6uOMWk | बच्चेदानी में गांठ होने के कारण / Uterine Fibroids / बच्चेदानी में रसौली का इलाज / Acharya Manish Ji | 5:18 | 3000 | 2026-11-19 | done (0 clips: hard lines throughout + identifiable patient case, 2026-12-09)
-efWnxH34x7A | मीडियास्टाइनल ट्यूमर के लक्षण / छाती में ट्यूमर का इलाज / सांस लेने में तकलीफ / Acharya Manish Ji | 5:10 | 4000 | 2026-11-10 | todo
-dYFeGxhOvCc | हार्ट अटैक के कारण / कार्डियक अरेस्ट के लक्षण / हार्ट अटैक से कैसे बचें / Acharya Manish Ji | 4:33 | 5300 | 2026-11-10 | todo
-pG5cnnG5coU | मधुमेह और High BP का इलाज / Type 2 Diabetes Treatment / Dr. Anshuman / Acharya Manish Ji | 4:25 | 4300 | 2026-10-10 | todo
+efWnxH34x7A | मीडियास्टाइनल ट्यूमर के लक्षण / छाती में ट्यूमर का इलाज / सांस लेने में तकलीफ / Acharya Manish Ji | 5:10 | 4000 | 2026-11-10 | skipped (identifiable patient consultation, 2026-12-09)
+dYFeGxhOvCc | हार्ट अटैक के कारण / कार्डियक अरेस्ट के लक्षण / हार्ट अटैक से कैसे बचें / Acharya Manish Ji | 4:33 | 5300 | 2026-11-10 | done (0 clips: news montage + vaccine claim + third-party doctor clips + centre promo, 2026-12-09)
+pG5cnnG5coU | मधुमेह और High BP का इलाज / Type 2 Diabetes Treatment / Dr. Anshuman / Acharya Manish Ji | 4:25 | 4300 | 2026-10-10 | done (0 clips: reversal-camp promo throughout, 2026-12-09)
