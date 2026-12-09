@@ -7136,7 +7136,58 @@
     "ig_media_id": "18195084973407008",
     "posted_ig_at": "2026-12-09T15:01:03.372457+00:00",
     "fb_video_id": "2677197276120075",
-    "posted_fb_at": "2026-12-09T15:10:14.199670+00:00"
+    "posted_fb_at": "2026-12-09T15:10:14.199670+00:00",
+    "yt_seo": {
+      "primary": "सबसे शुद्ध पानी कौन सा है",
+      "primary_hinglish": "sabse shudh pani kaun sa hai",
+      "secondary": [
+        "salad khane ke fayde",
+        "kachi sabji khane ke fayde",
+        "kachi hari sabji khane ke fayde",
+        "sabse shudh pani kaun sa hota hai"
+      ],
+      "title": "सबसे शुद्ध पानी कौन सा है? जवाब है फल और सलाद",
+      "lead": "सबसे शुद्ध पानी कौन सा है? आचार्य मनीष जी बताते हैं कि पानी का सबसे शुद्ध रूप हमारी थाली में ही है: फल, सलाद और पत्तों में। साथ ही वे समझाते हैं कि सलाद को \"कच्चा भोजन\" कहना क्यों गलत है।",
+      "points": [
+        "• खीरा, टमाटर, खरबूजा, तरबूज जैसे फलों में 70% से 90% तक पानी होता है, और यह पानी मिलावटी नहीं होता",
+        "• हम पौधे की जड़ों को पानी देते हैं, फल को नहीं; जड़ों से छनकर वही पानी रस बनकर फल तक पहुंचता है",
+        "• आजकल पीने के पानी में क्लोरीन, ज़्यादा TDS और केमिकल मिले होते हैं, इसलिए फल-सलाद-पत्ते ज़्यादा से ज़्यादा खाओ",
+        "• सलाद कच्चा नहीं है, यह सूरज की रोशनी में पका हुआ, धरती का पका भोजन है",
+        "• बाज़ार से छांट-छांटकर बढ़िया सब्ज़ी लाते हैं, फिर घर आकर सब पर आग लगा देते हैं और उम्मीद हेल्थ की करते हैं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#सलाद",
+        "#शुद्धपानी"
+      ],
+      "playlist": "diet",
+      "en_title": "Which is the purest water? The answer is fruits and salads",
+      "en_description": "Acharya Manish Ji explains why the water in fruits, salads and leaves is the purest form of water, and why salad should not be called raw food.",
+      "comment": "आप दिन में कितना सलाद-फल खाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=cRNkKqkhWlI"
+    },
+    "yt_title": "सबसे शुद्ध पानी कौन सा है? जवाब है फल और सलाद",
+    "yt_tags": [
+      "sabse shudh pani kaun sa hai",
+      "सबसे शुद्ध पानी कौन सा है",
+      "salad khane ke fayde",
+      "kachi sabji khane ke fayde",
+      "kachi hari sabji khane ke fayde",
+      "sabse shudh pani kaun sa hota hai",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "bn2RJ2oA3kQ",
+    "posted_yt_at": "2026-12-09T15:20:35.577999+00:00"
   },
   {
     "id": "cRNkKqkhWlI_c3",
