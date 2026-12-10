@@ -7456,7 +7456,60 @@
     "ig_media_id": "18441710620151987",
     "posted_ig_at": "2026-12-10T05:01:05.365116+00:00",
     "fb_video_id": "1591145156109943",
-    "posted_fb_at": "2026-12-10T05:10:11.595860+00:00"
+    "posted_fb_at": "2026-12-10T05:10:11.595860+00:00",
+    "yt_seo": {
+      "primary": "रोटी चावल एक साथ खाना चाहिए",
+      "primary_hinglish": "roti chawal ek sath khana chahie",
+      "secondary": [
+        "roti chawal ek sath khane se kya hota hai",
+        "roti chawal ek sath khana chahie ki nahin",
+        "roti chawal ek sath kyu nahi khana chahiye",
+        "gehu bhigo kar pisana",
+        "millets bhigo kar khane ka tarika"
+      ],
+      "title": "रोटी चावल एक साथ खाना चाहिए? एक दिन, एक अनाज | आचार्य मनीष जी",
+      "lead": "रोटी चावल एक साथ खाना चाहिए या नहीं? इस क्लिप में आचार्य मनीष जी बताते हैं कि दिन भर एक ही अनाज क्यों लें और आटा पिसवाने से पहले अनाज को भिगोकर कैसे तैयार करें।",
+      "points": [
+        "• रोटी खाई तो पूरा दिन रोटी, चावल खाए तो पूरा दिन चावल; दिन भर में दो अनाज न लें",
+        "• उनके अनुसार दोनों को पचाने के लिए अलग-अलग रसायन लगते हैं, इसलिए शरीर कंफ्यूज होता है",
+        "• दोनों से ब्लड में ग्लूकोज़ स्पाइक आता है, फिर पैंक्रियास को इंसुलिन का स्पाइक देना पड़ता है और वह समय से पहले थकने लगता है",
+        "• साबुत अनाज, अंकुरित दालें और रागी, सांवा, कोदो, कंगनी जैसे मिलेट्स स्मार्ट फूड हैं",
+        "• मिलेट्स को 4-6 घंटे और गेहूं को 2 घंटे भिगोएं, सुखाएं, फिर पिसवाएं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#रोटीचावल",
+        "#मिलेट्स"
+      ],
+      "playlist": "diet",
+      "en_title": "Should you eat roti and rice together? One day, one grain | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why he says to eat only one grain a day instead of roti and rice together, and how to soak and dry grains before grinding flour.",
+      "comment": "आप एक ही खाने में रोटी और चावल दोनों खाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=Clgg6R51-ns"
+    },
+    "yt_title": "रोटी चावल एक साथ खाना चाहिए? एक दिन, एक अनाज | आचार्य मनीष जी",
+    "yt_tags": [
+      "roti chawal ek sath khana chahie",
+      "रोटी चावल एक साथ खाना चाहिए",
+      "roti chawal ek sath khane se kya hota hai",
+      "roti chawal ek sath khana chahie ki nahin",
+      "roti chawal ek sath kyu nahi khana chahiye",
+      "gehu bhigo kar pisana",
+      "millets bhigo kar khane ka tarika",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "Kvpoy3bjO9c",
+    "posted_yt_at": "2026-12-10T05:20:37.215378+00:00"
   },
   {
     "id": "Y2JKaBCtboY_c1",
