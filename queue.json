@@ -7384,10 +7384,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "kEj7ac7TNk0",
-    "posted_yt_at": "2026-12-10T02:50:33.609773+00:00"
+    "posted_yt_at": "2026-12-10T02:50:33.609773+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "Clgg6R51-ns_c1",
