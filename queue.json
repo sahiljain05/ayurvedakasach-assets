@@ -7564,7 +7564,59 @@
     "ig_media_id": "17918016084288805",
     "posted_ig_at": "2026-12-10T07:01:12.695143+00:00",
     "fb_video_id": "1153332047288820",
-    "posted_fb_at": "2026-12-10T07:10:11.181531+00:00"
+    "posted_fb_at": "2026-12-10T07:10:11.181531+00:00",
+    "yt_seo": {
+      "primary": "शरीर में कितना खून होता है",
+      "primary_hinglish": "sharir me kitna khoon hota hai",
+      "secondary": [
+        "body me kitna blood hota hai",
+        "मनुष्य के शरीर में कितना खून होता है",
+        "body me kitna liter blood hota hai",
+        "insan ki naso ki lambai kitni hoti hai",
+        "दिल कैसे काम करता है"
+      ],
+      "title": "शरीर में कितना खून होता है? हर मिनट पूरा खून दिल से गुजरता है",
+      "lead": "शरीर में कितना खून होता है और दिल उसे कितनी तेज़ी से पंप करता है? इस क्लिप में आचार्य मनीष जी आसान हिसाब से समझाते हैं कि हमारा दिल कितना मेहनती पंप है।",
+      "points": [
+        "• औसतन शरीर में लगभग 5 लीटर खून माना जाता है, हाइट के हिसाब से यह थोड़ा कम या ज़्यादा होता है",
+        "• दिल की हर धड़कन में करीब 70 ml खून शरीर में आगे जाता है",
+        "• 70 ml × 72 धड़कन = लगभग 5 लीटर, यानी एक मिनट में लगभग पूरा खून दिल से होकर गुजरता है",
+        "• आचार्य जी के अनुसार आर्टरीज, वेन्स और कैपिलरीज को जोड़ें तो लंबाई लगभग डेढ़ लाख किलोमीटर होती है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#दिल",
+        "#मानवशरीर"
+      ],
+      "playlist": "general",
+      "en_title": "How much blood is in the body? Almost all of it passes through the heart every minute",
+      "en_description": "Acharya Manish Ji explains that the body holds about 5 litres of blood, the heart pumps about 70 ml per beat so nearly all of it passes through every minute, and the blood vessels joined together would stretch about 1.5 lakh km.",
+      "comment": "क्या आपको पता था दिल 1 मिनट में इतना खून पंप करता है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=Y2JKaBCtboY"
+    },
+    "yt_title": "शरीर में कितना खून होता है? हर मिनट पूरा खून दिल से गुजरता है",
+    "yt_tags": [
+      "शरीर में कितना खून होता है",
+      "sharir me kitna khoon hota hai",
+      "body me kitna blood hota hai",
+      "मनुष्य के शरीर में कितना खून होता है",
+      "body me kitna liter blood hota hai",
+      "insan ki naso ki lambai kitni hoti hai",
+      "दिल कैसे काम करता है",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "tb-kjlrM03g",
+    "posted_yt_at": "2026-12-10T07:20:37.441503+00:00"
   },
   {
     "id": "Y2JKaBCtboY_c2",
