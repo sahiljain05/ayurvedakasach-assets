@@ -6756,14 +6756,14 @@
     "posted_ig_at": "2026-12-09T02:31:10.212070+00:00",
     "fb_video_id": "1484409833841759",
     "posted_fb_at": "2026-12-09T02:40:14.149786+00:00",
-    "yt_title": "कमर से एड़ी तक करंट जैसा दर्द? L4 L5 S1 का संकेत | आचार्य मनीष जी",
+    "yt_title": "कमर से एड़ी तक दर्द और सुन्नपन? इसे थकान मत समझिए | आचार्य मनीष जी",
     "yt_tags": [
-      "कमर से एड़ी तक दर्द",
       "kamar se edi tak dard",
+      "कमर से एड़ी तक दर्द",
       "kamar se lekar edi tak dard kyon hota hai",
       "kamar se pair tak dard",
       "कमर से पैर तक दर्द होने का कारण",
-      "l4 l5 s1 disc bulge",
+      "कमर से लेकर पैर तक दर्द क्यों होता है",
       "Acharya Manish Ji",
       "आचार्य मनीष जी",
       "Ayurveda Ka Sach",
@@ -6775,11 +6775,37 @@
       "comment"
     ],
     "yt_seo_done": [],
-    "yt_seo_score": 86,
-    "yt_seo_blocked_at": "2026-12-09T02:50:32.580083+00:00",
-    "yt_seo_block": [
-      "kw_title: 'kamar se edi tak dard' not in first 40 chars of title"
-    ]
+    "yt_seo_score": 100,
+    "yt_seo": {
+      "primary": "कमर से एड़ी तक दर्द",
+      "primary_hinglish": "kamar se edi tak dard",
+      "secondary": [
+        "kamar se lekar edi tak dard kyon hota hai",
+        "kamar se pair tak dard",
+        "कमर से पैर तक दर्द होने का कारण",
+        "कमर से लेकर पैर तक दर्द क्यों होता है"
+      ],
+      "title": "कमर से एड़ी तक दर्द और सुन्नपन? इसे थकान मत समझिए | आचार्य मनीष जी",
+      "lead": "कमर से एड़ी तक दर्द करंट की तरह उतरता हो तो इसे आम थकान समझकर टालना ठीक नहीं। इस वीडियो में आचार्य मनीष जी बताते हैं कि रीढ़ के निचले हिस्से से जुड़े कौन से संकेतों पर ध्यान देना चाहिए।",
+      "points": [
+        "• रीढ़ का निचला हिस्सा L4, L5 और S1 कहलाता है",
+        "• इस हिस्से से नितंब (हिप) होते हुए एड़ी तक करंट जैसा तेज़ दर्द जा सकता है",
+        "• थोड़ी देर खड़े रहने पर पैर सुन्न पड़ना और झनझनाहट होना भी इसका संकेत है",
+        "• आचार्य जी कहते हैं कि इसे सिर्फ कमर दर्द या थकान समझने की भूल न करें, यह डिस्क से जुड़ा संकेत हो सकता है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#कमरदर्द",
+        "#BackPain"
+      ],
+      "playlist": "general",
+      "en_title": "Pain and numbness from lower back to heel? Don't dismiss it as fatigue | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains how current-like pain from the lower back (L4-L5-S1) to the heel, with leg numbness and tingling, can signal a spinal disc problem.",
+      "comment": "क्या आपको भी पैरों में झनझनाहट होती है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=i711reHYgSs"
+    },
+    "yt_video_id": "tGBorQzbwfY",
+    "posted_yt_at": "2026-12-11T05:20:36.115406+00:00"
   },
   {
     "id": "i711reHYgSs_c2",
