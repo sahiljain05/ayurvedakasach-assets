@@ -103,3 +103,6 @@ One entry per long video: topic, format, segments (source id + original timestam
 - /opt/aks/source holds no raw source (only old LmpEEPMpNLI test files); rendered reels in clips/ have burned captions and are 9:16, so they are not usable. The task forbids full-video downloads (vidIQ import), so no material could be fetched.
 - Same blocker as 6 Dec (L2026-12-08). Fix needed before 15 Dec: yt-dlp cookies (--cookies file from a logged-in browser) or another IP, or explicit permission to use vidIQ full imports for long videos. Water windows already found in cached captions: nU2PjgftoNk 7740-7890 / 7980-8130, 8CImGfdXc5s 7140-7230, oAUTKUqdZzU 5160-5430, x35csNZKqYE 210-360, E3q5jo_LgAg 4860-4940.
 - plan: added 2026-12-25 (Fri) compilation "मन की शांति: ध्यान, प्राणायाम और तनाव से दूरी" to keep 4 future rows.
+## 2026-12-11: no long video posted
+- reason: no ready build in work/long for this date
+
