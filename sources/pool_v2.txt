@@ -213,3 +213,5 @@ D2Zdq6uOMWk | बच्चेदानी में गांठ होने �
 efWnxH34x7A | मीडियास्टाइनल ट्यूमर के लक्षण / छाती में ट्यूमर का इलाज / सांस लेने में तकलीफ / Acharya Manish Ji | 5:10 | 4000 | 2026-11-10 | skipped (identifiable patient consultation, 2026-12-09)
 dYFeGxhOvCc | हार्ट अटैक के कारण / कार्डियक अरेस्ट के लक्षण / हार्ट अटैक से कैसे बचें / Acharya Manish Ji | 4:33 | 5300 | 2026-11-10 | done (0 clips: news montage + vaccine claim + third-party doctor clips + centre promo, 2026-12-09)
 pG5cnnG5coU | मधुमेह और High BP का इलाज / Type 2 Diabetes Treatment / Dr. Anshuman / Acharya Manish Ji | 4:25 | 4300 | 2026-10-10 | done (0 clips: reversal-camp promo throughout, 2026-12-09)
+# 2026-12-12 refresh: new upload since 11 Dec (same POOL_V2 filter)
+D6lr5lKDg2I | Weak Eyesight / Cataract / Vision Problems / Eye Health / Acharya Manish Ji (Guru Ji) | 8:35 | 0 | 2026-12-11 | done (0 clips: hard lines in most windows; only clean window failed QC (wrong-speaker wide crop + stock hands B-roll), 2026-12-12)
