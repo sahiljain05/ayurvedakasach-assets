@@ -7893,7 +7893,11 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_seo": {
       "primary": "सूरज डूबने के बाद खाना",
@@ -7925,7 +7929,8 @@
       "source_url": "https://www.youtube.com/watch?v=SLDxFdjZE-4"
     },
     "yt_video_id": "fiAWZ_oJGeE",
-    "posted_yt_at": "2026-12-11T07:20:33.595476+00:00"
+    "posted_yt_at": "2026-12-11T07:20:33.595476+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "HKlztqi1af4_c1",
