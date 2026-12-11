@@ -6774,7 +6774,11 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_seo": {
       "primary": "कमर से एड़ी तक दर्द",
@@ -6805,7 +6809,8 @@
       "source_url": "https://www.youtube.com/watch?v=i711reHYgSs"
     },
     "yt_video_id": "tGBorQzbwfY",
-    "posted_yt_at": "2026-12-11T05:20:36.115406+00:00"
+    "posted_yt_at": "2026-12-11T05:20:36.115406+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "i711reHYgSs_c2",
