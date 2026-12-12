@@ -215,3 +215,6 @@ dYFeGxhOvCc | हार्ट अटैक के कारण / कार्ड
 pG5cnnG5coU | मधुमेह और High BP का इलाज / Type 2 Diabetes Treatment / Dr. Anshuman / Acharya Manish Ji | 4:25 | 4300 | 2026-10-10 | done (0 clips: reversal-camp promo throughout, 2026-12-09)
 # 2026-12-12 refresh: new upload since 11 Dec (same POOL_V2 filter)
 D6lr5lKDg2I | Weak Eyesight / Cataract / Vision Problems / Eye Health / Acharya Manish Ji (Guru Ji) | 8:35 | 0 | 2026-12-11 | done (0 clips: hard lines in most windows; only clean window failed QC (wrong-speaker wide crop + stock hands B-roll), 2026-12-12)
+# 2026-12-12 refresh 2: new uploads since D6lr5lKDg2I (same POOL_V2 filter)
+GxzIZQZLaJQ | सर्दी-जुकाम और बुखार होने पर क्या करें? जानिए शरीर की Natural Healing से जुड़ी खास बातें | 4:54 | 950 | 2026-12-12 | in_progress
+skmKbC8Hti8 | कैंसर की लड़ाई में अब आप अकेले नहीं हैं! आचार्य मनीष जी (गुरु जी) की Cancer Support Community | 6:05 | 766 | 2026-12-12 | skipped (community/support-group promo, filter: promo, 2026-12-12)
