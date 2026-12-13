@@ -106,3 +106,20 @@ One entry per long video: topic, format, segments (source id + original timestam
 ## 2026-12-11: no long video posted
 - reason: no ready build in work/long for this date
 
+
+
+## L2026-12-15 BUILT (2026-12-13), status ready, post 2026-12-15 19:00 IST
+- topic: पानी कब और कैसे पिएं (compilation), title: पानी पीने का सही तरीका: आयुर्वेद के 5 नियम | आचार्य मनीष जी
+- topic swap: planned "पैदल चलना, धूप और व्यायाम" had < 1 min of compliant Acharya Ji material (96 caption files incl. 7 newly fetched); the unbuilt 11 Dec water topic took the slot. yt-dlp works again (no bot check on 13 Dec).
+- duration: 6:58 (418.2 s); Shorts reuse 0%; thumb a (j5s7RiwRkGg podcast frame; b failed: face could not be placed right)
+- segments (source id, original seconds):
+  - SQktA3x-X6A 0.0-85.8 (cuts 12.2-33.9, 60.5-71.5) · नियम 1: प्यास लगे तभी पानी
+  - oAUTKUqdZzU 5211.9-5268.6 · नियम 2: खाने के बीच एक-एक घूंट (Dr. Ish Sharma)
+  - oAUTKUqdZzU 5287.9-5391.8 · नियम 3: खाने के तुरंत बाद पानी नहीं (Dr. Ish Sharma)
+  - j5s7RiwRkGg 37.9-128.9 (cuts 75.4-83.0, 109.3-114.8) · नियम 4: घूंट-घूंट और मटके का पानी
+  - nU2PjgftoNk 7801.0-7885.6 · नियम 5: RO का पानी क्यों अधूरा
+- cuts removed: burned-in phone badge "82704-82704" (SQktA3x-X6A 27.8-31.8 + 62.1-66.2 s, j5s7RiwRkGg 61.8-65.9 s of the windows), a heart/liver aside, "normal water is a disease" line. Final video scanned: no badge left.
+- QC: j5s7RiwRkGg stock b-roll inserts (glass+food, fridge bottles, water glass) excluded via new plan segment "broll" (tools/long_build.py patch, backup .bak-2026-12-13_broll).
+- builds: 4 runs (1: my relative-DIR path broke concat; 2: stopped, phone badge seen on QC sheet; 3: QC fail on b-roll; 4: pass)
+- dropped: oAUTKUqdZzU 2964-3013 thirst story (already a Short, 1 Dec), E3q5jo_LgAg matka (Short 2 Dec), 8CImGfdXc5s 7186-7280 (patients/'ठीक हो गए' context), nU2PjgftoNk 7900+ (RO -> bones/kidney/infertility claims, machine price promo), I-Ayh9XxAsc (360p)
+- CTA: आप खाने के साथ पानी पीते हैं या नहीं? (mid-video 146.3 s + end card + comment)

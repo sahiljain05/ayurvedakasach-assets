@@ -16,7 +16,7 @@
            "b": {"segment": 2, "t": 40.1, "text": "optional other words"}},  # optional variant B frame (default: same frame, mirrored)
  "segments": [{"video_id": "<11-char YT id>", "file": "<file in /opt/aks/source>", "offset": <file second 0 in the
                original video>, "transcript": "<json in /opt/aks/work, default <file stem>.json>",
-               "start": s, "end": e, "cuts": [[a, b], ...], "chapter": "नियम 1: ...", "lower_third": "आचार्य मनीष जी"}]}
+               "start": s, "end": e, "cuts": [[a, b], ...], "broll": [[a, b]] (optional, verified b-roll only, file seconds; skipped by the face QC), "chapter": "नियम 1: ...", "lower_third": "आचार्य मनीष जी"}]}
 Video: intro card 5 s, hook card 3 s, [chapter card 3 s + segment] x N, outro 10 s, end card 9 s (CTA question big +
 "सब्सक्राइब करें · पूरी प्लेलिस्ट देखें", right/bottom kept free for YouTube end-screen elements). A 5 s lower-third
 "⬇ कमेंट में बताइए: <cta>" slides in bottom-left at 30-40 % of the runtime (CTA_THUMB.md 3).
@@ -258,7 +258,14 @@ def build(d):
         parts.append(cp); t += dur(cp)
         out, total, cues, ranges = render_segment(i, s, d, (slot[1], q) if slot and slot[0] == i else None)
         srt += [(t + a, t + b, tx) for a, b, tx in cues]
-        r = qc.check(out, {"start": 0}, f"{lid}_s{i:02d}")
+        br, acc = [], 0.0   # verified b-roll (segment-file seconds, like spec["broll"] in daily_prompt FRAMING RULES) -> rendered seconds
+        for ra, rb in ranges:
+            for a, b in s.get("broll", []):
+                lo, hi = max(float(a), ra), min(float(b), rb)
+                if hi > lo:
+                    br.append((acc + lo - ra, acc + hi - ra))
+            acc += rb - ra
+        r = qc.check(out, {"start": 0, "broll": br}, f"{lid}_s{i:02d}")
         qc_res.append({"segment": i, "pass": r["pass"], "reason": r["reason"], "sheet": r["sheet"]})
         if not r["pass"]:
             rep["problems"].append(f"segment {i} QC: {r['reason']}")
