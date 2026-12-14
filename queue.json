@@ -8851,5 +8851,55 @@
   "qc": "pass",
   "file": "clips/BFb2ue1Sacc_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/BFb2ue1Sacc_c1.mp4"
+ },
+ {
+  "id": "4WWu-wYiPu8_c1",
+  "source": "4WWu-wYiPu8.mp4",
+  "start": 81.53,
+  "end": 124.24,
+  "cut": [
+   [
+    103.92,
+    105.76
+   ],
+   [
+    115.0,
+    117.6
+   ]
+  ],
+  "topic": "bukhar shareer ka mitra kaise",
+  "hook": "बुखार दुश्मन नहीं, मित्र है?",
+  "title": "बुखार में शरीर टेंपरेचर क्यों बढ़ाता है? | आचार्य मनीष जी",
+  "caption": "बुखार आते ही घबरा जाते हैं? 🌡️\nआचार्य मनीष जी समझाते हैं कि जब कोई बैक्टीरिया या वायरस शरीर में आता है, तो शरीर खुद टेंपरेचर बढ़ाकर उससे लड़ता है।\nइसी दौरान शरीर उसके खिलाफ एंटीबॉडी बनाता है, और मेमोरी सेल्स की मदद से अगली बार के लिए तैयार रहता है।\nतेज़ या लंबा बुखार हो तो डॉक्टर से ज़रूर सलाह लें।\n\n#AyurvedaKaSach #AcharyaManishJi #Fever #Immunity #Ayurveda #HealthAwareness #बुखार #आयुर्वेद",
+  "cta": "बुखार आने पर आप सबसे पहले क्या करते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "4WWu-wYiPu8",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=4WWu-wYiPu8",
+  "tightened": {
+   "orig_source": "4WWu-wYiPu8.mp4",
+   "orig_start": 81.53,
+   "orig_end": 124.24,
+   "cuts": [
+    [
+     103.92,
+     105.76
+    ],
+    [
+     115.0,
+     117.6
+    ],
+    [
+     122.12,
+     123.04
+    ]
+   ],
+   "removed_s": 5.36
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/4WWu-wYiPu8_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/4WWu-wYiPu8_c1.mp4"
  }
 ]
