@@ -219,15 +219,15 @@ D6lr5lKDg2I | Weak Eyesight / Cataract / Vision Problems / Eye Health / Acharya 
 GxzIZQZLaJQ | सर्दी-जुकाम और बुखार होने पर क्या करें? जानिए शरीर की Natural Healing से जुड़ी खास बातें | 4:54 | 950 | 2026-12-12 | done (1 clip, 2026-12-12)
 skmKbC8Hti8 | कैंसर की लड़ाई में अब आप अकेले नहीं हैं! आचार्य मनीष जी (गुरु जी) की Cancer Support Community | 6:05 | 766 | 2026-12-12 | skipped (community/support-group promo, filter: promo, 2026-12-12)
 # 2026-12-14 refill (user request): ALL remaining eligible uploads beyond the top 200, same POOL_V2 filter, re-listed with yt-dlp --flat-playlist (2471 uploads, newest still GxzIZQZLaJQ), ranked by views, 321 added. Order at run time by tools/pool_order.py (IST day: even=newest, odd=views).
-eMO0mpmjhyo | अपना डॉक्टर खुद बने / Divya Upchar / Jeena Sikho /Acharya Manish / Aacharya Manish ji | 4:54 | 45000 | 2016-12-14 | todo
+eMO0mpmjhyo | अपना डॉक्टर खुद बने / Divya Upchar / Jeena Sikho /Acharya Manish / Aacharya Manish ji | 4:54 | 45000 | 2016-12-14 | skipped (TV edit: phone ticker + Divya Kit product promo in frame, 2026-12-14)
 BOgK7aCt6w0 | बच्चों में बुखार के घरेलू उपाय / Home Remedies for Fever in Children / Acharya Manish Ji | 4:29 | 7900 | 2026-03-14 | done (0 clips, 2026-12-14: identifiable child patient, anti-epilepsy-medicine advice, no antipyretic advice)
 MO861gFnsRU | Pregnancy Planning and Healthy Conception Guide / Acharya Manish Ji | 7:27 | 7500 | 2025-12-14 | skipped (wide hall group shots + HiiMS hospital promo, 2026-12-14)
-ZC2ZqmxW2IA | Navel Displacement Cure / Dharan Kese Thik Kre / Acharya Manish Ji / HiiMS | 4:52 | 7500 | 2023-12-14 | todo
-8cvrExdJp60 | Cancer Prevention Tips / How to Make Alkaline Water at Home / Acharya Manish Ji / HiiMS | 35:01 | 7500 | 2023-12-14 | todo
+ZC2ZqmxW2IA | Navel Displacement Cure / Dharan Kese Thik Kre / Acharya Manish Ji / HiiMS | 4:52 | 7500 | 2023-12-14 | in_progress
+8cvrExdJp60 | Cancer Prevention Tips / How to Make Alkaline Water at Home / Acharya Manish Ji / HiiMS | 35:01 | 7500 | 2023-12-14 | skip-res (640x360, 2026-12-14)
 8lHF7wROql4 | Cancer Prevention Tips / Why Intermittent Fasting is Important? / Acharya Manish Ji / HiiMS | 8:08 | 7400 | 2025-12-14 | done (0 clips, 2026-12-14: hard lines + QC fail on clean window)
 C0EObSRsNbo | Heart Attack Explained / Ayurvedic solution / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 5:47 | 7300 | 2022-12-14 | todo
 VmQN3jLFxos | Breast Cancer Ke Lakshan / Ganth Ka Cancer / Cancer Ke Lakshan Kya Hai / Acharya Manish Ji | 7:38 | 7200 | 2026-07-14 | done (1 clip, 2026-12-14)
-LRLLT-K5ioU | Infertility Treatment / Beej Shuddhi, Garbh Shuddhi & Garbh Sanskar / Acharya Manish Ji / HiiMS | 4:05 | 7200 | 2024-12-14 | todo
+LRLLT-K5ioU | Infertility Treatment / Beej Shuddhi, Garbh Shuddhi & Garbh Sanskar / Acharya Manish Ji / HiiMS | 4:05 | 7200 | 2024-12-14 | skipped (stock actors + call-now/EMI promo strip, 2026-12-14)
 iqvLAHtzRGg | Is Kidney Failure Reversible? / Expert Advice / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 24:08 | 7100 | 2022-12-14 | todo
 4lYOnRsQbBA | Kidney Failure Treatment / Cure through Ayurveda / Acharya Manish Ji | 4:38 | 7000 | 2025-12-14 | todo
 594OBKn4QIc | Constipation Solution / Correct Toilet Posture Explained / Acharya Manish Ji / HiiMS | 6:48 | 6800 | 2020-12-14 | skipped (Rajiv Dixit footage, website/phone strip, stock, 2026-12-14)
@@ -240,7 +240,7 @@ AADZsNojylg | 5 Steps to Reverse Disease Naturally / Ayurveda for healthy life /
 rqqA-9ch4rY | Brain Seizures Symptoms & Treatment / Ayurvedic Cure / Acharya Manish Ji | 4:35 | 6200 | 2025-12-14 | todo
 hWrMSduEMXc | Metastatic Cancer Treatment & Diabetes Reversal / Ayurvedic Solutions / Acharya Manish Ji / HiiMS | 6:46 | 6200 | 2025-12-14 | skipped (title: diabetes reversal / metastatic cancer treatment claim, 2026-12-14)
 ie4UvzokXro | How to Balance Pitta Dosha Naturally / Rajiv Dixit Ji / HiiMS / Acharya Manish Ji | 8:05 | 6200 | 2022-12-14 | todo
-I-EsPgd3-Fc | How to Fix Navel Displacement at Home / Simple Techniques / Acharya Manish Ji / HiiMS | 14:58 | 6100 | 2022-12-14 | todo
+I-EsPgd3-Fc | How to Fix Navel Displacement at Home / Simple Techniques / Acharya Manish Ji / HiiMS | 14:58 | 6100 | 2022-12-14 | skipped (phone ticker + Dr. BRC photo in banner, patients on camera, 2026-12-14)
 zKFZ9QbTZBE | Liver & Kidney Transplant Truth / What Doctors Don’t Tell You / Acharya Manish Ji / HiiMS | 8:53 | 6000 | 2023-12-14 | todo
 jnnPFeDEhB0 | Osteoarthritis Explained / Causes & Natural Remedies / HiiMS Experts / Acharya Manish Ji | 4:08 | 6000 | 2022-12-14 | todo
 pYeVv9694Mw | Wheat Allergy Treatment / Causes & Ayurvedic Cure / HiiMS Experts / Acharya Manish Ji | 39:17 | 6000 | 2021-12-14 | todo
