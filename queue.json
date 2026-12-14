@@ -8285,5 +8285,42 @@
   "qc": "pass",
   "file": "clips/VmQN3jLFxos_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/VmQN3jLFxos_c1.mp4"
+ },
+ {
+  "id": "Z2FWxJDFWPo_c1",
+  "source": "Z2FWxJDFWPo.mp4",
+  "start": 151.81,
+  "end": 232.16,
+  "cut": [],
+  "topic": "daily diet chart: fruits first at breakfast (amount by body weight, 3-4 seasonal), salad before lunch, warm vegetable soup at dinner, last meal around sunset, eat 6 days and fast 1 day a week",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "Z2FWxJDFWPo",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=Z2FWxJDFWPo",
+  "hook": "नाश्ते से डिनर तक: पूरा डाइट चार्ट",
+  "title": "नाश्ता, लंच, डिनर कैसे खाएं? आचार्य जी का सिंपल डाइट चार्ट",
+  "caption": "नाश्ते से डिनर तक, आचार्य मनीष जी का सिंपल डाइट चार्ट 🍎🥗🍲\nनाश्ते में पहले 3-4 तरह के मौसमी फल, फिर जो खाना है। लंच से पहले सलाद, और शाम को सलाद की जगह गर्म वेजिटेबल सूप।\nउनके अनुसार आखिरी भोजन सूरज डूबने के आसपास कर लें, और हफ्ते में छह दिन खाएं, एक दिन उपवास रखें।\n\n#AyurvedaKaSach #AcharyaManishJi #DietChart #HealthyEating #Ayurveda #Upvas #Dinacharya",
+  "cta": "आप रात का खाना आमतौर पर कितने बजे खाते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "Z2FWxJDFWPo.mp4",
+   "orig_start": 151.81,
+   "orig_end": 232.16,
+   "cuts": [
+    [
+     170.84,
+     171.48
+    ],
+    [
+     229.36,
+     230.32
+    ]
+   ],
+   "removed_s": 1.6
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/Z2FWxJDFWPo_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Z2FWxJDFWPo_c1.mp4"
  }
 ]
