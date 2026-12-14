@@ -8343,5 +8343,46 @@
   "qc": "pass",
   "file": "clips/qr17ac3CNCM_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/qr17ac3CNCM_c1.mp4"
+ },
+ {
+  "id": "q0tXhGvPK_Q_c1",
+  "source": "q0tXhGvPK_Q.mp4",
+  "start": 311.65,
+  "end": 347.88,
+  "cut": [],
+  "topic": "why adults keep drinking animal milk: you already had your mother's milk; choose coconut/almond/peanut milk, or only milk from a desi cow that grazes freely, is not injected or sprayed, and calves naturally",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "q0tXhGvPK_Q",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=q0tXhGvPK_Q",
+  "hook": "मां का दूध तो पी चुके हो!",
+  "title": "बड़े होकर भी दूध क्यों? दूध पर आचार्य मनीष जी की राय",
+  "caption": "जितना दूध चाहिए था, वो आप मां का पी चुके हो 🥛\nआचार्य मनीष जी कहते हैं कि जंगल के जानवर कुछ महीने मां का दूध पीते हैं, फिर बंद। उनके अनुसार विकल्प के तौर पर नारियल, बादाम या मूंगफली का दूध लिया जा सकता है।\nऔर अगर दूध पीना है, तो ऐसी देसी गाय का जो खुले में चरती हो, जिसे इंजेक्शन न लगे और जिसके चारे में स्प्रे न हो।\n\n#AyurvedaKaSach #AcharyaManishJi #Milk #PlantMilk #DesiGaay #Ayurveda #HealthyEating",
+  "cta": "आप रोज़ दूध पीते हैं या कोई और विकल्प लेते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "q0tXhGvPK_Q.mp4",
+   "orig_start": 311.65,
+   "orig_end": 347.88,
+   "cuts": [
+    [
+     314.84,
+     317.08
+    ],
+    [
+     321.2,
+     321.88
+    ],
+    [
+     329.72,
+     330.64
+    ]
+   ],
+   "removed_s": 3.84
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/q0tXhGvPK_Q_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/q0tXhGvPK_Q_c1.mp4"
  }
 ]
