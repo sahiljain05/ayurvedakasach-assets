@@ -8243,5 +8243,47 @@
   "qc": "pass",
   "file": "clips/Zv310tve64k_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/Zv310tve64k_c2.mp4"
+ },
+ {
+  "id": "VmQN3jLFxos_c1",
+  "source": "VmQN3jLFxos.mp4",
+  "start": 301.49,
+  "end": 346.56,
+  "cut": [
+   [
+    314.64,
+    316.76
+   ]
+  ],
+  "topic": "Diwali deep-cleaning analogy: daily sweeping still leaves extra dirt at Diwali; daily stool/urine/sweat is not enough, the body also needs periodic deep cleaning (detox); Ayurveda view links accumulated toxins + high stress to lumps, cysts, fibroids",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "VmQN3jLFxos",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=VmQN3jLFxos",
+  "hook": "रोज़ झाड़ू, फिर भी दिवाली पर कचरा?",
+  "title": "रोज़ सफाई फिर भी दिवाली पर कचरा? शरीर की डीप क्लीनिंग | आचार्य मनीष जी",
+  "caption": "रोज़ झाड़ू-पोछा, फिर भी दिवाली पर इतना कचरा कहाँ से? 🧹\nआचार्य मनीष जी कहते हैं, शरीर के साथ भी यही होता है। हम रोज़ पॉटी, यूरिन और पसीने से टॉक्सिन निकालते हैं, फिर भी अंदर कचरा जमा होता रहता है।\nउनके अनुसार जैसे घर को डीप क्लीनिंग चाहिए, वैसे शरीर को भी समय-समय पर डिटॉक्स और कम स्ट्रेस वाली जीवनशैली चाहिए।\n\n#AyurvedaKaSach #AcharyaManishJi #Detox #Ayurveda #WomenHealth #Lifestyle #Panchakarma",
+  "cta": "आप अपने शरीर की डीप क्लीनिंग के लिए क्या करते हैं?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "VmQN3jLFxos.mp4",
+   "orig_start": 301.49,
+   "orig_end": 346.56,
+   "cuts": [
+    [
+     303.2,
+     303.96
+    ],
+    [
+     314.64,
+     316.76
+    ]
+   ],
+   "removed_s": 2.88
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/VmQN3jLFxos_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/VmQN3jLFxos_c1.mp4"
  }
 ]
