@@ -30,3 +30,8 @@ Problem: on 5 Dec the queue had 0 ready clips, so every IG/FB/YT slot logged "No
 - Order is unchanged: tools/pool_order.py (IST day: even = newest, odd = views).
 - One-off run: app/pool_v2b_run.sh (TARGET=12, run.sh lock, push per clip, buffer_alert line at the end).
 - Git fix: tools/__pycache__/*.pyc were tracked; the long build rewrote them, so post scripts' `git pull --rebase` failed ("unstaged changes", 40 times in post.log). Untracked them, added .gitignore, set rebase.autoStash=true in this repo, and the app post scripts now pull with --autostash.
+
+## 6. yt-dlp unblock, server side (14 Dec 2026, user OK 10:55 IST)
+- deno installed for aksbot (/opt/aks/.deno/bin, official deno.land installer), on the crontab PATH and in ~/.profile; yt-dlp in /opt/aks/venv upgraded to the latest release.
+- All yt-dlp calls in app/ and tools/ go through /opt/aks/app/ytdlp.sh, which adds deno and `--cookies /opt/aks/secrets/yt_cookies.txt` when that file exists (non-empty). /opt/aks/secrets is mode 700; the cookies file is in .gitignore and must never be committed.
+- Cookies: Netscape cookies.txt from a throwaway Google account (not created by Claude). No yt-dlp download tests until the file exists.

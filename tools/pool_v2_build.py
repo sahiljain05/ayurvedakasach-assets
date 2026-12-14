@@ -1,4 +1,4 @@
-# POOL_V2 builder (14 Dec 2026 refill). Usage: yt-dlp --flat-playlist --extractor-args "youtubetab:approximate_date" --print "%(id)s\t%(duration)s\t%(view_count)s\t%(upload_date)s\t%(title)s" https://www.youtube.com/@acharyamanishji/videos > uploads.tsv; python pool_v2_build.py uploads.tsv  (then drop "success/healing story" lines)
+# POOL_V2 builder (14 Dec 2026 refill). Usage: /opt/aks/app/ytdlp.sh --flat-playlist --extractor-args "youtubetab:approximate_date" --print "%(id)s\t%(duration)s\t%(view_count)s\t%(upload_date)s\t%(title)s" https://www.youtube.com/@acharyamanishji/videos > uploads.tsv; python pool_v2_build.py uploads.tsv  (then drop "success/healing story" lines)
 import re,json,sys
 A='/opt/aks/assets/'
 txt=''.join(open(A+f,encoding='utf-8').read() for f in ['sources/pool_videos.txt','sources/new_videos.txt','sources/live_videos.txt','sources/webinar_log.md','sources/long_log.md','queue.json','sources/pool_v2.txt'])

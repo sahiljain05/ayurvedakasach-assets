@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+# yt-dlp cookies (throwaway Google account), never commit
+yt_cookies.txt
+*cookies*.txt
+secrets/
