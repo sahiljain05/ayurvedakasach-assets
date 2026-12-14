@@ -224,7 +224,7 @@ BOgK7aCt6w0 | बच्चों में बुखार के घरेल�
 MO861gFnsRU | Pregnancy Planning and Healthy Conception Guide / Acharya Manish Ji | 7:27 | 7500 | 2025-12-14 | skipped (wide hall group shots + HiiMS hospital promo, 2026-12-14)
 ZC2ZqmxW2IA | Navel Displacement Cure / Dharan Kese Thik Kre / Acharya Manish Ji / HiiMS | 4:52 | 7500 | 2023-12-14 | todo
 8cvrExdJp60 | Cancer Prevention Tips / How to Make Alkaline Water at Home / Acharya Manish Ji / HiiMS | 35:01 | 7500 | 2023-12-14 | todo
-8lHF7wROql4 | Cancer Prevention Tips / Why Intermittent Fasting is Important? / Acharya Manish Ji / HiiMS | 8:08 | 7400 | 2025-12-14 | in_progress
+8lHF7wROql4 | Cancer Prevention Tips / Why Intermittent Fasting is Important? / Acharya Manish Ji / HiiMS | 8:08 | 7400 | 2025-12-14 | done (0 clips, 2026-12-14: hard lines + QC fail on clean window)
 C0EObSRsNbo | Heart Attack Explained / Ayurvedic solution / Dr Awadhesh Pandey / Acharya Manish Ji / HiiMS | 5:47 | 7300 | 2022-12-14 | todo
 VmQN3jLFxos | Breast Cancer Ke Lakshan / Ganth Ka Cancer / Cancer Ke Lakshan Kya Hai / Acharya Manish Ji | 7:38 | 7200 | 2026-07-14 | done (1 clip, 2026-12-14)
 LRLLT-K5ioU | Infertility Treatment / Beej Shuddhi, Garbh Shuddhi & Garbh Sanskar / Acharya Manish Ji / HiiMS | 4:05 | 7200 | 2024-12-14 | todo
@@ -279,7 +279,7 @@ m8SPc8qGTBc | Diabetes & BP Reversal in Ayurveda / Treatment at HiiMS / Acharya 
 ET_cpVHTi6k | Colorectal Cancer Prevention Tips / Sunbathing Benefits / Acharya Manish Ji / HiiMS | 6:04 | 4300 | 2020-12-14 | todo
 s-ozsWyRLTg | Kidney Disease Prevention Tips / Bhramari Pranayama / Acharya Manish Ji | 4:22 | 4200 | 2025-12-14 | in_progress
 4WWu-wYiPu8 | Bukhar ke Fayde / Why Fever is Good for Body? / Fever Treatment at Home / Acharya Manish ji /Realhit | 6:52 | 4200 | 2024-12-14 | todo
--udvy7c-Ok4 | Acidity Causes Explained / Is Tea Bad for Stomach? / Acharya Manish Ji / HiiMS | 6:19 | 4200 | 2022-12-14 | todo
+-udvy7c-Ok4 | Acidity Causes Explained / Is Tea Bad for Stomach? / Acharya Manish Ji / HiiMS | 6:19 | 4200 | 2022-12-14 | skipped (Rajiv Dixit footage, other speaker, 2026-12-14)
 xhn4dSYmFXU | Cataract Treatment / Akshi Tarpan Explained / Acharya Manish Ji / HiiMS | 9:47 | 4200 | 2022-12-14 | todo
 9ddbMUvhy78 | Can Constipation Lead to Cancer? / Hidden Causes Explained / Acharya Manish Ji / HiiMS | 6:34 | 4200 | 2022-12-14 | todo
 euMiQTyDyMc | Cancer Treatment / PET Scan Side Effects / Acharya Manish Ji | 4:58 | 4100 | 2025-12-14 | todo
@@ -296,7 +296,7 @@ dNdZi6_KZco | Lung Cancer Treatment / Causes, Symptoms & Natural Care / Acharya 
 71rdGofn6kE | Diabetes Reversal / Home Remedies / Acharya Manish Ji | 4:27 | 3700 | 2025-12-14 | todo
 hlZ7YVUlHBI | Ovarian Cyst Treatment / Surgery Side Effects / Acharya Manish Ji | 5:15 | 3700 | 2025-12-14 | todo
 wfVY5OivWok | Cancer Prevention Diet / What You Must Not Eat Daily / Acharya Manish Ji | 4:09 | 3700 | 2025-12-14 | done (0 clips, 2026-12-14: anti-chemo/recurrence claims (hard line 2), cancer-diet cure claims, hospital promo)
-hBHuzx-npjU | Asthma Prevention Tips / Benefits of Blowing the Conch (Shankh) / Acharya Manish Ji / HiiMS | 4:18 | 3700 | 2022-12-14 | todo
+hBHuzx-npjU | Asthma Prevention Tips / Benefits of Blowing the Conch (Shankh) / Acharya Manish Ji / HiiMS | 4:18 | 3700 | 2022-12-14 | skip-res (360x640, 2026-12-14)
 NzC7qAwiUTo | Cancer Prevention Tips / How Cells Affect Your Health / Acharya Manish Ji | 9:08 | 3700 | 2022-12-14 | todo
 M8YWy_zGcZE | Avoid Surgery / Acharya Manish | 15:13 | 3700 | 2018-12-14 | todo
 ohdr-ol3awc | Brain Tumor Treatment Without Surgery: क्या बिना Operation इलाज संभव है? / Acharya Manish Ji | 4:03 | 3600 | 2026-01-14 | skipped (title: treatment-without-surgery claim, hard line 2, 2026-12-14)
@@ -310,7 +310,7 @@ Zv_h1om7RWU | Best Kneee Pain Treatment / Ayurvedic Cure / Acharya Manish Ji | 5
 zY6TkNCrycU | Parkinson's Disease Treatment / Ayurvedic Cure / Acharya Manish Ji | 4:04 | 3500 | 2025-12-14 | todo
 qTyty5_A1gA | Cancer Reversal Possible? / Siridhanya Millets Benefits / Dr Khadar Valli / Acharya Manish Ji | 11:09 | 3500 | 2022-12-14 | todo
 zcU4Q1bCyko | Mouth cancer Ke karan / Mouth Cancer Ka ilaj / Acharya Manish Ji  / Jeena Sikho HiiMS | 5:27 | 3300 | 2026-02-14 | todo
-XzbtSF4sP1Y | Diabetes Prevention Tips / Early Dinner Benefits for Diabetes / Acharya Manish ji / HiiMS | 7:41 | 3300 | 2022-12-14 | todo
+XzbtSF4sP1Y | Diabetes Prevention Tips / Early Dinner Benefits for Diabetes / Acharya Manish ji / HiiMS | 7:41 | 3300 | 2022-12-14 | in_progress
 RLql0cRFlEs | Control BP & Diabetes Without Medicines / Dr Amar Singh Azad & Acharya Manish Ji / HiiMS | 21:58 | 3300 | 2022-12-14 | todo
 W5K_HApFBmI | Last Stage Cancer Ka ilaj / Breast Cancer Ke Lakshan / Breast Cancer Treatment / Acharya Manish Ji | 5:03 | 3200 | 2026-02-14 | todo
 GsAKn6z0TgY | Esophageal Cancer Treatment / Side Effects Of Chemotherapy / Acharya Manish Ji /  @HIIMSOfficial​ | 7:23 | 3200 | 2025-12-14 | todo
@@ -348,7 +348,7 @@ gB6EVBWNxlU | Breast Cancer Ke Lakshan / Ganth Ka Cancer / Ganth Ke Lakshan / Ac
 8ryYE9tWw8M | Throat Cancer Treatment / Acharya Manish Ji / HiiMS | 7:53 | 2600 | 2025-12-14 | todo
 g7AfEjI8FVU | Ayurvedic Kidney Failure Treatment / How to Avoid Dialysis & Transplant / Acharya Manish Ji / HiiMS | 8:12 | 2600 | 2025-12-14 | todo
 dYbJnHwpauE | Kidney Failure Detection / Most Reliable Kidney Function Test / Acharya Manish Ji / HiiMS | 4:04 | 2600 | 2023-12-14 | todo
-o8S05qYbf84 | Liver Health Tips / Fasting Benefits Explained / Acharya Manish Ji / HiiMS | 5:48 | 2600 | 2022-12-14 | todo
+o8S05qYbf84 | Liver Health Tips / Fasting Benefits Explained / Acharya Manish Ji / HiiMS | 5:48 | 2600 | 2022-12-14 | skipped (TV/newspaper montage, mixed speakers, promo, 2026-12-14)
 kk4XeXo0MQM | Kidney Failure Treatment at HiiMS / Avoid Dialysis & Transplant / Acharya Manish Ji | 8:03 | 2600 | 2022-12-14 | todo
 1zuZiscGdYA | Obesity Myths / Does Fasting Reduce Weight? / Dr Amar Singh Azad / Acharya Manish Ji / HiiMS | 28:51 | 2600 | 2022-12-14 | todo
 nLoP5G2jd7I | What Is Cancer? Causes, Symptoms & Natural Treatment Explained / Acharya Manish Ji / HiiMS | 20:30 | 2600 | 2022-12-14 | todo
@@ -362,7 +362,7 @@ yzqbTIH4tSA | Bad Cholesterol / Fatty Liver / Kidney Failure / Heart Problem / G
 d15eoum5Qes | Knee Pain Cure / Effective Treatment / Acharya Manish Ji | 4:54 | 2400 | 2025-12-14 | todo
 6Ecs6uz628A | Blood Cancer Symptoms, Diagnosis & Treatment / Chemotherapy Side Effects / Acharya Manish Ji | 7:35 | 2400 | 2025-12-14 | todo
 t27Ud0PWlVg | Angiosarcoma Cancer Treatment / Ayurvedic Healing & Natural Cure / Acharya Manish Ji / HiiMS | 12:59 | 2400 | 2025-12-14 | todo
-EuRh0q8Ckws | Depression Relief Naturally / Benefits of Deep Belly Breathing / HiiMS / Acharya Manish Ji | 7:26 | 2400 | 2022-12-14 | todo
+EuRh0q8Ckws | Depression Relief Naturally / Benefits of Deep Belly Breathing / HiiMS / Acharya Manish Ji | 7:26 | 2400 | 2022-12-14 | skipped (excluded speaker: Dr. BRC on screen, other doctor, 2026-12-14)
 9YVrcit3Bl0 | Cancer Prevention Tips / 3 Studies Everyone Should Know / Acharya Manish Ji / HiiMS | 7:57 | 2400 | 2022-12-14 | todo
 NeFzVdy6gj8 | Diabetes & BP Reversal / 5 Pillars of HiiMS / Dr Amar Singh Azad / Acharya Manish Ji | 4:22 | 2400 | 2022-12-14 | todo
 iJakr9vHPW4 | How to Balance Pitta & Kapha Naturally? / Home Remedies / Rajiv Dixit Ji / HiiMS / Acharya Manish Ji | 5:52 | 2400 | 2022-12-14 | todo
@@ -374,7 +374,7 @@ skC9VbOau6U | Breast Cancer Treatment / Cured Through Ayurveda / Acharya Manish 
 IpW-D4iDz08 | Cancer Treatment Without Chemo / Ayurvedic Cure / Acharya Manish Ji | 6:12 | 2300 | 2025-12-14 | todo
 6eKBPQBe0ic | Cancer Treatment / Side-Effects of Biopsy /  Acharya Manish Ji | 5:15 | 2300 | 2025-12-14 | todo
 q0tXhGvPK_Q | Diabetes Prevention Tips / Main Causes of all Diseases / Acharya Manish Ji | 8:25 | 2300 | 2025-12-14 | in_progress
-mQrua6hEy6o | Anxiety Relief / How to Stimulate the Vagus Nerve? / Acharya Manish Ji / HiiMS | 8:07 | 2300 | 2022-12-14 | todo
+mQrua6hEy6o | Anxiety Relief / How to Stimulate the Vagus Nerve? / Acharya Manish Ji / HiiMS | 8:07 | 2300 | 2022-12-14 | skipped (far outdoor shot, call-now ticker, 2026-12-14)
 ScOBZpr2DKU | Ayurveda is real Life / Dr. Amar Singh Azad ने बाबा रामदेव के बारे में किया बड़ा खुलासा / Shuddhi | 14:22 | 2300 | 2022-12-14 | todo
 ZPB_9rsr5E4 | How HiiMS Treats Kidney Failure / Complete Treatment Guide / Acharya Manish Ji | 4:32 | 2300 | 2022-12-14 | todo
 J3g1ybqhl_4 | Gut Health Tips / Why Breakfast Should Be Heavy? / Rajiv Dixit Ji / Acharya Manish Ji / HiiMS | 5:02 | 2300 | 2022-12-14 | todo
@@ -388,7 +388,7 @@ e_623gPpJT0 | Ayurveda is Our Real Pathy - Anil Vij (Transport Minister Haryana)
 ih4ledK2huE | Cancer Treatment / PET Scan Dangers / Acharya Manish Ji | 4:27 | 2100 | 2025-12-14 | todo
 d60Zc5IGZAo | Blood Cancer Treatment / Green Juice For Cancer / Acharya Manish Ji | 5:57 | 2100 | 2025-12-14 | todo
 HkUfCw0Kk6w | Natural Cure for Cancer / Self Healing Power / Acharya Manish Ji | 4:43 | 2100 | 2025-12-14 | todo
-JZnvUCy-xvs | पेट खराब होने के कारण / दस्त के घरेलू उपाय / Detox Your Body / Acharya Manish Ji | 5:17 | 2100 | 2025-12-14 | in_progress
+JZnvUCy-xvs | पेट खराब होने के कारण / दस्त के घरेलू उपाय / Detox Your Body / Acharya Manish Ji | 5:17 | 2100 | 2025-12-14 | done (0 clips, 2026-12-14: anti-medicine (paracetamol / anti-diarrhoea) throughout, unsafe fainting advice, hospital promo)
 D2pn8rfiaek | Ovarian Cancer Treatment / Ayurvedic Cure for Cysts / Acharya Manish Ji | 4:09 | 2100 | 2025-12-14 | todo
 4G57OusEe_s | Heart Attack Se Kaise Bache / Heart Attack Aane par kya kare / Heart Attack Symptoms / Vaidh Navneet | 4:10 | 2100 | 2024-12-14 | todo
 WPSqEkeBGRs | Heart Attack Treatment / Are Heart Stents Safe? / Dr Amar Singh Azad & Acharya Manish Ji / HiiMS | 26:01 | 2100 | 2022-12-14 | todo
@@ -407,7 +407,7 @@ rap9iC9suqY | Cancer Kyu Hota Hai / Brain Tumor Symptoms / Cancer Ka Karan / Ach
 5wmCT3nODQg | Cancer Causes / Ayurvedic Cancer Treatment / Acharya Manish Ji | 5:05 | 1900 | 2025-12-14 | todo
 v2SGHnyXY0g | Cancer Prevention Tips / Correct Urination Posture / Acharya Manish Ji | 4:56 | 1900 | 2025-12-14 | skipped (hall Q&A panel + HiiMS promo, 2026-12-14)
 or6ce76fHVY | Cancer in Children / Stomach Cancer Treatment & Test Side Effects / Acharya Manish Ji | 5:24 | 1900 | 2025-12-14 | todo
-v0MZ0IIjFv4 | How to Activate the Third Eye? / Earthing Benefits / Acharya Manish Ji / HiiMS | 7:38 | 1900 | 2023-12-14 | todo
+v0MZ0IIjFv4 | How to Activate the Third Eye? / Earthing Benefits / Acharya Manish Ji / HiiMS | 7:38 | 1900 | 2023-12-14 | in_progress
 75QgV7cnPjs | How to Reverse Diabetes?/ Ayurvedic Cure / Acharya Manish Ji / HiiMS | 5:45 | 1900 | 2023-12-14 | todo
 dwRuzApjxDI | Natural Health Tips / 4 Ayurvedic Principles / Rajiv Dixit Ji / Acharya Manish Ji / HiiMS | 19:59 | 1900 | 2022-12-14 | todo
 1sJqZ3OEj7o | सोरायसिस के लक्षण / Psoriasis Skin Disease के कारण / Skin Cancer का इलाज / Acharya Manish Ji | 5:03 | 1800 | 2026-02-14 | skipped (patient interview / testimonial, 2026-12-14)
@@ -421,7 +421,7 @@ MBlN2zmtdjk | Lung Cancer Treatment / Side-Effect of Chemotherapy / Acharya Mani
 p_3lSv8W0Aw | Anxiety Relief / Cure through Ayurveda / Acharya Manish Ji | 5:32 | 1700 | 2025-12-14 | todo
 5OFnuarNQ6A | Natural Fever Treatment / Avoid These Medicine Side Effects / Acharya Manish Ji | 5:41 | 1700 | 2025-12-14 | todo
 RMXYxt1sCag | Depression & Anxiety Causes / Tea & Coffee Risks / Dr Khadar Valli / Acharya Manish Ji / HiiMS | 4:39 | 1700 | 2022-12-14 | todo
-Rzej62Zljco | Gas & Acidity Causes / Is Water After Meals Harmful? / HiiMS / Acharya Manish Ji | 4:28 | 1700 | 2022-12-14 | todo
+Rzej62Zljco | Gas & Acidity Causes / Is Water After Meals Harmful? / HiiMS / Acharya Manish Ji | 4:28 | 1700 | 2022-12-14 | skipped (stock animation, no speaker, 2026-12-14)
 UHjFoyRaEzU | Diabetes Treatment / Side Effects of Allopathic Medicines / Dr Amar Singh Azad / Acharya Manish Ji | 23:14 | 1700 | 2022-12-14 | todo
 Ob-rccjR9Vs | Importance of Homeopathy & Ayurvedic Medicines / Rajiv Dixit Ji / Acharya Manish Ji / HiiMS | 8:10 | 1700 | 2021-12-14 | todo
 GsTER3CiXPM | कैसे आयुर्वेद की मदद से मिला Fatty Liver, Joint Pain, High Cholesterol से छुटकारा, सुनिए इनकी जुबानी | 5:09 | 1700 | 2019-12-14 | todo
@@ -429,7 +429,7 @@ gtapJ19jr_U | Uterus Cancer Treatment / Ayurvedic Care / Acharya Manish Ji | 4:1
 QGYZ7cKdi08 | Breast Cancer Treatment / Biopsy Dangers / Acharya Manish Ji | 5:36 | 1600 | 2025-12-14 | todo
 5fu5AW3JTlo | Liver Cirrhosis Treatment / DIP Diet / Acharya Manish Ji | 10:55 | 1600 | 2025-12-14 | todo
 nYndG2a3qYo | Mammography and FNAC Side Effects: What You Need to Know / Acharya Manish Ji | 8:59 | 1600 | 2025-12-14 | todo
-LgeEVUtSouM | Gut Health Warning / How Overeating Harms Your Body / Acharya Manish Ji / HiiMS | 4:51 | 1600 | 2022-12-14 | todo
+LgeEVUtSouM | Gut Health Warning / How Overeating Harms Your Body / Acharya Manish Ji / HiiMS | 4:51 | 1600 | 2022-12-14 | skipped (call-now phone strip at bottom inside the 9:16 crop, 2026-12-14)
 8FgON8zZtzU | Kidney Failure Causes / Allopathy Medicine Side Effects / Acharya Manish Ji / HiiMS | 6:06 | 1600 | 2022-12-14 | todo
 Qo4jpda2VHs | Heart Disease Prevention Tips / Which Cooking Oil is Best? / Rajiv Dixit Ji / Acharya Manish Ji | 16:56 | 1600 | 2022-12-14 | todo
 9r4Dw9SC-mg | Can Diet Control Diabetes? / Expert Advice / Dr Amar Singh Azad / Acharya Manish Ji / HiiMS | 15:12 | 1600 | 2022-12-14 | todo
@@ -537,6 +537,6 @@ APGWH8dPiN8 | Kidney Failure Treatment / Avoid Dialysis & Transplant / Acharya M
 lveWZWuEU2E | Breast Cancer Treatment / Mammography Side Effects / Acharya Manish Ji | 5:05 | 337 | 2025-12-14 | todo
 2w4iItpUFP8 | Modern Medicine से बेहतर है Ayurveda / Ayurvedic Treatment / Guru Manish | 8:26 | 316 | 2020-12-14 | todo
 Z2FWxJDFWPo | सुबह उठकर पेट साफ कैसे करें / सुबह धूप लेने के फायदे / Best Time To Eat Dinner / Acharya Manish Ji | 4:19 | 0 | 2026-01-14 | in_progress
-JAm2iMqYZSI | Improve your heart health / 3 Natural Juices  / Acharya Manish Ji / HiiMS | 13:37 | 0 | 2025-12-14 | in_progress
+JAm2iMqYZSI | Improve your heart health / 3 Natural Juices  / Acharya Manish Ji / HiiMS | 13:37 | 0 | 2025-12-14 | done (0 clips, 2026-12-14: QC fail on only clean window, rest promo)
 64Edw1h6H2Q | Rectum Cancer Treatment / Side Effects of Surgery / Acharya Manish Ji / HiiMS | 4:49 | 0 | 2025-12-14 | todo
-oXY_HjrJEbc | Heart Attack Causes / Bad Lifestyles & Eating Habits  / Acharya Manish Ji | 12:04 | 0 | 2025-12-14 | in_progress
+oXY_HjrJEbc | Heart Attack Causes / Bad Lifestyles & Eating Habits  / Acharya Manish Ji | 12:04 | 0 | 2025-12-14 | done (2 clips, 2026-12-14)
