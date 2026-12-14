@@ -24,3 +24,9 @@ Problem: on 5 Dec the queue had 0 ready clips, so every IG/FB/YT slot logged "No
 ## 4. Pool order (user decision, 6 Dec 2026 IST)
 - pool_v2.txt and pool_videos.txt are no longer taken top-down. Alternate by IST day-of-year: even day = newest upload first (date column, newest first), odd day = most-viewed first. in_progress lines always first; ties by views, then file order.
 - app/run.sh (used by the nightly run, the 07:30 buffer run and one-off runs) computes the mode at run start with tools/pool_order.py, logs `POOL ORDER: newest|views` in the run log and appends the ordered ID list to the prompt. Note: the date column comes from yt-dlp approximate dates, so "newest" ordering is approximate for older uploads.
+
+## 5. Refill (14 Dec 2026, user request)
+- The top 200 were all used (0 ready since 13 Dec). Re-listed the channel (2471 uploads; newest still GxzIZQZLaJQ, no new upload) and appended ALL remaining eligible uploads (321, same filter, 4–60 min) to pool_v2.txt as todo. Builder saved as tools/pool_v2_build.py. "| HiiMS" in a title is a channel tag, not a drop; "HiiMS therapy", camps, treatment-result / success / healing stories are dropped.
+- Order is unchanged: tools/pool_order.py (IST day: even = newest, odd = views).
+- One-off run: app/pool_v2b_run.sh (TARGET=12, run.sh lock, push per clip, buffer_alert line at the end).
+- Git fix: tools/__pycache__/*.pyc were tracked; the long build rewrote them, so post scripts' `git pull --rebase` failed ("unstaged changes", 40 times in post.log). Untracked them, added .gitignore, set rebase.autoStash=true in this repo, and the app post scripts now pull with --autostash.
