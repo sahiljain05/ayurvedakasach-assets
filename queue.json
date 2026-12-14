@@ -8807,5 +8807,49 @@
   "qc": "pass",
   "file": "clips/ZC2ZqmxW2IA_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ZC2ZqmxW2IA_c1.mp4"
+ },
+ {
+  "id": "BFb2ue1Sacc_c1",
+  "source": "BFb2ue1Sacc.mp4",
+  "start": 241.45,
+  "end": 321.8,
+  "cut": [
+   [
+    255.4,
+    301.0
+   ]
+  ],
+  "topic": "doodh wali chai vs herbal tea",
+  "hook": "एक कप चाय = कितनी कैलोरी?",
+  "title": "दूध वाली चाय छोड़ें, ये हर्बल चाय पिएं | आचार्य मनीष जी",
+  "caption": "दिन में 3-4 कप दूध वाली चाय? ☕\nआचार्य मनीष जी के अनुसार दूध-चीनी वाली चाय से रोज़ सैकड़ों एक्स्ट्रा कैलोरी शरीर में जाती हैं, जो मोटापा और कोलेस्ट्रॉल बढ़ाने का कारण बनती हैं।\nआचार्य जी सलाह देते हैं कि इसकी जगह सौंफ, तुलसी, लौंग, इलायची, बनफ्शा जैसी चीज़ों की हर्बल चाय अपनाएं।\n\n#AyurvedaKaSach #AcharyaManishJi #HerbalTea #Chai #Ayurveda #HealthyHabits #WeightLoss #आयुर्वेद",
+  "cta": "आप दिन में कितने कप चाय पीते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "BFb2ue1Sacc",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=BFb2ue1Sacc",
+  "broll": [
+   [
+    243.85,
+    250.0
+   ]
+  ],
+  "tightened": {
+   "orig_source": "BFb2ue1Sacc.mp4",
+   "orig_start": 241.45,
+   "orig_end": 321.8,
+   "cuts": [
+    [
+     255.4,
+     301.0
+    ]
+   ],
+   "removed_s": 45.6
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/BFb2ue1Sacc_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/BFb2ue1Sacc_c1.mp4"
  }
 ]
