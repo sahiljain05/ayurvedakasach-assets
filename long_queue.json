@@ -58,7 +58,12 @@
     "yt_video_id": "RFxKdDanEVg",
     "url": "https://www.youtube.com/watch?v=RFxKdDanEVg",
     "posted_at": "2026-12-15T13:30:11.932192+00:00",
-    "done": [],
+    "done": [
+      "thumbnail",
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 97,
     "thumb": "/opt/aks/work/long/L2026-12-15/thumb.jpg"
   }
