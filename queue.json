@@ -8951,10 +8951,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "h41GmBF41AQ",
-    "posted_yt_at": "2026-12-15T15:20:35.306995+00:00"
+    "posted_yt_at": "2026-12-15T15:20:35.306995+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "v0MZ0IIjFv4_c1",
