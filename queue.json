@@ -9393,5 +9393,99 @@
   "qc": "pass",
   "file": "clips/tYLOouYI4-M_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/tYLOouYI4-M_c3.mp4"
+ },
+ {
+  "id": "S7a-NqIsIkM_c1",
+  "source": "S7a-NqIsIkM.mp4",
+  "start": 125.61,
+  "end": 222.64,
+  "cut": [
+   [
+    133.56,
+    141.16
+   ],
+   [
+    196.92,
+    201.32
+   ],
+   [
+    204.44,
+    208.76
+   ]
+  ],
+  "topic": "sharir ki jad: koshika ko swasth rakhna",
+  "hook": "पत्तों को नहीं, जड़ को पानी दो!",
+  "title": "शरीर की जड़ क्या है? पेड़ के उदाहरण से समझिए | आचार्य मनीष जी",
+  "caption": "पेड़ के पत्तों पर पानी डालते हो या जड़ में? 🌳\nआचार्य मनीष जी समझाते हैं कि जैसे पेड़ की जड़ को पोषण देने से पूरा पेड़ हरा-भरा रहता है, वैसे ही हमारे शरीर की जड़ है कोशिका।\nकोशिका ऑक्सीजन और भोजन लेती है और बदले में वेस्ट छोड़ती है; शरीर स्टूल, पसीने, नाक-कान जैसे कई रास्तों से वेस्ट निकालता है और नकारात्मक विचार छोड़ना भी उतना ही ज़रूरी है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #HolisticHealth #Detox #HealthyLifestyle #आयुर्वेद #सेहत",
+  "cta": "आप अपने शरीर की जड़ का ध्यान कैसे रखते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "S7a-NqIsIkM",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=S7a-NqIsIkM",
+  "tightened": {
+   "orig_source": "S7a-NqIsIkM.mp4",
+   "orig_start": 125.61,
+   "orig_end": 222.64,
+   "cuts": [
+    [
+     133.56,
+     141.16
+    ],
+    [
+     153.12,
+     155.04
+    ],
+    [
+     157.68,
+     158.64
+    ],
+    [
+     166.16,
+     166.96
+    ],
+    [
+     168.76,
+     169.6
+    ],
+    [
+     173.12,
+     174.36
+    ],
+    [
+     182.12,
+     182.96
+    ],
+    [
+     189.28,
+     190.8
+    ],
+    [
+     192.96,
+     193.8
+    ],
+    [
+     196.92,
+     201.32
+    ],
+    [
+     204.44,
+     208.76
+    ],
+    [
+     214.68,
+     215.48
+    ],
+    [
+     218.72,
+     219.36
+    ]
+   ],
+   "removed_s": 26.72
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/S7a-NqIsIkM_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/S7a-NqIsIkM_c1.mp4"
  }
 ]
