@@ -9313,5 +9313,43 @@
   "qc": "pass",
   "file": "clips/5OFnuarNQ6A_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/5OFnuarNQ6A_c1.mp4"
+ },
+ {
+  "id": "tYLOouYI4-M_c1",
+  "source": "tYLOouYI4-M.mp4",
+  "start": 18.93,
+  "end": 304.76,
+  "cut": [
+   [
+    61.12,
+    290.52
+   ]
+  ],
+  "topic": "sone ki disha aur karvat",
+  "hook": "किस दिशा में सिर करके सोएं?",
+  "title": "सोते समय सिर किस दिशा में हो? बाईं करवट क्यों? | आचार्य मनीष जी",
+  "caption": "रात को सोते समय सिर किस दिशा में होना चाहिए? 🛏️\nआचार्य मनीष जी के अनुसार पूरब या दक्षिण में सिर करके सोना चाहिए; उनका कहना है कि उल्टी दिशा में सोने से पूरी रात दिल पर लोड आता है।\nऔर लेटते समय बाईं करवट, सुबह उठते समय दाईं तरफ से उठें।\n\n#AyurvedaKaSach #AcharyaManishJi #Sleep #Dinacharya #Ayurveda #HealthyHabits #नींद #आयुर्वेद",
+  "cta": "आप किस दिशा में सिर करके सोते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "tYLOouYI4-M",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=tYLOouYI4-M",
+  "tightened": {
+   "orig_source": "tYLOouYI4-M.mp4",
+   "orig_start": 18.93,
+   "orig_end": 304.76,
+   "cuts": [
+    [
+     61.12,
+     290.52
+    ]
+   ],
+   "removed_s": 229.4
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/tYLOouYI4-M_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/tYLOouYI4-M_c1.mp4"
  }
 ]
