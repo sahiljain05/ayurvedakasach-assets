@@ -8843,10 +8843,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 94,
     "yt_video_id": "KkipI3nqzGs",
-    "posted_yt_at": "2026-12-15T12:50:42.136841+00:00"
+    "posted_yt_at": "2026-12-15T12:50:42.136841+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "Z2FWxJDFWPo_c2",
