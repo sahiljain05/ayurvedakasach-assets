@@ -8631,7 +8631,58 @@
     "ig_media_id": "17899707204616317",
     "posted_ig_at": "2026-12-15T05:00:52.255416+00:00",
     "fb_video_id": "1174832395018206",
-    "posted_fb_at": "2026-12-15T05:10:12.976168+00:00"
+    "posted_fb_at": "2026-12-15T05:10:12.976168+00:00",
+    "yt_seo": {
+      "primary": "दूध पीना चाहिए या नहीं",
+      "primary_hinglish": "dudh pina chahiye ya nahi",
+      "secondary": [
+        "dudh peena sahi hai ya galat",
+        "देसी गाय का दूध",
+        "desi gaay ka doodh",
+        "bade hokar doodh peena chahiye ya nahi"
+      ],
+      "title": "दूध पीना चाहिए या नहीं? बड़े होकर दूध पीने की शर्तें",
+      "lead": "दूध पीना चाहिए या नहीं, इस सवाल पर आचार्य मनीष जी इस क्लिप में अपनी साफ राय रखते हैं। वे बताते हैं कि बड़े होने के बाद भी अगर दूध पीना है, तो किन शर्तों पर पीना ठीक है।",
+      "points": [
+        "• जितना दूध चाहिए था, वो आप बचपन में अपनी मां का पी चुके हो।",
+        "• जंगल के जानवर कुछ महीने ही मां का दूध पीते हैं, उसके बाद बंद हो जाता है।",
+        "• दूध पीना है तो पहले ये पक्का कर लें कि वो देसी गाय का शुद्ध दूध है।",
+        "• गाय जंगल में चरने जाती हो, जड़ी-बूटियां खाती हो, और उसे टीका न लगता हो।",
+        "• उसके चारे में स्प्रे न हो और उसका बच्चा नेचुरल तरीके से पैदा हो। ये शर्तें पूरी हों तो पी सकते हैं।"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#दूध",
+        "#देसीगाय"
+      ],
+      "playlist": "diet",
+      "en_title": "Should adults drink milk? Acharya Manish Ji's conditions for drinking milk",
+      "en_description": "Acharya Manish Ji says adults already had the milk they needed from their mother, and that milk is fine only from a free-grazing desi cow that gets no injections, eats no sprayed fodder and calves naturally.",
+      "comment": "आप रोज़ दूध पीते हैं या कोई और विकल्प लेते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=q0tXhGvPK_Q"
+    },
+    "yt_title": "दूध पीना चाहिए या नहीं? बड़े होकर दूध पीने की शर्तें",
+    "yt_tags": [
+      "दूध पीना चाहिए या नहीं",
+      "dudh pina chahiye ya nahi",
+      "dudh peena sahi hai ya galat",
+      "देसी गाय का दूध",
+      "desi gaay ka doodh",
+      "bade hokar doodh peena chahiye ya nahi",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "Cp5N2aENSHU",
+    "posted_yt_at": "2026-12-15T05:20:40.176878+00:00"
   },
   {
     "id": "oXY_HjrJEbc_c2",
