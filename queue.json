@@ -9487,5 +9487,48 @@
   "qc": "pass",
   "file": "clips/S7a-NqIsIkM_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/S7a-NqIsIkM_c1.mp4"
+ },
+ {
+  "id": "S7a-NqIsIkM_c2",
+  "source": "S7a-NqIsIkM.mp4",
+  "start": 20.93,
+  "end": 104.36,
+  "cut": [],
+  "topic": "koshika se sharir tak: shareer ki rachna",
+  "hook": "शरीर में कितनी कोशिकाएं हैं?",
+  "title": "कोशिका से शरीर तक: शरीर कैसे बनता है? | आचार्य मनीष जी",
+  "caption": "हमारे शरीर में कितनी कोशिकाएं हैं? 🔬\nआचार्य मनीष जी आसान भाषा में समझाते हैं: कोशिकाएं मिलकर ऊतक (टिश्यू) बनाती हैं, ऊतक मिलकर अंग, अंग मिलकर सिस्टम, और कई सिस्टम मिलकर बनता है हमारा शरीर।\nयानी शरीर की सबसे छोटी इकाई है कोशिका।\n\n#AyurvedaKaSach #AcharyaManishJi #HumanBody #Ayurveda #HealthEducation #HolisticHealth #शरीर #आयुर्वेद",
+  "cta": "क्या आप जानते थे कि शरीर ऐसे बनता है?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "S7a-NqIsIkM",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=S7a-NqIsIkM",
+  "broll": [
+   [
+    25.3,
+    30.15
+   ],
+   [
+    35.5,
+    40.9
+   ],
+   [
+    47.0,
+    53.0
+   ],
+   [
+    61.0,
+    72.1
+   ],
+   [
+    82.5,
+    90.2
+   ]
+  ],
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/S7a-NqIsIkM_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/S7a-NqIsIkM_c2.mp4"
  }
 ]
