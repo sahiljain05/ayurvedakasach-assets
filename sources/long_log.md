@@ -123,3 +123,21 @@ One entry per long video: topic, format, segments (source id + original timestam
 - builds: 4 runs (1: my relative-DIR path broke concat; 2: stopped, phone badge seen on QC sheet; 3: QC fail on b-roll; 4: pass)
 - dropped: oAUTKUqdZzU 2964-3013 thirst story (already a Short, 1 Dec), E3q5jo_LgAg matka (Short 2 Dec), 8CImGfdXc5s 7186-7280 (patients/'ठीक हो गए' context), nU2PjgftoNk 7900+ (RO -> bones/kidney/infertility claims, machine price promo), I-Ayh9XxAsc (360p)
 - CTA: आप खाने के साथ पानी पीते हैं या नहीं? (mid-video 146.3 s + end card + comment)
+## L2026-12-15 posted 2026-12-15 19:00 IST
+- topic: पानी कब और कैसे पिएं (आचार्य जी के नियम)
+- format: compilation
+- thumbnail chosen: thumb_a.jpg by checks (score) (scores a=157.3, b=55.1)
+- CTA question: आप खाने के साथ पानी पीते हैं या नहीं? (mid-video at 146.3 s + end card + comment)
+- title: पानी पीने का सही तरीका: आयुर्वेद के 5 नियम | आचार्य मनीष जी
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title)
+- duration: 06:58 (418 s)
+- URL: https://www.youtube.com/watch?v=RFxKdDanEVg
+- segments (source id + original timestamps):
+  - SQktA3x-X6A 00:00-01:25 (cuts [[12.2, 33.9], [60.52, 71.5]]) · नियम 1: प्यास लगे तभी पानी
+  - oAUTKUqdZzU 1:26:51-1:27:48 · नियम 2: खाने के बीच एक-एक घूंट
+  - oAUTKUqdZzU 1:28:07-1:29:51 · नियम 3: खाने के तुरंत बाद पानी नहीं
+  - j5s7RiwRkGg 00:37-02:08 (cuts [[58.35, 65.95], [92.3, 97.82]]) · नियम 4: घूंट-घूंट और मटके का पानी
+  - nU2PjgftoNk 2:10:01-2:11:25 · नियम 5: RO का पानी क्यों अधूरा
+- shorts linked: 0
+- Shorts reuse: 0%
+
