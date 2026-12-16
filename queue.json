@@ -9220,10 +9220,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "U_CmLWV_wrQ",
-    "posted_yt_at": "2026-12-16T05:20:39.614253+00:00"
+    "posted_yt_at": "2026-12-16T05:20:39.614253+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "5hw4sq0SooQ_c2",
