@@ -9363,7 +9363,58 @@
     "ig_media_id": "18104542550656088",
     "posted_ig_at": "2026-12-16T12:30:54.383457+00:00",
     "fb_video_id": "1787627249624026",
-    "posted_fb_at": "2026-12-16T12:40:11.011047+00:00"
+    "posted_fb_at": "2026-12-16T12:40:11.011047+00:00",
+    "yt_seo": {
+      "primary": "रोटी चावल एक साथ खाना चाहिए या नहीं",
+      "primary_hinglish": "roti chawal ek sath khana chahie ya nahin",
+      "secondary": [
+        "roti chawal ek sath khana chahie ki nahin",
+        "roti chawal ek sath khana chahie",
+        "दो अनाज एक साथ",
+        "millets mix karke khana chahiye ya nahi"
+      ],
+      "title": "रोटी चावल एक साथ खाना चाहिए या नहीं? | आचार्य मनीष जी",
+      "lead": "रोटी चावल एक साथ खाना चाहिए या नहीं? इस क्लिप में आचार्य मनीष जी बताते हैं कि एक समय पर दो अनाज क्यों नहीं खाने चाहिए और पूरे दिन एक ही अनाज रखने का नियम क्या है।",
+      "points": [
+        "• एक समय पर कभी भी दो अनाज एक साथ नहीं खाने, मिलेट्स भी मिक्स करके नहीं खाने",
+        "• गेहूं और चावल एक ही दिन में नहीं खाने, घर में मेहमान आएं तब भी रोटी और चावल साथ नहीं",
+        "• दिन में रोटी चुनी है तो पूरा दिन रोटी, चावल चुना है तो पूरा दिन चावल, मिलेट चुना है तो पूरा दिन वही एक मिलेट",
+        "• आचार्य जी के अनुसार सात अनाज वाले आटे से बॉडी कंफ्यूज होती है",
+        "• हर कार्बोहाइड्रेट को हजम करने के अलग एंजाइम होते हैं, इसलिए अनाज मिलाने से पाचन का सिस्टम बिगड़ जाता है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#रोटीचावल",
+        "#खानपान"
+      ],
+      "playlist": "diet",
+      "en_title": "Should you eat roti and rice together? | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why you should not eat two grains at the same time, including roti and rice or mixed millets, and why to stick to one grain for the whole day.",
+      "comment": "आप दिन में कितने अनाज मिलाकर खाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=ZC2ZqmxW2IA"
+    },
+    "yt_title": "रोटी चावल एक साथ खाना चाहिए या नहीं? | आचार्य मनीष जी",
+    "yt_tags": [
+      "roti chawal ek sath khana chahie ya nahin",
+      "रोटी चावल एक साथ खाना चाहिए या नहीं",
+      "roti chawal ek sath khana chahie ki nahin",
+      "roti chawal ek sath khana chahie",
+      "दो अनाज एक साथ",
+      "millets mix karke khana chahiye ya nahi",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "WFoK19yZsm8",
+    "posted_yt_at": "2026-12-16T12:50:30.394050+00:00"
   },
   {
     "id": "BFb2ue1Sacc_c1",
