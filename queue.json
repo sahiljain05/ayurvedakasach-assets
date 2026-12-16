@@ -9985,5 +9985,59 @@
   "qc": "pass",
   "file": "clips/xvUenlHMeSM_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/xvUenlHMeSM_c2.mp4"
+ },
+ {
+  "id": "xvUenlHMeSM_c1",
+  "source": "xvUenlHMeSM.mp4",
+  "start": 117.89,
+  "end": 179.2,
+  "cut": [
+   [
+    134.48,
+    138.36
+   ],
+   [
+    158.24,
+    160.96
+   ],
+   [
+    170.48,
+    176.28
+   ]
+  ],
+  "topic": "shaadi ka buffet aur viruddha aahar, kachcha namak",
+  "hook": "शादी में ये गलती सब करते हैं",
+  "title": "शादी का खाना और विरुद्ध आहार: कच्चा नमक क्यों नहीं? | आचार्य मनीष जी",
+  "caption": "शादी में सूप से लेकर गुलाब जामुन तक… बॉडी बेचारी क्या-क्या पचाए? 🍽️\nआचार्य मनीष जी के अनुसार एक साथ कई विरोधी चीज़ें खाना आयुर्वेद में विरुद्ध आहार माना जाता है, जैसे दूध और नमक, प्याज और दही।\nवे बताते हैं कि दही, रायते, फल या सलाद पर ऊपर से कच्चा नमक डालने की आदत भी छोड़नी चाहिए।\n\n#AyurvedaKaSach #AcharyaManishJi #ViruddhaAahar #Ayurveda #FoodCombination #HealthyEating #आयुर्वेद #विरुद्धआहार",
+  "cta": "आप सलाद या दही पर ऊपर से नमक डालते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "xvUenlHMeSM",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=xvUenlHMeSM",
+  "tightened": {
+   "orig_source": "xvUenlHMeSM.mp4",
+   "orig_start": 117.89,
+   "orig_end": 179.2,
+   "cuts": [
+    [
+     134.48,
+     138.36
+    ],
+    [
+     158.24,
+     160.96
+    ],
+    [
+     170.48,
+     176.28
+    ]
+   ],
+   "removed_s": 12.4
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/xvUenlHMeSM_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/xvUenlHMeSM_c1.mp4"
  }
 ]
