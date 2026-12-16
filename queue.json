@@ -10089,5 +10089,69 @@
   "qc": "pass",
   "file": "clips/71rdGofn6kE_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/71rdGofn6kE_c1.mp4"
+ },
+ {
+  "id": "5wmCT3nODQg_c1",
+  "source": "5wmCT3nODQg.mp4",
+  "start": 136.37,
+  "end": 238.88,
+  "cut": [
+   [
+    141.32,
+    151.88
+   ],
+   [
+    174.12,
+    182.36
+   ]
+  ],
+  "broll": [
+   [
+    136.37,
+    141.32
+   ],
+   [
+    202.08,
+    208.04
+   ],
+   [
+    208.04,
+    214.24
+   ],
+   [
+    222.12,
+    238.88
+   ]
+  ],
+  "topic": "cancer kaise banta hai: cell ka janm-mrityu aur aniyantrit division",
+  "hook": "कैंसर होता कैसे है?",
+  "title": "कैंसर होता कैसे है? कोशिका के स्तर पर समझिए | आचार्य मनीष जी",
+  "caption": "कैंसर होता कैसे है? 🔬\nआचार्य मनीष जी आसान उदाहरण से समझाते हैं: कोशिकाएं भी इंसान की तरह जन्म लेती हैं, बढ़ती हैं, बंटती हैं और फिर खत्म हो जाती हैं। लेकिन जब कोई कोशिका बिना नियंत्रण के बढ़ती ही जाए और एक जगह बहुत सारी इकट्ठी हो जाएं, तो उसे कैंसर कहते हैं।\nहर कोशिका का 'दिमाग' यानी न्यूक्लियस उसकी ग्रोथ और डिवीज़न को नियंत्रित करता है।\n\n#AyurvedaKaSach #AcharyaManishJi #HealthEducation #HumanBody #Cells #Ayurveda #आयुर्वेद #कोशिका",
+  "cta": "क्या आपको पता था कि कोशिकाएं भी जन्म लेती और मरती हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "5wmCT3nODQg",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=5wmCT3nODQg",
+  "tightened": {
+   "orig_source": "5wmCT3nODQg.mp4",
+   "orig_start": 136.37,
+   "orig_end": 238.88,
+   "cuts": [
+    [
+     141.32,
+     151.88
+    ],
+    [
+     174.12,
+     182.36
+    ]
+   ],
+   "removed_s": 18.8
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/5wmCT3nODQg_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/5wmCT3nODQg_c1.mp4"
  }
 ]
