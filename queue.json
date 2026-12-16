@@ -9253,7 +9253,59 @@
     "ig_media_id": "18139959169578201",
     "posted_ig_at": "2026-12-16T07:00:43.011499+00:00",
     "fb_video_id": "1547448763901705",
-    "posted_fb_at": "2026-12-16T07:10:11.308319+00:00"
+    "posted_fb_at": "2026-12-16T07:10:11.308319+00:00",
+    "yt_seo": {
+      "primary": "अचार खाने के फायदे",
+      "primary_hinglish": "achar khane ke fayde",
+      "secondary": [
+        "achar khana chahiye ya nahi",
+        "आम का अचार खाने के फायदे",
+        "aam ka achar khana chahie ya nahin",
+        "kacche aam ke fayde",
+        "ambi khane ke fayde"
+      ],
+      "title": "अचार खाने के फायदे: पूर्वजों वाला अचार क्यों अच्छा? | आचार्य मनीष जी",
+      "lead": "अचार खाने के फायदे हैं या नुकसान? इस क्लिप में आचार्य मनीष जी बताते हैं कि अचार तभी अच्छी चीज़ है जब उसे पूर्वजों के पुराने तरीके से बनाया जाए, और कच्चे आम यानी अंबी के गुण पके आम से अलग क्यों हैं।",
+      "points": [
+        "• पुराने समय में अचार शुद्ध सरसों के तेल में सौंफ, जीरा, कलौंजी, इलायची और काला नमक डालकर बनता था",
+        "• ऐसा अचार फर्मेंट होता था और उसमें शरीर के लिए अच्छे बैक्टीरिया बनते थे",
+        "• आम का सीज़न छोटा होता है, अचार से पूर्वज पूरे साल अंबी खा पाते थे",
+        "• आचार्य जी के अनुसार अंबी के गुण आम से अलग हैं: वे इसे एंटीबायोटिक, एंटीफंगल, एंटी-इंफ्लेमेटरी और एंटीवायरल बताते हैं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#अचार",
+        "#कच्चाआम"
+      ],
+      "playlist": "diet",
+      "en_title": "Benefits of Eating Pickle: Why Is the Traditional Achaar Good? | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why pickle made the traditional way, with mustard oil, spices and black salt, ferments well and lets you enjoy raw mango (ambi) all year.",
+      "comment": "आपके घर में अचार किस तरीके से बनता है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=5hw4sq0SooQ"
+    },
+    "yt_title": "अचार खाने के फायदे: पूर्वजों वाला अचार क्यों अच्छा? | आचार्य मनीष जी",
+    "yt_tags": [
+      "अचार खाने के फायदे",
+      "achar khane ke fayde",
+      "achar khana chahiye ya nahi",
+      "आम का अचार खाने के फायदे",
+      "aam ka achar khana chahie ya nahin",
+      "kacche aam ke fayde",
+      "ambi khane ke fayde",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "S_Wtix2hiAI",
+    "posted_yt_at": "2026-12-16T07:20:33.847733+00:00"
   },
   {
     "id": "ZC2ZqmxW2IA_c1",
