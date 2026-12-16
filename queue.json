@@ -9577,7 +9577,58 @@
     "ig_media_id": "18105703700408494",
     "posted_ig_at": "2026-12-16T16:31:33.545320+00:00",
     "fb_video_id": "1483906018146469",
-    "posted_fb_at": "2026-12-16T16:40:10.373741+00:00"
+    "posted_fb_at": "2026-12-16T16:40:10.373741+00:00",
+    "yt_seo": {
+      "primary": "बुखार क्यों आता है",
+      "primary_hinglish": "bukhar kyon aata hai",
+      "secondary": [
+        "bukhar kyu aata hai",
+        "बुखार क्यों आता है कैसे आता है",
+        "bukhar kyon aata hai aur kaise aata hai",
+        "fever kyu aata hai in hindi"
+      ],
+      "title": "बुखार क्यों आता है? शरीर का मित्र है बुखार | आचार्य मनीष जी",
+      "lead": "बुखार क्यों आता है और बुखार को मित्र क्यों कहा जाता है? इस वीडियो में आचार्य मनीष जी बताते हैं कि जब बाहर से कोई पैथोजन शरीर में आता है, तब शरीर खुद अपना टेंपरेचर क्यों बढ़ाता है।",
+      "points": [
+        "• जब बैक्टीरिया, वायरस या फंगस जैसा कोई पैथोजन नाक या किसी और रास्ते से शरीर में आता है, तो बुखार चढ़ता है",
+        "• शरीर के पास एक टूल है: वह अपने अंदर गर्मी करके टेंपरेचर बढ़ाता है",
+        "• यह गर्मी पैथोजन को मारने और उसे न्यूट्रल करने के लिए होती है",
+        "• एंटीबॉडी बाहर से नहीं आती, शरीर उसके खिलाफ खुद एंटीबॉडी बनाता है",
+        "• मेमोरी सेल्स की मदद से शरीर अगली बार उसी पैथोजन के लिए तैयार रहता है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#बुखार",
+        "#Fever"
+      ],
+      "playlist": "general",
+      "en_title": "Why Does Fever Happen? Fever Is the Body's Friend | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains that when a pathogen enters the body, it raises its own temperature to fight it and makes antibodies, with memory cells keeping it ready for the next time.",
+      "comment": "बुखार आने पर आप सबसे पहले क्या करते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=4WWu-wYiPu8"
+    },
+    "yt_title": "बुखार क्यों आता है? शरीर का मित्र है बुखार | आचार्य मनीष जी",
+    "yt_tags": [
+      "बुखार क्यों आता है",
+      "bukhar kyon aata hai",
+      "bukhar kyu aata hai",
+      "बुखार क्यों आता है कैसे आता है",
+      "bukhar kyon aata hai aur kaise aata hai",
+      "fever kyu aata hai in hindi",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "o4Hk-kyH-cY",
+    "posted_yt_at": "2026-12-16T16:50:36.766315+00:00"
   },
   {
     "id": "5OFnuarNQ6A_c1",
