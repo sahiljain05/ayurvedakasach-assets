@@ -10153,5 +10153,65 @@
   "qc": "pass",
   "file": "clips/5wmCT3nODQg_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/5wmCT3nODQg_c1.mp4"
+ },
+ {
+  "id": "71rdGofn6kE_c2",
+  "source": "71rdGofn6kE.mp4",
+  "start": 28.57,
+  "end": 105.92,
+  "cut": [
+   [
+    44.6,
+    76.32
+   ]
+  ],
+  "topic": "hafte mein ek din upvas, nashte mein phal, dinner mein soup, do plate diet",
+  "hook": "हफ्ते में 1 दिन खाना बंद!",
+  "title": "हफ्ते में एक दिन उपवास और दो प्लेट वाला खाना | आचार्य मनीष जी",
+  "caption": "छह दिन खाओ, एक दिन उपवास! 🍊\nआचार्य मनीष जी के अनुसार उपवास वाले दिन मौसम के फलों का जूस ले सकते हैं। रोज़ नाश्ते में पहले फल, लंच में सलाद और डिनर में सलाद की जगह उबली सब्ज़ियों का सूप।\nउनका 'दो प्लेट' नियम: जो आप अभी खाते हैं वो प्लेट टू है, उससे पहले प्लेट वन यानी फल, सलाद या सूप जोड़िए।\n\n#AyurvedaKaSach #AcharyaManishJi #Upvas #Fasting #HealthyEating #Ayurveda #आयुर्वेद #उपवास",
+  "cta": "आप हफ्ते में कोई दिन उपवास रखते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "71rdGofn6kE",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=71rdGofn6kE",
+  "broll": [
+   [
+    39.62,
+    43.38
+   ],
+   [
+    76.45,
+    78.76
+   ],
+   [
+    81.75,
+    83.5
+   ],
+   [
+    85.63,
+    87.34
+   ]
+  ],
+  "tightened": {
+   "orig_source": "71rdGofn6kE.mp4",
+   "orig_start": 28.57,
+   "orig_end": 105.92,
+   "cuts": [
+    [
+     44.6,
+     76.32
+    ],
+    [
+     78.76,
+     79.52
+    ]
+   ],
+   "removed_s": 32.48
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/71rdGofn6kE_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/71rdGofn6kE_c2.mp4"
  }
 ]
