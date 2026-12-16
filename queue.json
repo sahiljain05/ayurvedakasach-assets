@@ -10039,5 +10039,55 @@
   "qc": "pass",
   "file": "clips/xvUenlHMeSM_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/xvUenlHMeSM_c1.mp4"
+ },
+ {
+  "id": "71rdGofn6kE_c1",
+  "source": "71rdGofn6kE.mp4",
+  "start": 145.17,
+  "end": 213.4,
+  "cut": [
+   [
+    174.2,
+    178.24
+   ],
+   [
+    186.96,
+    190.92
+   ]
+  ],
+  "topic": "khane se pehle-baad paani nahi, gusse mein khana nahi, nange paon dharti par",
+  "hook": "खाने के बाद पानी? रुकिए!",
+  "title": "खाने के साथ पानी कब पिएं? गुस्से में खाना क्यों नहीं? | आचार्य मनीष जी",
+  "caption": "खाना खाने से ठीक पहले और ठीक बाद पानी? आचार्य मनीष जी कहते हैं, रुकिए! 💧\nउनके अनुसार पानी आधा घंटा पहले या आधा घंटा बाद पिएं, ज़रूरत हो तो खाने के बीच एक-दो घूंट, क्योंकि आयुर्वेद में माना जाता है कि इससे अग्नि कमज़ोर होती है।\nवे यह भी बताते हैं कि गुस्से या टेंशन वाले दिन कुछ न खाएं, और जूते-चप्पल उतारकर नंगे पांव मिट्टी, रेत या घास पर खड़े हो जाएं।\n\n#AyurvedaKaSach #AcharyaManishJi #WaterHabits #Agni #Ayurveda #Grounding #आयुर्वेद #स्वस्थजीवन",
+  "cta": "आप खाने के कितनी देर बाद पानी पीते हैं?",
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "71rdGofn6kE",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=71rdGofn6kE",
+  "tightened": {
+   "orig_source": "71rdGofn6kE.mp4",
+   "orig_start": 145.17,
+   "orig_end": 213.4,
+   "cuts": [
+    [
+     174.2,
+     178.24
+    ],
+    [
+     182.92,
+     184.04
+    ],
+    [
+     186.96,
+     190.92
+    ]
+   ],
+   "removed_s": 9.12
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/71rdGofn6kE_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/71rdGofn6kE_c1.mp4"
  }
 ]
