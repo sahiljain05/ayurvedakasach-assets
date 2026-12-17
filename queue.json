@@ -10187,10 +10187,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "aMaYsoLf2mo",
-    "posted_yt_at": "2026-12-17T16:50:31.559645+00:00"
+    "posted_yt_at": "2026-12-17T16:50:31.559645+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "xvUenlHMeSM_c2",
