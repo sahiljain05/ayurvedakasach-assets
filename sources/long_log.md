@@ -143,3 +143,17 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-15 thumbnail: uploaded thumb_a.jpg (RFxKdDanEVg)
 
+
+## L2026-12-18 BUILT (2026-12-17), status ready, post 2026-12-18 19:00 IST
+- topic: मन की शांति: तनाव, ध्यान और सांस (compilation), title: तनाव कैसे दूर करें: मन शांत रखने के 5 नियम | आचार्य मनीष जी
+- topic swap: planned "सर्दियों में खान-पान और दिनचर्या" had < 1 min of compliant material (wBqnfkV8AxA = testimonials + cure claims + centre list; other winter uploads are cold/flu remedies or disease titles); the 25 Dec mind topic moved here, 25 Dec now "पाचन की अग्नि", 1 Jan 2027 row added.
+- duration: 6:08 (367.9 s); Shorts reuse 0%; thumb a (dkssiED-v4I classroom frame, score 154)
+- segments (source id, original seconds):
+  - dkssiED-v4I 14.7-121.0 (cut 68.9-78.3: phone badge 82704 + one sentence) · नियम 1: तनाव में खाना पचता नहीं
+  - dkssiED-v4I 142.3-205.0 · नियम 2: मूड खराब हो तो हल्का खाएं
+  - 8k1CyIbOS-Y 957.6-1028.0 (Dr. Ish Sharma, Zoom) · नियम 3: 97% चिंताएं झूठी निकलती हैं
+  - s0BbVcK9bW4 138.4-192.7 · नियम 4: सुखासन और ध्यान मुद्रा
+  - hi7wH-ckaDo 62.9-104.4 · नियम 5: गहरी लंबी सांस
+- builds: 2 (1: QC fail on cat animation + wide shot after cut, crowd-from-behind opener of seg 4, soft 720p thumbs; 2: pass). Build 2's final Chirp 3 run was rejected by transcribe_auto's coverage check because of one e=0.0 timestamp artifact (twice); repaired and installed the Chirp result, Groq copy kept.
+- dropped: EyrqoFZScOY (stock actors + 82704 badge), KWCfzdHmTUk (burned-in "Call 73986 73986"), NTAf2tPXpDg + KUfMsK_yM0w (camp crowds only), o-n_ol-pq4Q (guest speaks), btp7a9t_vs0 (same 97% point, partly a Short)
+- CTA: तनाव होने पर आप खाना कैसे लेते हैं? (mid-video 128.8 s + end card + comment)
