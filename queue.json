@@ -9928,10 +9928,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "0NYoE9clI5E",
-    "posted_yt_at": "2026-12-17T12:50:35.244986+00:00"
+    "posted_yt_at": "2026-12-17T12:50:35.244986+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "S7a-NqIsIkM_c1",
