@@ -9845,10 +9845,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 87,
     "yt_video_id": "xWPv7Rct-Eo",
-    "posted_yt_at": "2026-12-17T07:20:34.608957+00:00"
+    "posted_yt_at": "2026-12-17T07:20:34.608957+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "tYLOouYI4-M_c3",
