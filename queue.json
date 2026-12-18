@@ -10689,10 +10689,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "rvYMRV-iMhk",
-    "posted_yt_at": "2026-12-18T12:50:41.638300+00:00"
+    "posted_yt_at": "2026-12-18T12:50:41.638300+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "71rdGofn6kE_c2",
