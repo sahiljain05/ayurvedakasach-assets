@@ -10289,7 +10289,60 @@
     "ig_media_id": "18124418710989795",
     "posted_ig_at": "2026-12-18T02:31:10.169519+00:00",
     "fb_video_id": "2224003798209992",
-    "posted_fb_at": "2026-12-18T02:40:14.881298+00:00"
+    "posted_fb_at": "2026-12-18T02:40:14.881298+00:00",
+    "yt_seo": {
+      "primary": "बुखार में क्या खाएं",
+      "primary_hinglish": "bukhar mein kya khana chahiye",
+      "secondary": [
+        "bukhar mein kya nahin khana chahie",
+        "बुखार में क्या नहीं खाना चाहिए",
+        "khana chaba kar khane ke fayde",
+        "32 baar khana chabane ke fayde",
+        "nariyal pani kaise piye"
+      ],
+      "title": "बुखार में क्या खाएं? खाने को पियो, पानी को चबाओ | आचार्य मनीष जी",
+      "lead": "बुखार में क्या खाएं और क्या छोड़ें? इस वीडियो में आचार्य मनीष जी बताते हैं कि बीमारी का पहला लक्षण आते ही भोजन में क्या बदलना चाहिए और नारियल पानी जैसी चीज़ें कैसे लेनी चाहिए।",
+      "points": [
+        "• लक्षण आते ही पका हुआ भोजन बंद करने की बात, जैसे गेहूं और चावल",
+        "• जानवर से आने वाली कोई भी चीज़ न लेने की सलाह",
+        "• नारियल पानी भी एक साथ नहीं, घूंट-घूंट करके पीना",
+        "• नियम: भोजन को पीना है और पानी को चबाना है, यानी 32 बार चबाकर लेना",
+        "• मासी के अचानक घर आने की मिसाल से समझाया कि मुंह में स्वाद आने पर बॉडी पहले से तैयार हो पाती है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#बुखार",
+        "#खानपान"
+      ],
+      "playlist": "diet",
+      "en_title": "What to eat in fever? Drink your food, chew your water | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains what to stop eating at the first sign of illness and why even coconut water should be sipped slowly and chewed.",
+      "comment": "आप एक कौर को कितनी बार चबाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=xvUenlHMeSM"
+    },
+    "yt_title": "बुखार में क्या खाएं? खाने को पियो, पानी को चबाओ | आचार्य मनीष जी",
+    "yt_tags": [
+      "बुखार में क्या खाएं",
+      "bukhar mein kya khana chahiye",
+      "bukhar mein kya nahin khana chahie",
+      "बुखार में क्या नहीं खाना चाहिए",
+      "khana chaba kar khane ke fayde",
+      "32 baar khana chabane ke fayde",
+      "nariyal pani kaise piye",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "mFYtRXKEhRg",
+    "posted_yt_at": "2026-12-18T02:50:35.665112+00:00"
   },
   {
     "id": "xvUenlHMeSM_c1",
