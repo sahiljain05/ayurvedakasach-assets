@@ -10963,5 +10963,44 @@
   "qc": "pass",
   "file": "clips/4k4PbCxA3Bs_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/4k4PbCxA3Bs_c2.mp4"
+ },
+ {
+  "research_short": "",
+  "research": [],
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "4k4PbCxA3Bs",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=4k4PbCxA3Bs",
+  "id": "4k4PbCxA3Bs_c3",
+  "source": "4k4PbCxA3Bs_w4.mp4",
+  "window_offset": 1040,
+  "start": 10.41,
+  "end": 53.04,
+  "cut": [
+   [
+    40.08,
+    47.08
+   ]
+  ],
+  "topic": "hansna, maafi maangna aur shukriya: diary mein likho kiska dil dukhaya, bhagwan se maafi, thankful raho",
+  "hook": "आखिरी बार अपनी आंखों को थैंक यू कब बोला?",
+  "title": "माफी और शुक्रिया की डायरी | आचार्य मनीष जी",
+  "caption": "आखिरी बार आपने अपनी आंखों को थैंक यू कब बोला था? 🙏\nआचार्य मनीष जी एक डायरी लिखने को कहते हैं: बचपन से आज तक किसका दिल दुखाया, किसका नुकसान किया, उसके लिए भगवान से माफी मांगो।\nऔर जिन लोगों ने मदद की, उनके प्रति और भगवान के प्रति दिनभर थैंकफुल रहो, सुबह-शाम, दो-तीन बार।\n\n#AyurvedaKaSach #AcharyaManishJi #Gratitude #Forgiveness #MentalHealth #आयुर्वेद",
+  "cta": "आज आप किसे थैंक यू बोलना चाहेंगे?",
+  "tightened": {
+   "orig_source": "4k4PbCxA3Bs_w4.mp4",
+   "orig_start": 10.41,
+   "orig_end": 53.04,
+   "cuts": [
+    [
+     40.08,
+     47.08
+    ]
+   ],
+   "removed_s": 7.0
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/4k4PbCxA3Bs_c3.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/4k4PbCxA3Bs_c3.mp4"
  }
 ]
