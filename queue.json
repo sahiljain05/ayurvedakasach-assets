@@ -10761,7 +10761,60 @@
     "ig_media_id": "18111905365976509",
     "posted_ig_at": "2026-12-18T15:01:02.500001+00:00",
     "fb_video_id": "1103873815995421",
-    "posted_fb_at": "2026-12-18T15:10:14.480324+00:00"
+    "posted_fb_at": "2026-12-18T15:10:14.480324+00:00",
+    "yt_seo": {
+      "primary": "हफ्ते में एक दिन उपवास",
+      "primary_hinglish": "hafte mein ek din upvas",
+      "secondary": [
+        "hafte mein ek din upvas rakhne se kya hota hai",
+        "dinner me salad ya soup",
+        "nashte me fruits khane ke fayde",
+        "two plate diet",
+        "week me ek din fasting ke fayde"
+      ],
+      "title": "हफ्ते में एक दिन उपवास और 'दो प्लेट' डाइट | आचार्य मनीष जी",
+      "lead": "हफ्ते में एक दिन उपवास कैसे रखें और उस दिन क्या लें? इस वीडियो में आचार्य मनीष जी बताते हैं कि छह दिन खाना और एक दिन उपवास, और रोज़ के खाने को दो प्लेटों में कैसे बाँटें।",
+      "points": [
+        "• छह दिन खाना खाएं और हफ्ते में एक दिन उपवास रखें",
+        "• उपवास वाले दिन संतरा, मौसमी, पाइनएप्पल या तरबूज़ जैसे मौसम के फलों का जूस ले सकते हैं",
+        "• नाश्ते में पहले फल खाएं, लगभग आधा किलो",
+        "• लंच में सलाद लें, पर डिनर में सलाद की जगह उबली सब्ज़ियों का सूप लें",
+        "• 'दो प्लेट' नियम: जो आप अभी खाते हैं वो प्लेट टू है, उससे पहले प्लेट वन यानी फल, सलाद या सूप जोड़ें"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#उपवास",
+        "#डाइटटिप्स"
+      ],
+      "playlist": "diet",
+      "en_title": "One Day Fast a Week and the 'Two Plate' Diet | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains eating six days and fasting one day a week, having fruit first at breakfast, salad at lunch, vegetable soup at dinner, and adding a 'plate one' before your usual meal.",
+      "comment": "आप हफ्ते में कोई दिन उपवास रखते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=71rdGofn6kE"
+    },
+    "yt_title": "हफ्ते में एक दिन उपवास और 'दो प्लेट' डाइट | आचार्य मनीष जी",
+    "yt_tags": [
+      "hafte mein ek din upvas",
+      "हफ्ते में एक दिन उपवास",
+      "hafte mein ek din upvas rakhne se kya hota hai",
+      "dinner me salad ya soup",
+      "nashte me fruits khane ke fayde",
+      "two plate diet",
+      "week me ek din fasting ke fayde",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 91,
+    "yt_video_id": "qeQjQE5hoTU",
+    "posted_yt_at": "2026-12-18T15:20:34.454442+00:00"
   },
   {
     "id": "1qhkXVAKiF0_c1",
