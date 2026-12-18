@@ -157,3 +157,21 @@ One entry per long video: topic, format, segments (source id + original timestam
 - builds: 2 (1: QC fail on cat animation + wide shot after cut, crowd-from-behind opener of seg 4, soft 720p thumbs; 2: pass). Build 2's final Chirp 3 run was rejected by transcribe_auto's coverage check because of one e=0.0 timestamp artifact (twice); repaired and installed the Chirp result, Groq copy kept.
 - dropped: EyrqoFZScOY (stock actors + 82704 badge), KWCfzdHmTUk (burned-in "Call 73986 73986"), NTAf2tPXpDg + KUfMsK_yM0w (camp crowds only), o-n_ol-pq4Q (guest speaks), btp7a9t_vs0 (same 97% point, partly a Short)
 - CTA: तनाव होने पर आप खाना कैसे लेते हैं? (mid-video 128.8 s + end card + comment)
+## L2026-12-18 posted 2026-12-18 19:00 IST
+- topic: मन की शांति: तनाव, ध्यान और सांस (आचार्य जी के नियम)
+- format: compilation
+- thumbnail chosen: thumb_a.jpg by checks (score) (scores a=154.1, b=51.8)
+- CTA question: तनाव होने पर आप खाना कैसे लेते हैं? (mid-video at 128.8 s + end card + comment)
+- title: तनाव कैसे दूर करें: मन शांत रखने के 5 नियम | आचार्य मनीष जी
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title)
+- duration: 06:07 (368 s)
+- URL: https://www.youtube.com/watch?v=K20NOD-lfY8
+- segments (source id + original timestamps):
+  - dkssiED-v4I 00:14-02:00 (cuts [[68.85, 78.3]]) · नियम 1: तनाव में खाना पचता नहीं
+  - dkssiED-v4I 02:22-03:25 · नियम 2: मूड खराब हो तो हल्का खाएं
+  - 8k1CyIbOS-Y 15:57-17:08 · नियम 3: 97% चिंताएं झूठी निकलती हैं
+  - s0BbVcK9bW4 02:18-03:12 · नियम 4: सुखासन और ध्यान मुद्रा
+  - hi7wH-ckaDo 01:02-01:44 · नियम 5: गहरी लंबी सांस
+- shorts linked: 0
+- Shorts reuse: 0%
+
