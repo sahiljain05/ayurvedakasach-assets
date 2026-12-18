@@ -10405,7 +10405,58 @@
     "ig_media_id": "17999961942112829",
     "posted_ig_at": "2026-12-18T05:01:13.374544+00:00",
     "fb_video_id": "2064018264163365",
-    "posted_fb_at": "2026-12-18T05:10:14.639960+00:00"
+    "posted_fb_at": "2026-12-18T05:10:14.639960+00:00",
+    "yt_seo": {
+      "primary": "विरुद्ध आहार क्या है",
+      "primary_hinglish": "viruddh aahar kya hai",
+      "secondary": [
+        "dahi me namak dalna chahiye ya nahi",
+        "dudh aur namak ek sath khane se kya hota hai",
+        "dahi pyaz ek sath khana chahiye",
+        "kacha namak khane ke nuksan"
+      ],
+      "title": "विरुद्ध आहार क्या है? शादी के खाने की बड़ी गलती | आचार्य मनीष जी",
+      "lead": "विरुद्ध आहार क्या है और शादी के बुफे में हम अनजाने में यह गलती कैसे करते हैं? इस क्लिप में आचार्य मनीष जी बताते हैं कि सूप से लेकर कुल्फी और गुलाब जामुन तक एक साथ इतनी विरोधी चीज़ें खाने से शरीर पर क्या बोझ पड़ता है।",
+      "points": [
+        "• शादी में घंटों तक सूप, टिक्की, मंचूरियन, आइसक्रीम, कॉफी और मिठाई एक के बाद एक खाई जाती है, बॉडी बेचारी क्या-क्या पचाए",
+        "• आयुर्वेद के अनुसार दूध और नमक एक साथ नहीं खाने चाहिए",
+        "• प्याज और दही भी एक साथ नहीं खाने चाहिए",
+        "• दही, रायते, फल या सलाद पर ऊपर से कच्चा नमक डालकर नहीं खाना चाहिए",
+        "• आचार्य जी के अनुसार कच्चा नमक आंतों के लिए नुकसानदेह है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#विरुद्धआहार",
+        "#कच्चानमक"
+      ],
+      "playlist": "diet",
+      "en_title": "What is Viruddha Aahar? The big mistake we make at wedding feasts | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains how eating many incompatible foods at wedding buffets, like milk with salt or onion with curd, goes against Ayurveda, and why raw salt should not be sprinkled on curd, raita, fruit or salad.",
+      "comment": "आप सलाद या दही पर ऊपर से नमक डालते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=xvUenlHMeSM"
+    },
+    "yt_title": "विरुद्ध आहार क्या है? शादी के खाने की बड़ी गलती | आचार्य मनीष जी",
+    "yt_tags": [
+      "viruddh aahar kya hai",
+      "विरुद्ध आहार क्या है",
+      "dahi me namak dalna chahiye ya nahi",
+      "dudh aur namak ek sath khane se kya hota hai",
+      "dahi pyaz ek sath khana chahiye",
+      "kacha namak khane ke nuksan",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "ZOs3dfM3kWQ",
+    "posted_yt_at": "2026-12-18T05:20:36.247807+00:00"
   },
   {
     "id": "71rdGofn6kE_c1",
