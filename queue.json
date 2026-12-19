@@ -8431,7 +8431,11 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_seo": {
       "primary": "बॉडी डिटॉक्स क्यों ज़रूरी है",
@@ -8463,7 +8467,8 @@
       "source_url": "https://www.youtube.com/watch?v=VmQN3jLFxos"
     },
     "yt_video_id": "G1jJdUu-7x8",
-    "posted_yt_at": "2026-12-19T07:20:37.939318+00:00"
+    "posted_yt_at": "2026-12-19T07:20:37.939318+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "Z2FWxJDFWPo_c1",
