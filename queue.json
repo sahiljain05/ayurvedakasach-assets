@@ -9763,7 +9763,11 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 87,
     "yt_seo": {
       "primary": "बीमार होने पर खाना खाएं या नहीं",
@@ -9796,7 +9800,8 @@
       "source_url": "https://www.youtube.com/watch?v=5OFnuarNQ6A"
     },
     "yt_video_id": "wUId7INzEfs",
-    "posted_yt_at": "2026-12-19T15:20:31.761261+00:00"
+    "posted_yt_at": "2026-12-19T15:20:31.761261+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "tYLOouYI4-M_c1",
