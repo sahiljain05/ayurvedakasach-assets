@@ -9863,7 +9863,11 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_seo": {
       "primary": "किस दिशा में सिर करके सोना चाहिए",
@@ -9896,7 +9900,8 @@
       "source_url": "https://www.youtube.com/watch?v=tYLOouYI4-M"
     },
     "yt_video_id": "Bg17n2BGkaw",
-    "posted_yt_at": "2026-12-19T16:50:31.237134+00:00"
+    "posted_yt_at": "2026-12-19T16:50:31.237134+00:00",
+    "yt_seo_status": "done"
   },
   {
     "id": "tYLOouYI4-M_c2",
