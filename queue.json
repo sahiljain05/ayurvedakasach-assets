@@ -9744,14 +9744,15 @@
     "posted_ig_at": "2026-12-17T02:31:30.478999+00:00",
     "fb_video_id": "2069652470634403",
     "posted_fb_at": "2026-12-17T02:40:17.108588+00:00",
-    "yt_title": "बीमार होने पर खाना क्यों छोड़ें? जानवरों से सीख | Acharya Manish Ji",
+    "yt_title": "बीमार होने पर खाना खाएं या नहीं? जानवरों से सीखें | आचार्य मनीष जी",
     "yt_tags": [
+      "बीमार होने पर खाना खाएं या नहीं",
+      "bimar hone par khana chahiye ya nahi",
       "बीमार होने पर खाना नहीं खाना चाहिए",
-      "bimar hone par khana nahi khana chahiye",
-      "बीमारी में खाना छोड़ना चाहिए या नहीं",
-      "जानवर बीमार होने पर खाना क्यों छोड़ते हैं",
-      "गुस्से में खाना खाना चाहिए या नहीं",
-      "टेंशन में खाना नहीं खाना चाहिए",
+      "gusse me khana khana chahiye ya nahi",
+      "tension me khana nahi khana chahiye",
+      "janwar bimar hone par khana kyu chhodte hai",
+      "dukh me khana kyu nahi khate",
       "Acharya Manish Ji",
       "आचार्य मनीष जी",
       "Ayurveda Ka Sach",
@@ -9763,11 +9764,39 @@
       "comment"
     ],
     "yt_seo_done": [],
-    "yt_seo_score": 72,
-    "yt_seo_blocked_at": "2026-12-17T02:50:34.737555+00:00",
-    "yt_seo_block": [
-      "kw_title: 'बीमार होने पर खाना नहीं खाना चाहिए' not in first 40 chars of title"
-    ]
+    "yt_seo_score": 87,
+    "yt_seo": {
+      "primary": "बीमार होने पर खाना खाएं या नहीं",
+      "primary_hinglish": "bimar hone par khana chahiye ya nahi",
+      "secondary": [
+        "बीमार होने पर खाना नहीं खाना चाहिए",
+        "gusse me khana khana chahiye ya nahi",
+        "tension me khana nahi khana chahiye",
+        "janwar bimar hone par khana kyu chhodte hai",
+        "dukh me khana kyu nahi khate"
+      ],
+      "title": "बीमार होने पर खाना खाएं या नहीं? जानवरों से सीखें | आचार्य मनीष जी",
+      "lead": "बीमार होने पर खाना खाएं या नहीं? इस क्लिप में आचार्य मनीष जी पालतू कुत्ते का उदाहरण देकर समझाते हैं कि जानवर बीमार पड़ते ही खाना क्यों छोड़ देते हैं और हम क्यों नहीं।",
+      "points": [
+        "• बीमार कुत्ता खाना छोड़कर कोने में शांत बैठ जाता है, यह उसे किसी ने नहीं सिखाया",
+        "• हम बीमार होने पर भी खाना खाकर दवाई लेते हैं और घरवाले ज़िद करके खिलाते हैं",
+        "• गुस्से, टेंशन या उदासी में शरीर में खाना हजम करने वाले एंजाइम नहीं आते",
+        "• जैसे गरम मिक्सी को ठंडा होने के लिए बंद करते हैं, वैसे ही ऐसे समय में खाना नहीं खाना होता",
+        "• पहले घर में किसी की मृत्यु होने पर 3 दिन तक रसोई बंद रहती थी"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#खानपान",
+        "#पाचन"
+      ],
+      "playlist": "diet",
+      "en_title": "Should you eat when sick? Learn from animals | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why animals stop eating when they fall sick and why the body cannot digest food well during stress, anger or grief.",
+      "comment": "बीमार होने पर क्या आपको भी ज़बरदस्ती खिलाया जाता है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=5OFnuarNQ6A"
+    },
+    "yt_video_id": "wUId7INzEfs",
+    "posted_yt_at": "2026-12-19T15:20:31.761261+00:00"
   },
   {
     "id": "tYLOouYI4-M_c1",
