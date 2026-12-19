@@ -10966,7 +10966,58 @@
     "ig_media_id": "17933929050180044",
     "posted_ig_at": "2026-12-19T02:31:09.944508+00:00",
     "fb_video_id": "1743098620812695",
-    "posted_fb_at": "2026-12-19T02:40:13.671747+00:00"
+    "posted_fb_at": "2026-12-19T02:40:13.671747+00:00",
+    "yt_seo": {
+      "primary": "दिन में कितनी बार खाना चाहिए",
+      "primary_hinglish": "din me kitni baar khana chahiye",
+      "secondary": [
+        "दिन में कितनी बार खाना खाना चाहिए",
+        "khana khane ka sahi samay",
+        "yogi bhogi rogi",
+        "खाना पचाने में कितना टाइम लगता है"
+      ],
+      "title": "दिन में कितनी बार खाना चाहिए? योगी, भोगी या रोगी",
+      "lead": "दिन में कितनी बार खाना चाहिए? इस क्लिप में आचार्य मनीष जी बताते हैं कि सुबह की चाय से लेकर रात के दूध तक हम दिन भर में 7 बार खा लेते हैं, और आयुर्वेद के अनुसार खाने का सही तरीका क्या है।",
+      "points": [
+        "• एक खाने को हजम होने में 6 से 8 घंटे लगते हैं, पर हम पहला खाना पचने से पहले ही दोबारा खा लेते हैं।",
+        "• आयुर्वेद कहता है: जो एक बार खाए वो योगी, जो दो बार खाए वो भोगी और जो तीन बार खाए वो रोगी।",
+        "• सात बार खाने वाले को आचार्य जी ‘महारोगी’ कहते हैं।",
+        "• उनकी सलाह: दिन में दो बार खाएं, सुबह 9-10 बजे और शाम 5-6 बजे।",
+        "• उनके अनुसार लंच, ब्रेकफास्ट, डिनर अंग्रेजों का कॉन्सेप्ट है, हमारा नहीं।"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#खानपान",
+        "#भोजन"
+      ],
+      "playlist": "diet",
+      "en_title": "How many times a day should you eat? Yogi, Bhogi or Rogi",
+      "en_description": "Acharya Manish Ji explains that food takes 6-8 hours to digest and shares the Ayurvedic saying on eating once, twice or three times a day, advising two meals at 9-10 am and 5-6 pm.",
+      "comment": "आप दिन में कितनी बार खाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=4k4PbCxA3Bs"
+    },
+    "yt_title": "दिन में कितनी बार खाना चाहिए? योगी, भोगी या रोगी",
+    "yt_tags": [
+      "din me kitni baar khana chahiye",
+      "दिन में कितनी बार खाना चाहिए",
+      "दिन में कितनी बार खाना खाना चाहिए",
+      "khana khane ka sahi samay",
+      "yogi bhogi rogi",
+      "खाना पचाने में कितना टाइम लगता है",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "WYWd9PJXlrc",
+    "posted_yt_at": "2026-12-19T02:50:33.393825+00:00"
   },
   {
     "research_short": "",
