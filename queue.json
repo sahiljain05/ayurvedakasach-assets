@@ -11324,6 +11324,59 @@
     "ig_media_id": "18037982282879178",
     "posted_ig_at": "2026-12-20T02:30:47.158195+00:00",
     "fb_video_id": "1819641515760314",
-    "posted_fb_at": "2026-12-20T02:40:11.068909+00:00"
+    "posted_fb_at": "2026-12-20T02:40:11.068909+00:00",
+    "yt_seo": {
+      "primary": "पंचकर्म क्या है",
+      "primary_hinglish": "panchakarma kya hai",
+      "secondary": [
+        "vaman virechan kya hota hai",
+        "panchakarma ayurveda treatment",
+        "पंचकर्म आयुर्वेद चिकित्सा पद्धति क्या है",
+        "vaman virechan",
+        "panchkarma kya hota hai"
+      ],
+      "title": "पंचकर्म क्या है? मसाज नहीं, यही असली आयुर्वेद | आचार्य मनीष जी",
+      "lead": "पंचकर्म क्या है? आचार्य मनीष जी बताते हैं कि लोग मसाज कराने को ही आयुर्वेद समझ लेते हैं, जबकि असली आयुर्वेद पंचकर्म है, जिसमें वमन और विरेचन से शरीर को अंदर से साफ किया जाता है।",
+      "points": [
+        "• मसाज कराना आयुर्वेद नहीं है, आयुर्वेद पंचकर्म है",
+        "• वमन में अलग-अलग हर्ब्स मिलाकर कभी लस्सी, कभी गन्ने का जूस, तो कभी हरड़ पिलाई जाती है",
+        "• इससे ट्रैक्ट साफ हो जाता है और सारी बॉडी अंदर से नई बन जाती है",
+        "• विरेचन में नीचे के रास्ते से छोटी आंत, बड़ी आंत और रेक्टम को साफ किया जाता है",
+        "• आचार्य जी इसकी तुलना बचपन में स्कूटर या बाइक को रगड़-रगड़ कर धोने और चमकाने से करते हैं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#पंचकर्म",
+        "#वमनविरेचन"
+      ],
+      "playlist": "general",
+      "en_title": "What Is Panchakarma? Not Massage, This Is Real Ayurveda | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains that Ayurveda is not massage but Panchakarma, where Vaman and Virechan clean the body from inside, like scrubbing a scooter clean.",
+      "comment": "क्या आपने कभी पंचकर्म के बारे में सुना था? 👇",
+      "source_url": "https://www.youtube.com/watch?v=RzRbCDRDZJk"
+    },
+    "yt_title": "पंचकर्म क्या है? मसाज नहीं, यही असली आयुर्वेद | आचार्य मनीष जी",
+    "yt_tags": [
+      "पंचकर्म क्या है",
+      "panchakarma kya hai",
+      "vaman virechan kya hota hai",
+      "panchakarma ayurveda treatment",
+      "पंचकर्म आयुर्वेद चिकित्सा पद्धति क्या है",
+      "vaman virechan",
+      "panchkarma kya hota hai",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "AgAi8Ff3bXk",
+    "posted_yt_at": "2026-12-20T02:50:40.949188+00:00"
   }
 ]
