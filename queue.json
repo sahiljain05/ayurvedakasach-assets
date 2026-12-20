@@ -11374,9 +11374,14 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 100,
     "yt_video_id": "AgAi8Ff3bXk",
-    "posted_yt_at": "2026-12-20T02:50:40.949188+00:00"
+    "posted_yt_at": "2026-12-20T02:50:40.949188+00:00",
+    "yt_seo_status": "done"
   }
 ]
