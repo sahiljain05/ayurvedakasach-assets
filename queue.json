@@ -11415,7 +11415,57 @@
     "ig_media_id": "18103386737399923",
     "posted_ig_at": "2026-12-23T07:01:04.230600+00:00",
     "fb_video_id": "1545926540785242",
-    "posted_fb_at": "2026-12-23T07:10:15.904117+00:00"
+    "posted_fb_at": "2026-12-23T07:10:15.904117+00:00",
+    "yt_seo": {
+      "primary": "खाना कैसे खाना चाहिए",
+      "primary_hinglish": "khana kaise khana chahiye",
+      "secondary": [
+        "खाना कैसे खाना चाहिए",
+        "khana kaise khana chahie",
+        "yuktahara viharasya",
+        "yuktahara viharasya shloka"
+      ],
+      "title": "खाना कैसे खाना चाहिए? कुरान, गीता और आयुर्वेद की एक ही सीख",
+      "lead": "खाना कैसे खाना चाहिए, इस पर कुरान, गुरु ग्रंथ साहब, गीता और आयुर्वेद एक ही बात कहते हैं। एक दर्शक ने लिखा कि भरपेट न खाना और 32 बार चबाना कुरान में भी लिखा है। इस पर आचार्य मनीष जी गीता का श्लोक 'युक्ताहार विहारस्य' पढ़कर बताते हैं कि यही बात आयुर्वेद, गुरु ग्रंथ साहब और गीता में भी लिखी है।",
+      "points": [
+        "• दर्शक के अनुसार कुरान में लिखा है: हफ्ते में एक रोजा रखें, 32 बार चबाएं और कभी भरपेट न खाएं",
+        "• आचार्य जी कहते हैं कि जो कुरान में लिखा है, वही आयुर्वेद, गुरु ग्रंथ साहब और गीता में भी लिखा है",
+        "• गीता का 'युक्ताहार': समझ-बूझकर और मौसम के अनुसार खाना, पेट को पूरा न भरना",
+        "• मौसम, शरीर और प्रकृति के हिसाब से खाना खाएं",
+        "• पेट के तीन हिस्से भरें, एक हिस्सा खाली छोड़ें और हर कौर 32 बार चबाएं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#खानेकातरीका",
+        "#भगवदगीता"
+      ],
+      "playlist": "diet",
+      "en_title": "How should you eat? The same lesson in the Quran, the Gita and Ayurveda",
+      "en_description": "A viewer says the Quran teaches chewing 32 times and never eating to a full stomach, and Acharya Manish Ji explains that Ayurveda, the Guru Granth Sahib and the Gita ('yuktahara viharasya') teach the same thing: eat by season, body and nature, and leave one part of the stomach empty.",
+      "comment": "आप पेट भरकर खाते हैं या थोड़ी जगह छोड़ते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=5hw4sq0SooQ"
+    },
+    "yt_title": "खाना कैसे खाना चाहिए? कुरान, गीता और आयुर्वेद की एक ही सीख",
+    "yt_tags": [
+      "खाना कैसे खाना चाहिए",
+      "khana kaise khana chahiye",
+      "khana kaise khana chahie",
+      "yuktahara viharasya",
+      "yuktahara viharasya shloka",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "iBqYpuZX3wQ",
+    "posted_yt_at": "2026-12-23T07:20:37.931642+00:00"
   },
   {
     "speaker": "Acharya Manish Ji",
