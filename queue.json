@@ -11835,5 +11835,59 @@
   "qc": "pass",
   "file": "clips/5Xo86ric0ow_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/5Xo86ric0ow_c2.mp4"
+ },
+ {
+  "source": "ff9zijJlki8.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "ff9zijJlki8",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=ff9zijJlki8",
+  "research": [],
+  "research_short": "",
+  "id": "ff9zijJlki8_c1",
+  "start": 252.69,
+  "end": 367.04,
+  "cut": [
+   [
+    275.28,
+    305.96
+   ],
+   [
+    331.28,
+    337.24
+   ]
+  ],
+  "topic": "five pillars of Ayurveda: ahar, vihar, aushadh, panchakarma, vishwas; medicine or diet alone is only one part",
+  "hook": "आयुर्वेद के 5 स्तंभ जानते हैं?",
+  "title": "आयुर्वेद के 5 स्तंभ: सिर्फ दवाई आयुर्वेद नहीं है | आचार्य मनीष जी",
+  "caption": "सिर्फ आयुर्वेदिक दवाई खाना आयुर्वेद नहीं है! 🌿\nआचार्य मनीष जी के अनुसार आयुर्वेद के पांच स्तंभ हैं: आहार, विहार, औषध, पंचकर्म और विश्वास।\nअकेली डाइट या अकेली दवाई सिर्फ एक हिस्सा है। पांचों उंगलियां मिलती हैं, तभी मुट्ठी बनती है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Aahar #Vihar #Panchakarma #AyurvedaLifestyle",
+  "cta": "इन 5 में से आप किस पर ध्यान नहीं देते?",
+  "tightened": {
+   "orig_source": "ff9zijJlki8.mp4",
+   "orig_start": 252.69,
+   "orig_end": 367.04,
+   "cuts": [
+    [
+     257.6,
+     258.24
+    ],
+    [
+     275.28,
+     305.96
+    ],
+    [
+     331.28,
+     337.24
+    ],
+    [
+     352.24,
+     352.88
+    ]
+   ],
+   "removed_s": 37.92
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/ff9zijJlki8_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ff9zijJlki8_c1.mp4"
  }
 ]
