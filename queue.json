@@ -11489,5 +11489,44 @@
   "qc": "pass",
   "file": "clips/4k4PbCxA3Bs_c4.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/4k4PbCxA3Bs_c4.mp4"
+ },
+ {
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "4k4PbCxA3Bs",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=4k4PbCxA3Bs",
+  "research": [],
+  "research_short": "",
+  "id": "4k4PbCxA3Bs_c5",
+  "source": "4k4PbCxA3Bs_w6.mp4",
+  "window_offset": 895,
+  "start": 9.09,
+  "end": 95.76,
+  "cut": [
+   [
+    50.84,
+    63.4
+   ]
+  ],
+  "topic": "khana vs bhojan: khana = man-made, bhojan = God-made; when sick leave khana, increase bhojan (greens, fruit, coconut water), barefoot on grass, living water; and work on your hobby: drawing, painting, chess, cooking keep the mind happy",
+  "hook": "खाना और भोजन में फर्क है!",
+  "title": "खाना और भोजन अलग हैं! और हॉबी का कमाल | आचार्य मनीष जी",
+  "caption": "खाना और भोजन एक ही चीज़ नहीं हैं! 🥗\nआचार्य मनीष जी बताते हैं: खाना वो जो इंसान बनाता है, भोजन वो जो भगवान बनाता है, जैसे हरी सब्ज़ियां, फल, नारियल पानी। उनके अनुसार बीमार पड़ो तो खाना छोड़ो, भोजन बढ़ाओ।\nसाथ ही वो अपनी हॉबी पर काम करने को कहते हैं: ड्राइंग, पेंटिंग, शतरंज या कुकिंग, जिससे मन खुश और एकाग्र रहता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Bhojan #Hobby #NaturalFood #Ayurveda #Lifestyle",
+  "cta": "आपकी हॉबी क्या है, जिसमें आप सब भूल जाते हैं?",
+  "tightened": {
+   "orig_source": "4k4PbCxA3Bs_w6.mp4",
+   "orig_start": 9.09,
+   "orig_end": 95.76,
+   "cuts": [
+    [
+     50.84,
+     63.4
+    ]
+   ],
+   "removed_s": 12.56
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/4k4PbCxA3Bs_c5.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/4k4PbCxA3Bs_c5.mp4"
  }
 ]
