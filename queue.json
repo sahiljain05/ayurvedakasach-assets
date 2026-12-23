@@ -11889,5 +11889,43 @@
   "qc": "pass",
   "file": "clips/ff9zijJlki8_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ff9zijJlki8_c1.mp4"
+ },
+ {
+  "id": "kKzhmt0SLLg_c1",
+  "source": "kKzhmt0SLLg.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "kKzhmt0SLLg",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=kKzhmt0SLLg",
+  "start": 193.34,
+  "end": 226.96,
+  "cut": [
+   [
+    220.16,
+    222.36
+   ]
+  ],
+  "topic": "all systems of medicine (Ayurveda, homeopathy, naturopathy, allopathy) should cooperate, not compete",
+  "hook": "सारी पैथी एक हो जाओ!",
+  "title": "सारी पैथियां एक हो जाओ! कंपटीशन नहीं, कोऑपरेशन | आचार्य मनीष जी",
+  "caption": "एक दूसरे की बुराई करके देश नहीं चलेगा! 🇮🇳\nआचार्य मनीष जी कहते हैं कि वे किसी के विरोध में नहीं हैं, सारी पैथियां एक हो जाएं।\nउनका कहना है: कंपटीशन नहीं, कोऑपरेशन। होम्योपैथी हो, नेचुरोपैथी हो या एलोपैथी, सब साथ मिलकर भारत को बेहतर बनाएं।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Homeopathy #Naturopathy #HealthyIndia #Swasthya",
+  "cta": "क्या सभी पैथियों को साथ काम करना चाहिए?",
+  "research": [],
+  "research_short": "",
+  "tightened": {
+   "orig_source": "kKzhmt0SLLg.mp4",
+   "orig_start": 193.34,
+   "orig_end": 226.96,
+   "cuts": [
+    [
+     220.16,
+     222.36
+    ]
+   ],
+   "removed_s": 2.2
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/kKzhmt0SLLg_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/kKzhmt0SLLg_c1.mp4"
  }
 ]
