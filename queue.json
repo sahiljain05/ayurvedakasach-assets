@@ -11412,5 +11412,43 @@
   "qc": "pass",
   "file": "clips/5hw4sq0SooQ_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/5hw4sq0SooQ_c3.mp4"
+ },
+ {
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "1rEe7BQHPOo",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=1rEe7BQHPOo",
+  "research": [],
+  "research_short": "",
+  "id": "1rEe7BQHPOo_c3",
+  "source": "1rEe7BQHPOo.mp4",
+  "start": 592.77,
+  "end": 625.04,
+  "cut": [
+   [
+    594.56,
+    595.72
+   ]
+  ],
+  "topic": "herbal tea me gud ya shakkar chalegi, cheeni nahi; chhodo cheeni aur safed namak, lo sendha namak aur gud; gud kala/bhoora ho, peela-laal soda wala safed kiya gud nahi",
+  "hook": "कौन-सा गुड़ असली है?",
+  "title": "पीला गुड़ या काला गुड़? असली गुड़ कैसे पहचानें | आचार्य मनीष जी",
+  "caption": "बाज़ार का पीला चमकीला गुड़ असली है? 🍯\nआचार्य मनीष जी के अनुसार हर्बल टी में चीनी नहीं, गुड़ या शक्कर डालें, और कोशिश करें कि बिना मीठे के पिएं।\nवो कहते हैं: चीनी की जगह गुड़ और सफेद नमक की जगह सेंधा नमक लें। गुड़ गहरे भूरे या काले रंग का हो, सोडा डालकर साफ किया पीला गुड़ नहीं।\n\n#AyurvedaKaSach #AcharyaManishJi #Gud #Jaggery #SendhaNamak #HerbalTea #Ayurveda",
+  "cta": "आपके घर में कौन-से रंग का गुड़ आता है?",
+  "tightened": {
+   "orig_source": "1rEe7BQHPOo.mp4",
+   "orig_start": 592.77,
+   "orig_end": 625.04,
+   "cuts": [
+    [
+     594.56,
+     595.72
+    ]
+   ],
+   "removed_s": 1.16
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/1rEe7BQHPOo_c3.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/1rEe7BQHPOo_c3.mp4"
  }
 ]
