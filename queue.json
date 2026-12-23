@@ -11711,7 +11711,60 @@
     "ig_media_id": "18174061690468220",
     "posted_ig_at": "2026-12-23T16:31:06.603608+00:00",
     "fb_video_id": "1205257422077039",
-    "posted_fb_at": "2026-12-23T16:40:13.192946+00:00"
+    "posted_fb_at": "2026-12-23T16:40:13.192946+00:00",
+    "yt_seo": {
+      "primary": "खाना और भोजन में अंतर",
+      "primary_hinglish": "khana aur bhojan mein kya antar hai",
+      "secondary": [
+        "bimar hone par kya khana chahiye",
+        "बीमारी में क्या खाना चाहिए",
+        "subah nange pair ghas par chalne ke fayde",
+        "nariyal pani peene ke fayde",
+        "living water kaise banaye"
+      ],
+      "title": "खाना और भोजन में अंतर क्या है? | Acharya Manish Ji",
+      "lead": "खाना और भोजन में अंतर क्या है? इस वीडियो में जानिए आचार्य मनीष जी दोनों को अलग क्यों मानते हैं, बीमार पड़ने पर क्या छोड़ने और क्या बढ़ाने को कहते हैं, और अपनी हॉबी पर काम करना क्यों ज़रूरी बताते हैं।",
+      "points": [
+        "• खाना वो जो इंसान बनाता है, भोजन वो जो भगवान बनाता है",
+        "• बीमार पड़ने पर खाना छोड़ें और भोजन बढ़ाएं: हरी सब्ज़ियां, फल, जूस, नारियल पानी",
+        "• जानवर भी बीमार पड़ने पर खाना छोड़कर घास खाते हैं, आराम करते हैं और धूप सेकते हैं",
+        "• नंगे पांव घास पर घूमें, धरती से जुड़ें और लिविंग वाटर पिएं",
+        "• ड्राइंग, पेंटिंग, शतरंज या कुकिंग जैसी हॉबी में मन लगता है और ध्यान एकाग्र होता है"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#भोजन",
+        "#HealthyKhana"
+      ],
+      "playlist": "diet",
+      "en_title": "What Is the Difference Between Khana and Bhojan? | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains how he separates man-made food (khana) from God-made food (bhojan), what he advises eating when you fall sick, and why he asks people to work on their hobbies.",
+      "comment": "आपकी हॉबी क्या है, जिसमें आप सब भूल जाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=4k4PbCxA3Bs"
+    },
+    "yt_title": "खाना और भोजन में अंतर क्या है? | Acharya Manish Ji",
+    "yt_tags": [
+      "khana aur bhojan mein kya antar hai",
+      "खाना और भोजन में अंतर",
+      "bimar hone par kya khana chahiye",
+      "बीमारी में क्या खाना चाहिए",
+      "subah nange pair ghas par chalne ke fayde",
+      "nariyal pani peene ke fayde",
+      "living water kaise banaye",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "gIzZ__XyWx8",
+    "posted_yt_at": "2026-12-23T16:50:20.584949+00:00"
   },
   {
     "speaker": "Acharya Manish Ji",
