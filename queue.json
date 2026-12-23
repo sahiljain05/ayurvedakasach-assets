@@ -11973,5 +11973,105 @@
   "qc": "pass",
   "file": "clips/ff9zijJlki8_c2.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ff9zijJlki8_c2.mp4"
+ },
+ {
+  "source": "5Xo86ric0ow.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "5Xo86ric0ow",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=5Xo86ric0ow",
+  "id": "5Xo86ric0ow_c1",
+  "start": 201.62,
+  "end": 266.48,
+  "cut": [
+   [
+    205.6,
+    206.36
+   ],
+   [
+    214.48,
+    215.36
+   ],
+   [
+    217.52,
+    220.48
+   ],
+   [
+    228.52,
+    234.0
+   ],
+   [
+    235.12,
+    235.8
+   ],
+   [
+    238.92,
+    240.32
+   ],
+   [
+    248.72,
+    257.36
+   ]
+  ],
+  "broll": [
+   [
+    263.23,
+    264.6
+   ]
+  ],
+  "topic": "vega-dharana: do not hold back natural urges (urine, stool, vomit, tears, sneeze); people hold urine in class/training",
+  "hook": "पेशाब, छींक, आंसू रोकते हैं?",
+  "title": "पेशाब, छींक या आंसू रोकना क्यों गलत? वेग धारण | आचार्य मनीष जी",
+  "caption": "क्लास या काम के बीच पेशाब रोककर बैठे रहते हैं? 🚻\nआचार्य मनीष जी बताते हैं कि आयुर्वेद में मल, मूत्र, उल्टी, छींक और आंसू को \"वेग\" कहा गया है, और वेगों को रोकना नहीं चाहिए।\nउनके अनुसार लोग शर्म या संकोच में वेग रोकते हैं, और बाद में यही आदत ब्लैडर की परेशानी बन सकती है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Dinacharya #HealthyHabits #CharakaSamhita #AyurvedaTips",
+  "cta": "क्या आप काम के बीच पेशाब रोककर बैठते हैं?",
+  "research_short": "चरक संहिता, सूत्रस्थान 7.3-4",
+  "research": [
+   {
+    "ref": "Charaka Samhita, Sutrasthana, Chapter 7 (Naveganadharaniya Adhyaya), verses 3-4",
+    "cite": "चरक संहिता, सूत्रस्थान 7.3-4",
+    "note_hi": "मूत्र, मल, छींक, आंसू जैसे प्राकृतिक वेगों को न रोकने की सलाह",
+    "url": "https://www.carakasamhitaonline.com/index.php?title=Naveganadharaniya_Adhyaya",
+    "what_it_shows": "Classical text: the wise should not suppress natural urges (urine, stool, semen, flatus, vomiting, sneezing, belching, yawning, hunger, thirst, tears, sleep, breathlessness on exertion). Verse 6 lists bladder pain, dysuria, headache as effects of holding urine. It is a classical statement, not a clinical trial; does not mention kidney failure."
+   }
+  ],
+  "tightened": {
+   "orig_source": "5Xo86ric0ow.mp4",
+   "orig_start": 201.62,
+   "orig_end": 266.48,
+   "cuts": [
+    [
+     205.6,
+     206.36
+    ],
+    [
+     214.48,
+     215.36
+    ],
+    [
+     217.52,
+     220.48
+    ],
+    [
+     228.52,
+     234.0
+    ],
+    [
+     235.12,
+     235.8
+    ],
+    [
+     238.92,
+     240.32
+    ],
+    [
+     248.72,
+     257.36
+    ]
+   ],
+   "removed_s": 20.8
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/5Xo86ric0ow_c1.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/5Xo86ric0ow_c1.mp4"
  }
 ]
