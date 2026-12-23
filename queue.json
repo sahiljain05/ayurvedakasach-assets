@@ -11927,5 +11927,51 @@
   "qc": "pass",
   "file": "clips/kKzhmt0SLLg_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/kKzhmt0SLLg_c1.mp4"
+ },
+ {
+  "source": "ff9zijJlki8.mp4",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "ff9zijJlki8",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=ff9zijJlki8",
+  "research": [],
+  "research_short": "",
+  "id": "ff9zijJlki8_c2",
+  "start": 124.21,
+  "end": 195.48,
+  "cut": [
+   [
+    127.32,
+    153.92
+   ],
+   [
+    176.76,
+    180.0
+   ]
+  ],
+  "topic": "urinate sitting/squatting, not standing: natural posture, how grandfathers did it, calves pressed, bladder empties",
+  "hook": "खड़े होकर पेशाब? रुकिए!",
+  "title": "खड़े होकर या बैठकर? पेशाब करने का सही तरीका | आचार्य मनीष जी",
+  "caption": "पेशाब खड़े होकर करते हैं या बैठकर? 🤔\nआचार्य मनीष जी के अनुसार खड़े होकर यूरिन करना हमारा नेचुरल पोज़ नहीं है। दादा-परदादा धोती-लुंगी में नीचे बैठकर ही करते थे।\nवे बताते हैं कि नीचे बैठने पर पिंडलियां दबती हैं और ब्लैडर ठीक से खाली होता है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #HealthyHabits #Dinacharya #DesiLifestyle #AyurvedaTips",
+  "cta": "आपके दादाजी के ज़माने में क्या तरीका था?",
+  "tightened": {
+   "orig_source": "ff9zijJlki8.mp4",
+   "orig_start": 124.21,
+   "orig_end": 195.48,
+   "cuts": [
+    [
+     127.32,
+     153.92
+    ],
+    [
+     176.76,
+     180.0
+    ]
+   ],
+   "removed_s": 29.84
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/ff9zijJlki8_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/ff9zijJlki8_c2.mp4"
  }
 ]
