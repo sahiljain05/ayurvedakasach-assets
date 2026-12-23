@@ -11450,5 +11450,44 @@
   "qc": "pass",
   "file": "clips/1rEe7BQHPOo_c3.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/1rEe7BQHPOo_c3.mp4"
+ },
+ {
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "4k4PbCxA3Bs",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=4k4PbCxA3Bs",
+  "research": [],
+  "research_short": "",
+  "id": "4k4PbCxA3Bs_c4",
+  "source": "4k4PbCxA3Bs_w5.mp4",
+  "window_offset": 385,
+  "start": 10.53,
+  "end": 71.4,
+  "cut": [
+   [
+    39.48,
+    42.36
+   ]
+  ],
+  "topic": "insaan ke andar doctor baitha hai: woman breaking stones gives birth and works next day, our bodies are weak because we eat junk; real fast food is kela, aam, amrood, not Maggi",
+  "hook": "असली फास्ट फूड क्या है? 🍌",
+  "title": "असली फास्ट फूड मैगी नहीं, केला है! | आचार्य मनीष जी",
+  "caption": "असली फास्ट फूड क्या है? 🍌\nआचार्य मनीष जी कहते हैं कि इंसान के अंदर ही डॉक्टर बैठा है, पर हम पिज्जा-बर्गर जैसा जंक फूड खाकर शरीर को कमज़ोर कर रहे हैं।\nउनके अनुसार मैगी फास्ट फूड नहीं, जंक फूड है। असली फास्ट फूड है: केला छीला और मुंह में, आम छीला और मुंह में, अमरूद!\n\n#AyurvedaKaSach #AcharyaManishJi #FastFood #JunkFood #Fruits #Ayurveda #HealthyEating",
+  "cta": "आपका पसंदीदा 'असली फास्ट फूड' कौन-सा फल है?",
+  "tightened": {
+   "orig_source": "4k4PbCxA3Bs_w5.mp4",
+   "orig_start": 10.53,
+   "orig_end": 71.4,
+   "cuts": [
+    [
+     39.48,
+     42.36
+    ]
+   ],
+   "removed_s": 2.88
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/4k4PbCxA3Bs_c4.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/4k4PbCxA3Bs_c4.mp4"
  }
 ]
