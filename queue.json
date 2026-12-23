@@ -11562,10 +11562,15 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 91,
     "yt_video_id": "YaqlDOiqTCk",
-    "posted_yt_at": "2026-12-23T12:50:21.898103+00:00"
+    "posted_yt_at": "2026-12-23T12:50:21.898103+00:00",
+    "yt_seo_status": "done"
   },
   {
     "speaker": "Acharya Manish Ji",
