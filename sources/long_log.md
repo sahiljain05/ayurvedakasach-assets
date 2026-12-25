@@ -196,3 +196,5 @@ One entry per long video: topic, format, segments (source id + original timestam
 - shorts linked: 0
 - Shorts reuse: 9%
 
+- L2026-12-25 thumbnail: uploaded thumb_a.jpg (cHcOydp9jZs)
+
