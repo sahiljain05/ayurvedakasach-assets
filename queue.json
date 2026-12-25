@@ -12499,5 +12499,66 @@
   "qc": "pass",
   "file": "clips/OTz8xak-PNM_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/OTz8xak-PNM_c1.mp4"
+ },
+ {
+  "source": "OTz8xak-PNM_crop.mp4",
+  "transcript": "OTz8xak-PNM.c2.json",
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "OTz8xak-PNM",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=OTz8xak-PNM",
+  "id": "OTz8xak-PNM_c2",
+  "start": 115.06,
+  "end": 193.72,
+  "cut": [
+   [
+    126.32,
+    162.0
+   ],
+   [
+    171.28,
+    176.96
+   ]
+  ],
+  "broll": [
+   [
+    118.2,
+    126.3
+   ],
+   [
+    162.0,
+    171.25
+   ],
+   [
+    178.97,
+    193.7
+   ]
+  ],
+  "topic": "radish: potassium, vitamin C, and why the green leaves should not be thrown away",
+  "hook": "मूली के पत्ते मत फेंकिए!",
+  "title": "मूली के पत्ते फेंक देते हैं? पहले ये सुनिए | आचार्य मनीष जी",
+  "caption": "मूली खरीदकर पत्ते वहीं छोड़ आते हैं? 🌿\nआचार्य मनीष जी बताते हैं कि मूली में पोटैशियम और विटामिन सी होता है।\nउनके अनुसार इसके हरे पत्तों में आयरन, कैल्शियम और विटामिन बी कॉम्प्लेक्स जड़ से भी ज्यादा मात्रा में होते हैं।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #Mooli #MooliKePatte #WinterFood #DesiSuperfood",
+  "cta": "आप मूली के पत्तों का क्या बनाते हैं?",
+  "research_short": "",
+  "research": [],
+  "tightened": {
+   "orig_source": "OTz8xak-PNM_crop.mp4",
+   "orig_start": 115.06,
+   "orig_end": 193.72,
+   "cuts": [
+    [
+     126.32,
+     162.0
+    ],
+    [
+     171.28,
+     176.96
+    ]
+   ],
+   "removed_s": 41.36
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/OTz8xak-PNM_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/OTz8xak-PNM_c2.mp4"
  }
 ]
