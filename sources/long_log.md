@@ -177,3 +177,22 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-18 thumbnail: uploaded thumb_a.jpg (K20NOD-lfY8)
 
+## L2026-12-25 posted 2026-12-25 19:00 IST
+- topic: पाचन की अग्नि: पेट ठीक रखने के नियम (आचार्य जी के नियम)
+- format: compilation
+- thumbnail chosen: thumb_a.jpg by checks (score) (scores a=156.4, b=154.4)
+- CTA question: आप भूख देखकर खाते हैं या घड़ी देखकर? (mid-video at 133.7 s + end card + comment)
+- title: पाचन शक्ति कैसे बढ़ाएं: पेट ठीक रखने के 6 नियम | आचार्य मनीष जी
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title)
+- duration: 06:22 (382 s)
+- URL: https://www.youtube.com/watch?v=cHcOydp9jZs
+- segments (source id + original timestamps):
+  - nU2PjgftoNk 13:47-15:33 (cuts [[70.3, 99.7]]) · नियम 1: बिना भूख के खाना नहीं
+  - e8YMwRUlkYY 00:35-02:00 (cuts [[84.1, 101.7]]) · नियम 2: छोटा कौर, 32 बार चबाएं
+  - I-Ayh9XxAsc 23:03-24:13 (cuts [[56.0, 69.74]]) · नियम 3: खाने को पीना, पानी को चबाना
+  - nU2PjgftoNk 15:33-16:45 (cuts [[150.88, 180.1]]) · नियम 4: खाने के गुलाम न बनें
+  - H80XN2QUf1k 06:56-07:45 · नियम 5: शरीर को बताकर खाएं
+  - 71rdGofn6kE 00:12-01:11 (cuts [[42.2, 54.8]]) · नियम 6: सूर्यास्त के बाद खाना नहीं
+- shorts linked: 0
+- Shorts reuse: 9%
+
