@@ -12502,7 +12502,60 @@
     "ig_media_id": "17920769118596067",
     "posted_ig_at": "2026-12-26T02:31:19.235304+00:00",
     "fb_video_id": "3690566591111599",
-    "posted_fb_at": "2026-12-26T02:40:14.078299+00:00"
+    "posted_fb_at": "2026-12-26T02:40:14.078299+00:00",
+    "yt_seo": {
+      "primary": "मूली खाने के बाद दूध पीना चाहिए या नहीं",
+      "primary_hinglish": "muli aur doodh ek sath kha sakte hain",
+      "secondary": [
+        "मूली और दूध खाने से क्या होता है",
+        "muli aur doodh ek sath khane se kya hota hai",
+        "muli ke sath kya nahi khana chahiye",
+        "doodh ke sath kya nahi khana chahiye",
+        "मूली खाने का सही तरीका"
+      ],
+      "title": "मूली खाने के बाद दूध पीना चाहिए या नहीं? | Acharya Manish Ji",
+      "lead": "मूली खाने के बाद दूध पीना चाहिए या नहीं? इस वीडियो में आचार्य मनीष जी बताते हैं कि आयुर्वेद मूली और दूध को साथ लेने से क्यों मना करता है, दोनों के बीच कितना फर्क रखें और कच्ची मूली खाने का सही तरीका क्या है।",
+      "points": [
+        "• आयुर्वेद के अनुसार मूली और दूध विरुद्ध आहार हैं, यानी रॉन्ग फूड कॉम्बिनेशन",
+        "• दोनों साथ लेने से पेट भारी हो सकता है और डाइजेशन बिगड़ सकता है",
+        "• मूली और दूध के बीच कम से कम 2 घंटे का फर्क रखें",
+        "• कच्ची मूली पर थोड़ा सा काला नमक और काली मिर्च छिड़ककर खाएं",
+        "• ये दोनों चीजें मूली को पचाने में मदद करती हैं और गैस नहीं बनने देतीं"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#मूली",
+        "#विरुद्धआहार"
+      ],
+      "playlist": "diet",
+      "en_title": "Should You Drink Milk After Eating Radish? | Acharya Manish Ji",
+      "en_description": "Acharya Manish Ji explains why Ayurveda considers radish and milk a wrong food combination, why to keep at least a 2-hour gap between them, and how to eat raw radish with black salt and black pepper.",
+      "comment": "आप मूली किसके साथ खाते हैं? 👇",
+      "source_url": "https://www.youtube.com/watch?v=OTz8xak-PNM"
+    },
+    "yt_title": "मूली खाने के बाद दूध पीना चाहिए या नहीं? | Acharya Manish Ji",
+    "yt_tags": [
+      "मूली खाने के बाद दूध पीना चाहिए या नहीं",
+      "muli aur doodh ek sath kha sakte hain",
+      "मूली और दूध खाने से क्या होता है",
+      "muli aur doodh ek sath khane se kya hota hai",
+      "muli ke sath kya nahi khana chahiye",
+      "doodh ke sath kya nahi khana chahiye",
+      "मूली खाने का सही तरीका",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 100,
+    "yt_video_id": "qmYP8-bfT4Q",
+    "posted_yt_at": "2026-12-26T02:50:25.360551+00:00"
   },
   {
     "source": "OTz8xak-PNM_crop.mp4",
