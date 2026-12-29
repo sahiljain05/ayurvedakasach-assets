@@ -198,3 +198,23 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-25 thumbnail: uploaded thumb_a.jpg (cHcOydp9jZs)
 
+## L2026-12-29 posted 2026-12-29 19:00 IST
+- topic: रसोई के मसाले: हल्दी, अदरक, काली मिर्च कैसे लें (आचार्य जी के नियम)
+- format: compilation
+- thumbnail chosen: thumb_a.jpg by checks (score) (scores a=153.9, b=153.6)
+- CTA question: आप असली हल्दी की पहचान कैसे करते हैं? (mid-video at 143.9 s + end card + comment)
+- title: असली हल्दी की पहचान: रसोई के मसालों के 7 नियम | आचार्य मनीष जी
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title, tags fixed (14 -> 15))
+- duration: 06:51 (412 s)
+- URL: https://www.youtube.com/watch?v=MDUiEj2NMGw
+- segments (source id + original timestamps):
+  - IxNPHG2nXAI 00:00-01:05 (cuts [[15.98, 20.38]]) · नियम 1: असली लाल मिर्च और हल्दी पहचानें
+  - IxNPHG2nXAI 01:06-01:53 · नियम 2: जीरा, काली मिर्च और हींग की जांच
+  - Wd2ia1AycRY 01:32-02:32 (cuts [[35.9, 46.56]]) · नियम 3: सुबह हल्दी, अदरक, कड़ी पत्ता
+  - 1rEe7BQHPOo 09:19-10:25 (cuts [[32.85, 46.74]]) · नियम 4: सौंफ, तुलसी, लौंग, इलायची की चाय
+  - BOToLEOZDmA 01:52-02:33 · नियम 5: रात को इलायची और मुलेठी
+  - 5hw4sq0SooQ 13:00-14:20 (cuts [[48.7, 62.62], [93.2, 95.7]]) · नियम 6: मसालों वाला घर का अचार
+  - 5hw4sq0SooQ 15:24-16:37 (cuts [[34.8, 42.02], [51.66, 62.84], [66.9, 67.42], [70.45, 76.42]]) · नियम 7: रोज एक आंवला
+- shorts linked: 0
+- Shorts reuse: 16%
+
