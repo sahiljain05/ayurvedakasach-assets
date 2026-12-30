@@ -556,3 +556,4 @@ OTz8xak-PNM | मूली खाने के फायदे | मूली �
 2KHCJrxNjf0 | शरीर खुद को कैसे ठीक करता है? | Body की Natural Healing Power | Acharya Manish Ji (Guru Ji) | 4:49 | 0 | 2026-12-27 | skipped (0 clips: wrong-speaker framing, crowd shots, cure claim, promo, 2026-12-27)
 OEwvA1iGH7E | Diabetes और BP को कैसे कंट्रोल करें? | Diabetes Reversal Diet | Acharya Manish Ji | IMA Indore | 6:43 | 0 | 2026-12-27 | done (1 clip, 2026-12-27)
 RoutSzxjR7I | शुगर और BP को कैसे कंट्रोल करे? | शुगर में क्या खाना चाहिए? | Acharya Manish Ji (Guru Ji) | Zee News | 3:11 | 3200 | 2026-12-28 | skipped (3:11, under the 4-60 min POOL_V2 filter; user decision needed. Candidate window 52-90 s "swasth kaun", has crowd cutaways, 2026-12-28)
+f8hzem_vZq8 | Heart Attack से बचने के लिए क्या करें? | Heart Attack Symptoms | Acharya Manish Ji (Guru Ji) | 6:05 | 2500 | 2026-12-30 | skipped (0 clips: BP window fails framing, rest hard lines/topic repeat/promo, 2026-12-31)
