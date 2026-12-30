@@ -220,3 +220,15 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-29 thumbnail: uploaded thumb_a.jpg (MDUiEj2NMGw)
 
+## L2027-01-01 NOT BUILT (2026-12-30), status blocked, nothing ready to post on 2027-01-01
+- format: compilation, topic: अनाज और रोटी: आटा, मिलेट्स और चावल कैसे खाएं (plan row). No plan.json, no render, no upload.
+- yt-dlp: "Sign in to confirm you're not a bot" on every call from 19:46 UTC (title checks on E3q5jo_LgAg, pET8b5mZhCw, 90rTHaPS2fc; live_dl.sh H80XN2QUf1k 53 27 101 failed try 1 and try 2, 5 min apart). No cookies file. No raw source of these videos on disk; full-video imports are not allowed for long builds.
+- segment windows chosen from cached transcripts (original seconds; not downloaded, so face QC, badge scan and final word timing are still to do):
+  - H80XN2QUf1k 159.7-213 · पूरा साल सिर्फ गेहूं नहीं (kodra roti, storing, washing and weekly grinding of wheat)
+  - H80XN2QUf1k 27.6-99.9 · पांच पॉजिटिव मिलेट्स (stop before 101: medicine-cost and sugar claims)
+  - 90rTHaPS2fc 0-81.7 (cut 9.5 to "जैसे हम गेहूं": disease line) · अनाज 6-8 घंटे भिगोएं; optional second part 85.6-129.3 nuts, discard soaking water (Short of 29 Nov, older than 30 days on 1 Jan)
+  - Clgg6R51-ns 201-246.5 · साबुत अनाज, गेहूं भिगोकर-सुखाकर पिसवाएं (Short of 10 Dec: counts as reuse)
+  - ZC2ZqmxW2IA 19.9-71.3 · एक दिन, एक अनाज (Short of 16 Dec: counts as reuse)
+  - pET8b5mZhCw 5224-5341 · छोटा कौर, कम रोटी (check who is speaking before use)
+- checked and dropped: RMtenoiGuUw 340-383 (face QC fail, unidentified doctor in frame), odVn_Tp91Lg / SXp5ceeThzI (Curly Tales branding), 5hw4sq0SooQ 304-355 (WhatsApp/centre promo after it, Short of 16 Dec), Bu0riJUVLqc / crpsIKdfbyk (disease claims), H80XN2QUf1k 240-400 (other speaker, disease claims), E3q5jo_LgAg grain parts (already in L2026-11-27).
+- needed: yt-dlp working again (cookies at /opt/aks/secrets/yt_cookies.txt, or the block lifting by itself), then run app/long_run.sh again before 2027-01-01 19:00 IST; cron does not rebuild before that slot.
