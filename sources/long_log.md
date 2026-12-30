@@ -220,7 +220,7 @@ One entry per long video: topic, format, segments (source id + original timestam
 
 - L2026-12-29 thumbnail: uploaded thumb_a.jpg (MDUiEj2NMGw)
 
-## L2027-01-01 NOT BUILT (2026-12-30), status blocked, nothing ready to post on 2027-01-01
+## L2027-01-01 first attempt (2026-12-30, 19:46-20:32 UTC): blocked, superseded by the BUILT entry below
 - format: compilation, topic: अनाज और रोटी: आटा, मिलेट्स और चावल कैसे खाएं (plan row). No plan.json, no render, no upload.
 - yt-dlp: "Sign in to confirm you're not a bot" on every call from 19:46 UTC (title checks on E3q5jo_LgAg, pET8b5mZhCw, 90rTHaPS2fc; live_dl.sh H80XN2QUf1k 53 27 101 failed try 1 and try 2, 5 min apart). No cookies file. No raw source of these videos on disk; full-video imports are not allowed for long builds.
 - segment windows chosen from cached transcripts (original seconds; not downloaded, so face QC, badge scan and final word timing are still to do):
@@ -232,3 +232,16 @@ One entry per long video: topic, format, segments (source id + original timestam
   - pET8b5mZhCw 5224-5341 · छोटा कौर, कम रोटी (check who is speaking before use)
 - checked and dropped: RMtenoiGuUw 340-383 (face QC fail, unidentified doctor in frame), odVn_Tp91Lg / SXp5ceeThzI (Curly Tales branding), 5hw4sq0SooQ 304-355 (WhatsApp/centre promo after it, Short of 16 Dec), Bu0riJUVLqc / crpsIKdfbyk (disease claims), H80XN2QUf1k 240-400 (other speaker, disease claims), E3q5jo_LgAg grain parts (already in L2026-11-27).
 - needed: yt-dlp working again (cookies at /opt/aks/secrets/yt_cookies.txt, or the block lifting by itself), then run app/long_run.sh again before 2027-01-01 19:00 IST; cron does not rebuild before that slot.
+
+## L2027-01-01 BUILT (2026-12-30), status ready, post 2027-01-01 19:00 IST
+- yt-dlp worked again from 20:42 UTC, without cookies.
+- topic: अनाज और रोटी (compilation), title: मोटा अनाज या गेहूं? रोटी, चावल और मिलेट्स के 6 नियम | आचार्य मनीष जी
+- duration: 6:10 (369.9 s); Shorts reuse 26 %; 2 builds; thumb b ("सिर्फ गेहूं नहीं")
+- segments (source id, original seconds):
+  - H80XN2QUf1k 160.7-238.05 · नियम 1: पूरा साल सिर्फ गेहूं नहीं (cropped to the right: unidentified woman doctor beside him)
+  - H80XN2QUf1k 50.1-99.95 · नियम 2: पॉजिटिव मिलेट्स चुनें (same crop; 27-50 left out, other voices)
+  - 90rTHaPS2fc 0-78.35 (cut 9.2-16.36: disease line) · नियम 3: अनाज 6-8 घंटे भिगोएं
+  - 90rTHaPS2fc 85.88-126.8 · नियम 4: भिगोने का पानी फेंक दें
+  - Clgg6R51-ns 156.4-221.05 (cut 178.5-200.96: insulin/sugar claim + phone badge) · नियम 5: एक दिन, एक अनाज
+  - PAi_wgQNQ-s 135.6-178.9 · नियम 6: छोटा कौर, 32 बार चबाएं
+- dropped after download: ZC2ZqmxW2IA (82704 badge), pET8b5mZhCw 5222-5344 (another speaker, camp attendees on screen)

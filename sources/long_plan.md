@@ -14,7 +14,7 @@ Rotation: 3 topic compilations : 1 single long segment. The build session keeps 
 | 2026-12-22 (Tue) | single | one continuous 6-12 min lifestyle explanation by Acharya Ji (needs a fresh live/podcast; the cached captions have no compliant stretch) | planned |
 | 2026-12-25 (Fri) | compilation | पाचन की अग्नि: पेट ठीक रखने के नियम (आचार्य जी के नियम) | ready (पाचन शक्ति कैसे बढ़ाएं: पेट ठीक रखने के 6 नियम \| आचार्य मनीष जी) |
 | 2026-12-29 (Tue) | compilation | रसोई के मसाले: हल्दी, अदरक, काली मिर्च कैसे लें (आचार्य जी के नियम) | ready (असली हल्दी की पहचान: रसोई के मसालों के 7 नियम, आचार्य मनीष जी) |
-| 2027-01-01 (Fri) | compilation | अनाज और रोटी: आटा, मिलेट्स और चावल कैसे खाएं (आचार्य जी के नियम) | blocked (30 Dec build: yt-dlp bot check on every fetch, live_dl.sh H80XN2QUf1k w53 failed both tries 5 min apart; no raw footage on disk; segment windows are chosen, see long_log.md) |
+| 2027-01-01 (Fri) | compilation | अनाज और रोटी: आटा, मिलेट्स और चावल कैसे खाएं (आचार्य जी के नियम) | ready (मोटा अनाज या गेहूं? रोटी, चावल और मिलेट्स के 6 नियम \| आचार्य मनीष जी) |
 | 2027-01-05 (Tue) | single | one continuous 6-12 min lifestyle explanation by Acharya Ji (needs a fresh live/podcast; the cached captions have no compliant stretch) | planned |
 | 2027-01-08 (Fri) | compilation | फल और सलाद: कब, कितना और कैसे खाएं (आचार्य जी के नियम) | planned |
 | 2027-01-12 (Tue) | compilation | उपवास: कब और कैसे करें, हल्का भोजन क्या लें (आचार्य जी के नियम) | planned |
