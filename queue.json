@@ -12795,5 +12795,57 @@
   "qc": "pass",
   "file": "clips/cgze4zdGyUo_c1.mp4",
   "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/cgze4zdGyUo_c1.mp4"
+ },
+ {
+  "speaker": "Acharya Manish Ji",
+  "pool_id": "cgze4zdGyUo",
+  "credit_line": "🎥 Clip: Acharya Manish Ji (official YouTube) · https://www.youtube.com/watch?v=cgze4zdGyUo",
+  "id": "cgze4zdGyUo_c2",
+  "source": "cgze4zdGyUo_w3c.mp4",
+  "transcript": "cgze4zdGyUo_w3c.json",
+  "window_offset": 741,
+  "start": 6.6,
+  "end": 86.75,
+  "cut": [
+   [
+    48.64,
+    58.12
+   ],
+   [
+    61.4,
+    68.2
+   ]
+  ],
+  "topic": "message to BAMS students: forget the missed MBBS seat, Ayurveda chose you; practise your own system with pride",
+  "hook": "MBBS नहीं मिला? ये सुनिए!",
+  "title": "MBBS नहीं, BAMS मिला? आयुर्वेद ने आपको चुना है | आचार्य मनीष जी",
+  "caption": "MBBS की तैयारी की थी, नंबर नहीं आए और BAMS कर ली? 🎓\nआचार्य मनीष जी आयुर्वेद के विद्यार्थियों से कहते हैं: आप आयुर्वेद को नहीं चुनते, आयुर्वेद आपको चुनता है।\nउनकी सलाह है कि पुरानी बात भूलकर अपनी पैथी को सीखें और उसी की प्रैक्टिस करें। कोई शॉर्टकट नहीं है।\n\n#AyurvedaKaSach #AcharyaManishJi #Ayurveda #BAMS #BAMSStudents #Vaidya #CareerMotivation",
+  "cta": "क्या आपके घर में कोई BAMS कर रहा है?",
+  "research_short": "",
+  "research": [],
+  "tightened": {
+   "orig_source": "cgze4zdGyUo_w3c.mp4",
+   "orig_start": 6.6,
+   "orig_end": 86.75,
+   "cuts": [
+    [
+     27.72,
+     28.52
+    ],
+    [
+     48.64,
+     58.12
+    ],
+    [
+     61.4,
+     68.2
+    ]
+   ],
+   "removed_s": 17.08
+  },
+  "status": "ready",
+  "qc": "pass",
+  "file": "clips/cgze4zdGyUo_c2.mp4",
+  "raw_url": "https://raw.githubusercontent.com/sahiljain05/ayurvedakasach-assets/main/clips/cgze4zdGyUo_c2.mp4"
  }
 ]
