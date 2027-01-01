@@ -12958,9 +12958,14 @@
       "playlist",
       "comment"
     ],
-    "yt_seo_done": [],
+    "yt_seo_done": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
     "yt_seo_score": 91,
     "yt_video_id": "7_EJ7KcIgh0",
-    "posted_yt_at": "2027-01-01T05:20:40.522254+00:00"
+    "posted_yt_at": "2027-01-01T05:20:40.522254+00:00",
+    "yt_seo_status": "done"
   }
 ]
