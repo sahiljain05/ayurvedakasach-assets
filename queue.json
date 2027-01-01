@@ -12910,6 +12910,57 @@
     "ig_media_id": "18001628898062673",
     "posted_ig_at": "2027-01-01T05:01:00.533423+00:00",
     "fb_video_id": "2462828101212403",
-    "posted_fb_at": "2027-01-01T05:10:14.007203+00:00"
+    "posted_fb_at": "2027-01-01T05:10:14.007203+00:00",
+    "yt_seo": {
+      "primary": "एमबीबीएस नहीं मिला तो क्या करें",
+      "primary_hinglish": "mbbs nahi mila to kya kare",
+      "secondary": [
+        "bams karne ke baad kya kare",
+        "बीएएमएस करने के बाद क्या करें",
+        "BAMS students motivation",
+        "आयुर्वेद में करियर"
+      ],
+      "title": "एमबीबीएस नहीं मिला तो क्या करें? आयुर्वेद ने आपको चुना है",
+      "lead": "एमबीबीएस नहीं मिला तो क्या करें, यह सवाल BAMS के कई विद्यार्थियों के मन में रहता है। इस वीडियो में आचार्य मनीष जी वैद्य बन रहे विद्यार्थियों को बताते हैं कि पुरानी बात भूलकर अपनी पैथी को सम्मान के साथ कैसे अपनाएं।",
+      "points": [
+        "• MBBS में नंबर नहीं आए थे, तो उस घटना को अब भूल जाइए",
+        "• आप आयुर्वेद को नहीं चुनते, आयुर्वेद आपको चुनता है",
+        "• करियर इसी में बनाना है, दुनिया में कोई शॉर्टकट नहीं है",
+        "• अपनी पैथी भूलकर जो सीखा नहीं, वो करेंगे तो दुनिया रिस्पेक्ट नहीं देगी",
+        "• आयुर्वेद, इंटीग्रेशन और नेचुरोपैथी की प्रैक्टिस से यश, सम्मान और पैसा मिलने की बात"
+      ],
+      "hashtags": [
+        "#आयुर्वेद",
+        "#BAMS",
+        "#BAMSStudents"
+      ],
+      "playlist": "general",
+      "en_title": "Didn't Get MBBS? Ayurveda Has Chosen You",
+      "en_description": "Acharya Manish Ji tells BAMS students to forget the missed MBBS seat, believe that Ayurveda chose them, and practise their own system with pride.",
+      "comment": "क्या आपके घर में कोई BAMS कर रहा है? 👇",
+      "source_url": "https://www.youtube.com/watch?v=cgze4zdGyUo"
+    },
+    "yt_title": "एमबीबीएस नहीं मिला तो क्या करें? आयुर्वेद ने आपको चुना है",
+    "yt_tags": [
+      "mbbs nahi mila to kya kare",
+      "एमबीबीएस नहीं मिला तो क्या करें",
+      "bams karne ke baad kya kare",
+      "बीएएमएस करने के बाद क्या करें",
+      "BAMS students motivation",
+      "आयुर्वेद में करियर",
+      "Acharya Manish Ji",
+      "आचार्य मनीष जी",
+      "Ayurveda Ka Sach",
+      "आयुर्वेद"
+    ],
+    "yt_seo_steps": [
+      "captions",
+      "playlist",
+      "comment"
+    ],
+    "yt_seo_done": [],
+    "yt_seo_score": 91,
+    "yt_video_id": "7_EJ7KcIgh0",
+    "posted_yt_at": "2027-01-01T05:20:40.522254+00:00"
   }
 ]
