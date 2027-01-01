@@ -245,3 +245,22 @@ One entry per long video: topic, format, segments (source id + original timestam
   - Clgg6R51-ns 156.4-221.05 (cut 178.5-200.96: insulin/sugar claim + phone badge) · नियम 5: एक दिन, एक अनाज
   - PAi_wgQNQ-s 135.6-178.9 · नियम 6: छोटा कौर, 32 बार चबाएं
 - dropped after download: ZC2ZqmxW2IA (82704 badge), pET8b5mZhCw 5222-5344 (another speaker, camp attendees on screen)
+## L2027-01-01 posted 2027-01-01 19:00 IST
+- topic: अनाज और रोटी: आटा, मिलेट्स और चावल कैसे खाएं (आचार्य जी के नियम)
+- format: compilation
+- thumbnail chosen: thumb_b.jpg by checks (score) (scores a=154.6, b=156.2)
+- CTA question: आपके घर में गेहूं के अलावा कौन सा अनाज बनता है? (mid-video at 129.4 s + end card + comment)
+- title: मोटा अनाज या गेहूं? रोटी, चावल और मिलेट्स के 6 नियम | आचार्य मनीष जी
+- YT SEO check score: 97 (auto-fixed: comment question put at the end of description line 1, primary phrase added to first chapter title, tags fixed (13 -> 14))
+- duration: 06:09 (370 s)
+- URL: https://www.youtube.com/watch?v=3KlJaqRKrpo
+- segments (source id + original timestamps):
+  - H80XN2QUf1k 02:40-03:58 · नियम 1: पूरा साल सिर्फ गेहूं नहीं
+  - H80XN2QUf1k 00:50-01:39 · नियम 2: पॉजिटिव मिलेट्स चुनें
+  - 90rTHaPS2fc 00:00-01:18 (cuts [[9.2, 16.36]]) · नियम 3: अनाज 6-8 घंटे भिगोएं
+  - 90rTHaPS2fc 01:25-02:06 · नियम 4: भिगोने का पानी फेंक दें
+  - Clgg6R51-ns 02:36-03:41 (cuts [[29.5, 51.96]]) · नियम 5: एक दिन, एक अनाज
+  - PAi_wgQNQ-s 02:15-02:58 · नियम 6: छोटा कौर, 32 बार चबाएं
+- shorts linked: 0
+- Shorts reuse: 26%
+
